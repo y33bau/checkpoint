@@ -1,10 +1,184 @@
 {
   "articles": [
     {
+      "source": "rps",
+      "title": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
+      "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
+      "publishedAt": "2026-11-28T22:52:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "ASRock wprowadza chłodzenie Taichi AQUA 360 LCD",
+      "url": "https://www.gram.pl/news/asrock-wprowadza-chlodzenie-taichi-aqua-360-lcd",
+      "publishedAt": "2026-11-28T21:55:00+00:00"
+    },
+    {
+      "source": "rps",
+      "title": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang",
+      "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
+      "publishedAt": "2026-11-28T21:26:40+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Warhammer 40,000: Space Marine 2 z nową zawartością. Zwiastun zdradza szczegóły",
+      "url": "https://www.ppe.pl/news/434889/warhammer-40-000-space-marine-2-z-nowa-zawartoscia-zwiastun-zdradza-szczegoly.html",
+      "publishedAt": "2026-11-28T19:16:00+00:00"
+    },
+    {
+      "source": "rps",
+      "title": "\"EA's always wanted everything to be a live service\": BioWare vet Mark Darrah on EA treating the Mass Effect dev as \"just an afterthought\"",
+      "url": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought",
+      "publishedAt": "2026-11-28T18:53:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Snake idzie na nową misję. Metal Gear Solid zawita do świata Delta Force",
+      "url": "https://www.ppe.pl/news/434888/snake-idzie-na-nowa-misje-metal-gear-solid-zawita-do-swiata-delta-force.html",
+      "publishedAt": "2026-11-28T18:44:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Nie żyje znany wrestler WWE. Miał tylko 38 lat",
+      "url": "https://www.gram.pl/news/nie-zyje-znany-wrestler-mial-tylko-38-lat",
+      "publishedAt": "2026-11-28T18:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Shrek 5 przywróci dawno niewidziane postacie. Teaser pokazuje starych znajomych w nowym wydaniu",
+      "url": "https://www.ppe.pl/news/434897/shrek-5-przywroci-dawno-niewidziane-postacie-teaser-pokazuje-starych-znajomych-w-nowym-wydaniu.html",
+      "publishedAt": "2026-11-28T18:25:53+00:00"
+    },
+    {
+      "source": "eurogamer",
+      "title": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
+      "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+      "publishedAt": "2026-11-28T18:02:30+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "W GTA 6 Jason i Mandy jednak mieli romans? Lucia jest wściekła",
+      "url": "https://www.gram.pl/news/w-gta-6-jason-i-mandy-jednak-mieli-romans-lucia-jest-wsciekla",
+      "publishedAt": "2026-11-28T18:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "GTA 6 skrywa nietypową atrakcję. W Vice City znajdziesz imprezę dla nudystów",
+      "url": "https://www.gram.pl/news/rockstar-broni-kontrowersyjnej-mechaniki-w-gta-6-nie-wszystkim-sie-spodobala-ta-nowosc",
+      "publishedAt": "2026-11-28T17:50:00+00:00"
+    },
+    {
+      "source": "rps",
+      "title": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
+      "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
+      "publishedAt": "2026-11-28T17:47:50+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Xenoblade Chronicles 3 zachwyca na  Nintendo Switch 2. Zobaczcie nowy zwiastun nowej edycji wielkiego RPG",
+      "url": "https://www.ppe.pl/news/434887/xenoblade-chronicles-3-zachwyca-na-nintendo-switch-2-zobaczcie-nowy-zwiastun-nowej-edycji-wielkiego-rpg.html",
+      "publishedAt": "2026-11-28T17:45:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Shrek 5 w nowej zapowiedzi. Po 16 latach powraca kultowa postać",
+      "url": "https://www.gram.pl/news/shrek-5-w-nowej-zapowiedzi-po-16-latach-powraca-kultowa-postac",
+      "publishedAt": "2026-11-28T17:40:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Dwie legendy science fiction starły się i wymieniły ostre komentarze. „To śmieć”",
+      "url": "https://www.gram.pl/news/shatner-i-carpenter",
+      "publishedAt": "2026-11-28T17:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Były prezes Blizzarda uważa, że ten jeden element trzeba USUNĄĆ z Grand Theft Auto VI, by bawić się lepiej",
+      "url": "https://www.ppe.pl/news/434886/byly-prezes-blizzarda-uwaza-ze-ten-jeden-element-trzeba-usunac-z-grand-theft-auto-vi-by-bawic-sie-lepiej.html",
+      "publishedAt": "2026-11-28T17:15:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Rockstar zażartował z graczy GTA 6. Polscy tłumacze nie pozostali mu dłużni",
+      "url": "https://www.gram.pl/news/rockstar-zazartowal-z-graczy-gta-6-polscy-tlumacze-nie-pozostali-mu-dluzni",
+      "publishedAt": "2026-11-28T17:15:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Premiery tygodnia na Xbox i PC. Wielki powrót klasyków i nowości w Game Pass",
+      "url": "https://www.gram.pl/news/premiery-tygodnia-na-xbox-i-pc-wielki-powrot-klasykow-i-nowosci-w-game-pass",
+      "publishedAt": "2026-11-28T17:00:00+00:00"
+    },
+    {
+      "source": "rps",
+      "title": "The Botanist and the Translator is a planet-wide plant mystery puzzle game published by Team Cherry and made by Hollow Knight: Silksong's own Hornet",
+      "url": "https://www.rockpapershotgun.com/the-botanist-and-the-translator-is-a-planet-wide-plant-mystery-puzzle-game-published-by-team-cherry-and-made-by-hollow-knight-silksongs-own-hornet",
+      "publishedAt": "2026-11-28T16:52:10+00:00"
+    },
+    {
+      "source": "eurogamer",
+      "title": "Call of Duty movie will \"probably\" feature Captain Price",
+      "url": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
+      "publishedAt": "2026-11-28T16:33:40+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Mortal Kombat x Street Fighter nadchodzi? Ed Boon oficjalnie o wyczekiwanym crossoverze",
+      "url": "https://www.ppe.pl/news/434891/mortal-kombat-x-street-fighter-nadchodzi-ed-boon-oficjalnie-o-wyczekiwanym-crossoverze.html",
+      "publishedAt": "2026-11-28T16:31:02+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Czy powstanie Obsesja 2? Rozstrzygnięcie pewnego dylematu przesądzi o powstaniu filmu",
+      "url": "https://www.gram.pl/news/czy-powstanie-obsesja-2-jest-nadzieja-dla-fanow",
+      "publishedAt": "2026-11-28T16:30:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Bez tej postaci trudno wyobrazić sobie Call of Duty. Teraz trafi do filmu?",
+      "url": "https://www.gram.pl/news/bez-tej-postaci-trudno-wyobrazic-sobie-call-of-duty-teraz-trafi-do-filmu",
+      "publishedAt": "2026-11-28T16:15:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Słuchawki z mikrofonem do grania za mniej niż 65 złotych! Taka oferta nie zdarza się często",
+      "url": "https://www.ppe.pl/news/434876/sluchawki-z-mikrofonem-do-grania-za-mniej-niz-65-zlotych-taka-oferta-nie-zdarza-sie-czesto.html",
+      "publishedAt": "2026-11-28T16:06:17+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Takie obsuwy nikt się nie spodziewał! Co z kolejnym Resident Evil?",
+      "url": "https://www.ppe.pl/publicystyka/434863/takie-obsuwy-nikt-sie-nie-spodziewal-co-z-kolejnym-resident-evil.html",
+      "publishedAt": "2026-11-28T16:00:00+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Najpierw 2 sezony serii anime fantasy, a teraz film kinowy. Udostępniono zwiastun pełnometrażowego projektu",
+      "url": "https://pl.ign.com/anime/78306/najpierw-2-sezony-serii-anime-fantasy-a-teraz-film-kinowy-udostepniono-zwiastun-pelnometrazowego-pro",
+      "publishedAt": "2026-11-28T15:55:47+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Gracze Xbox obejdą się smakiem. Nadchodząca gra ominie konsole Microsoftu",
+      "url": "https://www.gram.pl/news/gracze-xbox-obejda-sie-smakiem-nadchodzaca-gra-ominie-konsole-microsoftu",
+      "publishedAt": "2026-11-28T15:30:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Walka o GTA VI na PC trwa w najlepsze",
+      "url": "https://www.gram.pl/news/walka-o-gta-vi-na-pc-trwa-w-najlepsze",
+      "publishedAt": "2026-11-28T15:30:00+00:00"
+    },
+    {
       "source": "ppe",
       "title": "Nowe Yooka-Laylee SPECJALNIE omija Xboksa, bo wydawanie na niego gier się nie opłaca",
       "url": "https://www.ppe.pl/news/434880/nowe-yooka-laylee-specjalnie-omija-xboksa-bo-wydawanie-na-niego-gier-sie-nie-oplaca.html",
       "publishedAt": "2026-11-28T15:23:06+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Obejrzałem polskiego „Wiedźmina” w kinie po 25 latach. Reżyser zdradził, co po premierze powiedział mu Sapkowski",
+      "url": "https://www.gry-online.pl/newsroom/obejrzalem-polskiego-wiedzmina-w-kinie-po-25-latach-rezyser-zdrad/z1324d4",
+      "publishedAt": "2026-11-28T15:20:56+00:00"
     },
     {
       "source": "ppe",
@@ -73,46 +247,10 @@
       "publishedAt": "2026-11-28T14:00:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "Wizjoner, który dał nam kultowe science fiction i rzucił wyzwanie Gwiezdnym wojnom, nakręci nowy film przy użyciu AI",
-      "url": "https://www.gram.pl/news/wizjoner-ktory-dal-nam-kultowe-science-fiction-i-rzucil-wyzwanie-gwiezdnym-wojnom-nakreci-nowy-film-przy-uzyciu-ai",
-      "publishedAt": "2026-11-28T14:00:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "GTA 6 niszczy PS5. Poznaliśmy powód spalonych konsol PlayStation 5?",
-      "url": "https://www.ppe.pl/news/434866/gta-6-niszczy-ps5-poznalismy-powod-spalonych-konsol-playstation-5.html",
-      "publishedAt": "2026-11-28T13:46:00+00:00"
-    },
-    {
       "source": "cdaction",
       "title": "EA zamknęło BioWare, a teraz sprzedaje bluzę z Duncanem. Fani Dragon Age nie kryją oburzenia",
       "url": "https://cdaction.pl/newsy/ea-zamknelo-bioware-a-teraz-sprzedaje-bluze-z-duncanem-fani-dragon-age-nie-kryja-oburzenia/",
       "publishedAt": "2026-11-28T13:45:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Widzowie tłumnie ruszyli do kin. Igrzyska śmierci znów pokazują swoją siłę",
-      "url": "https://www.ppe.pl/news/434861/widzowie-tlumnie-ruszyli-do-kin-igrzyska-smierci-znow-pokazuja-swoja-sile.html",
-      "publishedAt": "2026-11-28T13:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Wielki powrót twórców jednego z najciekawszych science fiction ostatnich lat. Oto zapowiedź nowego serialu",
-      "url": "https://www.gram.pl/news/wielki-powrot-tworcow-jednego-z-najciekawszych-science-fiction-ostatnich-lat-oto-zapowiedz-nowego-serialu",
-      "publishedAt": "2026-11-28T13:30:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Uwielbiany smartfon Motorola z 256 GB, 5200 mAh, AMOLED 120 Hz - poniżej 770 zł",
-      "url": "https://www.ppe.pl/promocje/tech/smartfony-1/434871/uwielbiany-smartfon-motorola-z-256-gb-5200-mah-amoled-120-hz-ponizej-770-zl.html",
-      "publishedAt": "2026-11-28T13:24:13+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Idealna gra na Mikołaja i coopu! LEGO Batman na PS5/XSX/NS2 poniżej 200 zł!",
-      "url": "https://www.ppe.pl/promocje/gry/promocje/434870/idealna-gra-na-mikolaja-i-coopu-lego-batman-na-ps5-xsx-ns2-ponizej-200-zl.html",
-      "publishedAt": "2026-11-28T13:21:52+00:00"
     },
     {
       "source": "ignpl",
@@ -121,46 +259,16 @@
       "publishedAt": "2026-11-28T13:20:17+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Extra cena za lokalizator Samsung SmartTag 2 - za 49 zł zamiast 169 zł za sztukę",
-      "url": "https://www.ppe.pl/promocje/tech/technologie-1/414625/extra-cena-za-lokalizator-samsung-smarttag-2-za-58-zl-za-sztuke.html",
-      "publishedAt": "2026-11-28T13:20:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Spraw sobie Gearsy na PS5 - wersja Reloaded za 89 zł tylko do wyczerpania zapasów",
-      "url": "https://www.ppe.pl/promocje/gry/promocje/415383/spraw-sobie-gearsy-na-ps5-wersja-reloaded-za-89-zl-tylko-do-wyczerpania-zapasow.html",
-      "publishedAt": "2026-11-28T13:19:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Najtańszy soundbar w historii? Hisense HS1000 z 120W, Dolby Audio, DTS, Voice Enhanced za 254 zł + 50 zł",
-      "url": "https://www.ppe.pl/promocje/tech/technologie-1/434869/najtanszy-soundbar-w-historii-hisense-hs1000-z-120w-dolby-audio-dts-voice-enhanced-za-254-zl-50-zl.html",
-      "publishedAt": "2026-11-28T13:18:18+00:00"
-    },
-    {
       "source": "cdaction",
       "title": "Jak łatwo zarobić w GTA 6? Oto najprostsze sposoby na wzbogacenie się",
       "url": "https://cdaction.pl/teksty/jak-latwo-zarobic-w-gta-6-oto-najprostsze-sposoby-na-wzbogacenie-sie/",
       "publishedAt": "2026-11-28T13:16:17+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Rekordowa kwota za The Last of Us Part II Remastered - gra na PS5 w pudełku za 129 zł",
-      "url": "https://www.ppe.pl/promocje/gry/promocje/422296/rekordowa-kwota-za-the-last-of-us-part-ii-remastered-gra-na-ps5-w-pudelku-za-123-zl.html",
-      "publishedAt": "2026-11-28T13:15:00+00:00"
-    },
-    {
       "source": "eurogamer",
-      "title": "It looks like GTA 6's Jason and Mandy might have had a history after all",
+      "title": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
       "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
       "publishedAt": "2026-11-28T13:05:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "GTA 6 wystarczył niewiele ponad tydzień. Inne wielkie hity pracowały na takie wyniki latami",
-      "url": "https://www.gram.pl/news/gta-6-wystarczyl-niewiele-ponad-tydzien-inne-wielkie-hity-pracowaly-na-takie-wyniki-latami",
-      "publishedAt": "2026-11-28T13:00:00+00:00"
     },
     {
       "source": "gryonline",
@@ -175,18 +283,6 @@
       "publishedAt": "2026-11-28T12:58:55+00:00"
     },
     {
-      "source": "gram",
-      "title": "Dramat graczy eFootball. Część z nich straci wszystkie postępy w My League",
-      "url": "https://www.gram.pl/news/dramat-graczy-efootball-czesc-z-nich-straci-wszystkie-postepy-w-my-league",
-      "publishedAt": "2026-11-28T12:45:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Spider-Man wraca do kin z nowymi scenami. Będą powiązane z Avengers: Doomsday",
-      "url": "https://www.gram.pl/news/spider-man",
-      "publishedAt": "2026-11-28T12:30:00+00:00"
-    },
-    {
       "source": "ignpl",
       "title": "GTA 6 wygląda gorzej po ostatniej aktualizacji? Gracze pokazują dowody i łączą to z awariami konsol",
       "url": "https://pl.ign.com/grand-theft-auto-vi/78295/gta-6-wyglada-gorzej-po-ostatniej-aktualizacji-gracze-pokazuja-dowody-i-lacza-to-z-awariami-konsol",
@@ -199,28 +295,10 @@
       "publishedAt": "2026-11-28T12:08:27+00:00"
     },
     {
-      "source": "gram",
-      "title": "14 lat temu wszyscy wróciliśmy do Śródziemia. Mieszane recenzje w cieniu wielkiego kasowego sukcesu",
-      "url": "https://www.gram.pl/news/14-lat-temu-wszyscy-wrocilismy-do-srodziemia-ten-prequel-kultowego-fantasy-okazal-sie-gigantycznym-sukcesem",
-      "publishedAt": "2026-11-28T12:00:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Grafika GTA 6 jest „prawie doskonała”. Jedna rzecz bardziej zachwycała byłego pracownika Rockstara w RDR2",
       "url": "https://www.gry-online.pl/newsroom/grafika-gta-6-jest-prawie-doskonala-jedna-rzecz-bardziej-zachwyca/zf324d2",
       "publishedAt": "2026-11-28T11:46:11+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Robert Downey Jr. wraca do MCU. Kiedy dowiemy się, czy Marvel podołał wyzwaniu?",
-      "url": "https://www.gram.pl/news/robert-downey-jr-wraca-do-mcu-kiedy-dowiemy-sie-czy-marvel-podolal-wyzwaniu",
-      "publishedAt": "2026-11-28T11:45:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Odnalezienie tego sekretu w GTA 6 może okazać się niezwykle przydatne",
-      "url": "https://www.gram.pl/news/odnalezienie-tego-sekretu-w-gta-6-moze-okazac-sie-niezwykle-przydatne",
-      "publishedAt": "2026-11-28T11:30:00+00:00"
     },
     {
       "source": "ignpl",
@@ -241,12 +319,6 @@
       "publishedAt": "2026-11-28T11:12:27+00:00"
     },
     {
-      "source": "gram",
-      "title": "PUBG robi własnego Counter-Strike'a. Zapomnijcie o battle royale",
-      "url": "https://www.gram.pl/news/pubg-robi-wlasnego-counter-strike-a-zapomnijcie-o-battle-royale",
-      "publishedAt": "2026-11-28T11:00:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Największy sukces w karierze Nicolasa Cage’a wreszcie jest w streamingu. Film z 92% na Rotten Tomatoes przyniósł mu Oscara",
       "url": "https://www.gry-online.pl/newsroom/po-latach-najwiekszy-sukces-w-karierze-nicolasa-cagea-ktory-przyn/zd324bb",
@@ -265,18 +337,6 @@
       "publishedAt": "2026-11-28T10:42:15+00:00"
     },
     {
-      "source": "gram",
-      "title": "Ta jedna mechanika z GTA 6 jest od premiery wciąż zepsuta i aż prosi się o łatkę",
-      "url": "https://www.gram.pl/news/ta-jedna-mechanika-z-gta-6-jest-od-premiery-wciaz-zepsuta-i-az-prosi-sie-o-latke",
-      "publishedAt": "2026-11-28T10:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "The Sims 4 z 13 darmowymi DLC. Promocja już ruszyła",
-      "url": "https://www.gram.pl/news/the-sims-4-z-13-darmowymi-dlc-promocja-juz-ruszyla",
-      "publishedAt": "2026-11-28T10:00:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "W 1919 roku w Nowym Jorku wzniesiono dwie piramidy z 12 tysięcy niemieckich hełmów. Ktoś musiał zapłacić rachunek za I wojnę światową",
       "url": "https://www.gry-online.pl/newsroom/w-1919-roku-w-nowym-jorku-wzniesiono-dwie-piramidy-z-12-tysiecy-n/z232454",
@@ -293,12 +353,6 @@
       "title": "„Yves ma rację!”. Tim Sweeney widzi ratunek dla francuskiej branży gier w rewolucji AI Ubisoftu",
       "url": "https://www.gry-online.pl/newsroom/yves-ma-racje-tim-sweeney-widzi-ratunek-dla-francuskiej-branzy-gi/zd324d0",
       "publishedAt": "2026-11-28T09:48:56+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "No Rest for the Wicked pozwoli przetestować system klas. Moon Studios zaprasza do zabawy",
-      "url": "https://www.gram.pl/news/no-rest-for-the-wicked-pozwoli-przetestowac-system-klas-moon-studios-zaprasza-do-zabawy",
-      "publishedAt": "2026-11-28T09:30:00+00:00"
     },
     {
       "source": "ignpl",
@@ -451,12 +505,6 @@
       "publishedAt": "2026-11-27T18:34:38+00:00"
     },
     {
-      "source": "ignpl",
-      "title": "Nowy teaser Avengers: Doomsday pokazuje Steve'a Rogersa w Latverii i być może zdradza imię syna Dooma",
-      "url": "https://pl.ign.com/avengers-doomsday/78281/nowy-teaser-avengers-doomsday-pokazuje-stevea-rogersa-w-latverii-i-byc-moze-zdradza-imie-syna-dooma",
-      "publishedAt": "2026-11-27T18:33:11+00:00"
-    },
-    {
       "source": "pcgamer",
       "title": "Good coffee is one of our last comforts in a cruel universe, which is why I'm tempted by this Black Friday coffee grinder deal",
       "url": "https://www.pcgamer.com/hardware/good-coffee-is-one-of-our-last-comforts-in-a-cruel-universe-which-is-why-im-tempted-by-this-black-friday-coffee-grinder-deal/",
@@ -557,12 +605,6 @@
       "title": "Keep the lighthouse on and the villagers obedient in Glagstone, an eerie island city-builder with Macintosh-style graphics",
       "url": "https://www.rockpapershotgun.com/keep-the-lighthouse-on-and-the-villagers-obedient-in-glagstone-an-eerie-island-city-builder-with-macintosh-style-graphics",
       "publishedAt": "2026-11-27T15:22:50+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Blizzard zmusił graczy WoW-a do walki w trybie PvP. Brzmi absurdalnie, ale część społeczności jest wściekła, bo straciła sposób na łatwe nagrody",
-      "url": "https://www.gry-online.pl/newsroom/blizzard-zmusil-graczy-wow-a-do-walki-w-trybie-pvp-brzmi-absurdal/z4324c8",
-      "publishedAt": "2026-11-27T15:17:05+00:00"
     },
     {
       "source": "eurogamer",
@@ -725,48 +767,6 @@
       "title": "EA removes some live service fluff from Skate and ends seasonal structure \"in favour of regular, agile content updates\"",
       "url": "https://www.eurogamer.net/ea-removes-live-service-skate-seasons",
       "publishedAt": "2026-11-26T20:35:20+00:00"
-    },
-    {
-      "source": "eurogamer",
-      "title": "The Witcher 3's new patch adds 40 cross-platform mods, fixes plenty of game-breaking bugs and \"various lighting issues\"",
-      "url": "https://www.eurogamer.net/the-witcher-3-patch-40-mods-bugs",
-      "publishedAt": "2026-11-26T19:20:50+00:00"
-    },
-    {
-      "source": "rps",
-      "title": "HARK THE GHOUL is a Victorian gothic dungeon crawler RPG that features a trench-coat-wearing rat man who wants to sell you rats a la counterfeit watches",
-      "url": "https://www.rockpapershotgun.com/hark-the-ghoul-is-a-victorian-gothic-dungeon-crawler-rpg-that-features-a-trench-coat-wearing-rat-man-who-wants-to-sell-you-rats-a-la-counterfeit-watches",
-      "publishedAt": "2026-11-26T18:53:30+00:00"
-    },
-    {
-      "source": "eurogamer",
-      "title": "Nioh and Ninja Gaiden studio is using AI for QA, but argues \"that a game becomes fun when crafted by human hands\"",
-      "url": "https://www.eurogamer.net/nioh-ai-qa-game-human-hands",
-      "publishedAt": "2026-11-26T18:14:30+00:00"
-    },
-    {
-      "source": "rps",
-      "title": "Warhammer 40,000: Space Marine 2's latest updates introduces a Weekly Clash mode that shakes up PvP with some constricting modifiers",
-      "url": "https://www.rockpapershotgun.com/warhammer-40000-space-marine-2s-latest-updates-introduces-a-weekly-clash-mode-that-shakes-up-pvp-with-some-constricting-modifiers",
-      "publishedAt": "2026-11-26T17:58:30+00:00"
-    },
-    {
-      "source": "rps",
-      "title": "The Witcher 3 Remastered's latest patch takes aim at mods nicking all of Geralt's possessions, disappearing buildings and an outbreak of \"overly bright red\" NPC leg areas",
-      "url": "https://www.rockpapershotgun.com/the-witcher-3-remastereds-latest-patch-takes-aim-at-mods-nicking-all-of-geralts-possessions-disappearing-buildings-and-an-outbreak-of-overly-bright-red-npc-leg-areas",
-      "publishedAt": "2026-11-26T17:00:00+00:00"
-    },
-    {
-      "source": "rps",
-      "title": "\"This isn't a sign to retreat\": Rockstar's historic union vote has failed, with 75% voting against, but the organisers are going to \"keep fighting\"",
-      "url": "https://www.rockpapershotgun.com/this-isnt-a-sign-to-retreat-rockstars-historic-union-vote-has-failed-with-75-voting-against-but-the-organisers-are-going-to-keep-fighting",
-      "publishedAt": "2026-11-26T16:39:40+00:00"
-    },
-    {
-      "source": "rps",
-      "title": "An apology from RPS",
-      "url": "https://www.rockpapershotgun.com/an-apology-from-rps",
-      "publishedAt": "2026-11-26T16:38:10+00:00"
     },
     {
       "source": "eurogamerpl",
