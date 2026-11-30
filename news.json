@@ -1,10 +1,88 @@
 {
   "articles": [
     {
+      "source": "gram",
+      "title": "Twórcy Until Dawn szykują nowy horror. Zmiana dotychczasowej formuły i... powrót znanej marki?",
+      "url": "https://www.gram.pl/news/tworcy-until-dawn-szykuja-nowy-horror-zmiana-dotychczasowej-formuly-i-powrot-znanej-marki",
+      "publishedAt": "2026-11-29T20:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Rayman 2 lub Rayman 3 powrócą? Ubisoft odpowiada na palące pytania fanów!",
+      "url": "https://www.ppe.pl/news/434989/rayman-2-lub-rayman-3-powroca-ubisoft-odpowiada-na-palace-pytania-fanow.html",
+      "publishedAt": "2026-11-29T20:13:05+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Twórcy MindsEye pozwali youtubera. Nawet jeśli wygra sprawę, może stracić dom",
+      "url": "https://www.gram.pl/news/tworcy-mindseye-pozwali-youtubera-nawet-jesli-wygra-sprawe-moze-stracic-dom",
+      "publishedAt": "2026-11-29T19:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Kroniki lasu. Wildwood (2026) - recenzja filmu [Monolith]. Szczytowe osiągnięcie animacji poklatkowej",
+      "url": "https://www.ppe.pl/recenzje/434928/kroniki-lasu-wildwood-2026-recenzja-filmu-monolith-szczytowe-osiagniecie-animacji-poklatkowej.html",
+      "publishedAt": "2026-11-29T19:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "To może być ostatni rozdział Fortnite. Epic Games rozbudziło spekulacje",
+      "url": "https://www.gram.pl/news/to-moze-byc-ostatni-rozdzial-fortnite-epic-games-rozbudzilo-spekulacje",
+      "publishedAt": "2026-11-29T19:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Xbox Game Development Kit wyciekł? Nowe narzędzia Microsoftu mogą pomóc w nieoficjalnym porcie GTA VI na PC",
+      "url": "https://www.ppe.pl/news/434987/xbox-game-development-kit-wyciekl-nowe-narzedzia-microsoftu-moga-pomoc-w-nieoficjalnym-porcie-gta-vi-na-pc.html",
+      "publishedAt": "2026-11-29T18:47:47+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "\"Wszystko idzie zgodnie z planem\" - mówi szef Bethesdy na temat TES VI zapowiedzianego 8 lat temu",
+      "url": "https://pl.ign.com/xbox-series-x-1/78316/wszystko-idzie-zgodnie-z-planem-mowi-szef-bethesdy-na-temat-tes-vi-zapowiedzianego-8-lat-temu",
+      "publishedAt": "2026-11-29T18:32:41+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Rayman Legends Retold to dopiero początek? Twórcy nie wykluczają kolejnych remake’ów",
+      "url": "https://www.gram.pl/news/rayman-legends-retold-to-dopiero-poczatek-tworcy-nie-wykluczaja-kolejnych-remakeow",
+      "publishedAt": "2026-11-29T18:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Nie żyje Mike Love. Współzałożyciel The Beach Boys i wybitny muzyk miał 85 lat",
+      "url": "https://www.ppe.pl/news/434982/nie-zyje-mike-love-wspolzalozyciel-the-beach-boys-i-wybitny-muzyk-mial-85-lat.html",
+      "publishedAt": "2026-11-29T18:19:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Kolejny symbol upadku BioWare. Tym razem do akcji wkroczyli fani",
+      "url": "https://www.gram.pl/news/kolejny-symbol-upadku-bioware-tym-razem-do-akcji-wkroczyli-fani",
+      "publishedAt": "2026-11-29T18:00:00+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Channing Tatum uważa, że jest „za stary”, by zagrać Gambita w nowym filmie o X-Menach w MCU",
+      "url": "https://pl.ign.com/avengers-doomsday/78315/channing-tatum-uwaza-ze-jest-za-stary-by-zagrac-gambita-w-nowym-filmie-o-x-menach-w-mcu",
+      "publishedAt": "2026-11-29T17:58:47+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Kto zaoferował lepsze gry? PS Plus vs. Xbox Game Pass w listopadzie",
+      "url": "https://www.ppe.pl/publicystyka/434598/kto-zaoferowal-lepsze-gry-ps-plus-vs-xbox-game-pass-w-listopadzie.html",
+      "publishedAt": "2026-11-29T17:50:51+00:00"
+    },
+    {
       "source": "cdaction",
       "title": "Jagex zmusił graczy RuneScape’a do zmiany kont dla bezpieczeństwa. Hakerzy włamali się do systemu niedługo później",
       "url": "https://cdaction.pl/newsy/jagex-zmusil-graczy-runescapea-do-zmiany-kont-dla-bezpieczenstwa-hakerzy-wlamali-sie-do-systemu-niedlugo-pozniej/",
       "publishedAt": "2026-11-29T17:35:41+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "GTA 6 ma pierwszego gracza, który zdobył 100% osiągnięć. Wystarczyło mu zaledwie 9 dni",
+      "url": "https://www.gram.pl/news/aktorka-z-gta-6-z-komentarzem-do-fanow-poswiecilam-prawie-dekade-aby-ozywic-lucie",
+      "publishedAt": "2026-11-29T17:30:00+00:00"
     },
     {
       "source": "ppe",
@@ -121,6 +199,12 @@
       "publishedAt": "2026-11-29T14:00:00+00:00"
     },
     {
+      "source": "gryonline",
+      "title": "Bestsellerowy Hollow Knight otrzyma darmowy dodatek, a do tego nadciągają nowe gry dla fanów Skyrima i Age of Empires",
+      "url": "https://www.gry-online.pl/newsroom/bestsellerowy-hollow-knight-otrzyma-darmowy-dodatek-nadciagaja-no/ze324b3",
+      "publishedAt": "2026-11-29T14:00:00+00:00"
+    },
+    {
       "source": "ppe",
       "title": "Supermassive Games pracuje nad nowym horrorem. Oferta pracy wskazuje na powrót uznanej serii",
       "url": "https://www.ppe.pl/news/434977/supermassive-games-pracuje-nad-nowym-horrorem-oferta-pracy-wskazuje-na-powrot-uznanej-serii.html",
@@ -151,22 +235,10 @@
       "publishedAt": "2026-11-29T13:00:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "Wzruszająca historia dewelopera upamiętniona w GTA 6. Gra skrywała niezwykle wzruszający sekret",
-      "url": "https://www.gram.pl/news/wzruszajaca-historia-dewelopera-upamietniona-w-gta-6-gra-skrywala-niezwykle-wzruszajacy-sekret",
-      "publishedAt": "2026-11-29T13:00:00+00:00"
-    },
-    {
       "source": "ppe",
       "title": "Powrót do Śródziemia na PS5 i Xbox Series X|S coraz bliżej! Middle-earth: The Shadow Bundle z nowym ratingiem",
       "url": "https://www.ppe.pl/news/434976/powrot-do-srodziemia-na-ps5-i-xbox-series-x-s-coraz-blizej-middle-earth-the-shadow-bundle-z-nowym-ratingiem.html",
       "publishedAt": "2026-11-29T12:45:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Twórca kontynuacji Pewnego razu w… Hollywood nie ma problemu z AI. Ale wszyscy mają za to problem z nim",
-      "url": "https://www.gram.pl/news/fincher",
-      "publishedAt": "2026-11-29T12:40:00+00:00"
     },
     {
       "source": "ppe",
@@ -175,58 +247,16 @@
       "publishedAt": "2026-11-29T12:30:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "Z Gran Turismo do GTA 6. Rockstar zatrudnił eksperta, by dopracować model jazdy",
-      "url": "https://www.gram.pl/news/z-gran-turismo-do-gta-6-rockstar-zatrudnil-eksperta-by-dopracowac-model-jazdy",
-      "publishedAt": "2026-11-29T12:30:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Najważniejsza impreza roku - tych 5 gier nie może zabraknąć",
-      "url": "https://www.ppe.pl/publicystyka/434795/najwazniejsza-impreza-roku-tych-5-gier-nie-moze-zabraknac.html",
-      "publishedAt": "2026-11-29T12:00:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Assassin’s Creed od Netflixa pozostanie wierny grom. Reżyser zdradza nowe szczegóły serialu",
-      "url": "https://www.gram.pl/news/assassins-creed-od-netflixa-pozostanie-wierny-grom-rezyser-zdradza-nowe-szczegoly-serialu",
-      "publishedAt": "2026-11-29T12:00:00+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "YouTuber sued by MindsEye developer Build a Rocket Boy says he'll likely lose his home even if he wins",
       "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home",
       "publishedAt": "2026-11-29T11:43:10+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Uncharted w świecie Star Wars? Wyciekła skasowana gra z uniwersum Gwiezdnych Wojen od EA",
-      "url": "https://www.ppe.pl/news/434915/uncharted-w-swiecie-star-wars-wyciekla-skasowana-gra-z-uniwersum-gwiezdnych-wojen-od-ea.html",
-      "publishedAt": "2026-11-29T11:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Po tej obietnicy reżysera nowego Jamesa Bonda, fani serii mogą spać spokojnie",
-      "url": "https://www.gram.pl/news/denis",
-      "publishedAt": "2026-11-29T11:30:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "9 dni wystarczyło, by pierwszy gracz ukończył GTA 6 w 100% i zdobył mityczne osiągnięcie na Xboxach",
       "url": "https://www.gry-online.pl/newsroom/9-dni-wystarczylo-by-pierwszy-gracz-ukonczyl-gta-6-w-100-i-zdobyl/z4324d7",
       "publishedAt": "2026-11-29T11:12:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Akira Kurosawa i Ghost of Tsushima. Jeden z najlepszych filmów samurajskich XXI wieku",
-      "url": "https://www.ppe.pl/publicystyka/434647/akira-kurosawa-i-ghost-of-tsushima-jeden-z-najlepszych-filmow-samurajskich-xxi-wieku.html",
-      "publishedAt": "2026-11-29T11:00:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Historia serii FlatOut. Od wyścigowej legendy do pośmiewiska",
-      "url": "https://www.gram.pl/artykul/historia-serii-flatout-od-wyscigowej-legendy-do-posmiewiska",
-      "publishedAt": "2026-11-29T11:00:00+00:00"
     },
     {
       "source": "gryonline",
@@ -239,18 +269,6 @@
       "title": "Dla tej gry złożyłem najwyższą ofiarę. 15 lat temu To the Moon wywołało we mnie katharsis",
       "url": "https://cdaction.pl/teksty/dla-tej-gry-zlozylem-najwyzsza-ofiare-15-lat-temu-to-the-moon-wywolalo-we-mnie-katharsis/",
       "publishedAt": "2026-11-29T11:00:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Sześć lat temu w grach wideo wszystko się zmieniło",
-      "url": "https://www.ppe.pl/publicystyka/434972/szesc-lat-temu-w-grach-wideo-wszystko-sie-zmienil.html",
-      "publishedAt": "2026-11-29T10:38:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Marvel wreszcie rusza z wyczekiwanym sequelem! Fani czekali na tę wiadomość od pięciu lat",
-      "url": "https://www.ppe.pl/news/434910/marvel-wreszcie-rusza-z-wyczekiwanym-sequelem-fani-czekali-na-te-wiadomosc-od-pieciu-lat.html",
-      "publishedAt": "2026-11-29T10:30:00+00:00"
     },
     {
       "source": "gryonline",
@@ -302,7 +320,7 @@
     },
     {
       "source": "rps",
-      "title": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
+      "title": "Subnautica 2 will be getting its first big update next week, with a Leviathan overhaul, an amphibious mech suit and more",
       "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
       "publishedAt": "2026-11-28T22:52:00+00:00"
     },
@@ -433,12 +451,6 @@
       "publishedAt": "2026-11-28T11:22:41+00:00"
     },
     {
-      "source": "ignpl",
-      "title": "Manni L. Perez, aktorka wcielająca się w Lucię, wydała pierwsze oświadczenie od premiery GTA 6",
-      "url": "https://pl.ign.com/grand-theft-auto-vi/78291/manni-l-perez-aktorka-wcielajaca-sie-w-lucie-wydala-pierwsze-oswiadczenie-od-premiery-gta-6",
-      "publishedAt": "2026-11-28T11:12:27+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Największy sukces w karierze Nicolasa Cage’a wreszcie jest w streamingu. Film z 92% na Rotten Tomatoes przyniósł mu Oscara",
       "url": "https://www.gry-online.pl/newsroom/po-latach-najwiekszy-sukces-w-karierze-nicolasa-cagea-ktory-przyn/zd324bb",
@@ -475,12 +487,6 @@
       "publishedAt": "2026-11-28T09:48:56+00:00"
     },
     {
-      "source": "ignpl",
-      "title": "GTA 6 miało zabić wydania pudełkowe bez płyty, a pobiło rekordy w Europie. Najlepszy wynik w Wielkiej Brytanii od 2019 roku",
-      "url": "https://pl.ign.com/grand-theft-auto-vi/78286/gta-6-mialo-zabic-wydania-pudelkowe-bez-plyty-a-pobilo-rekordy-w-europie-najlepszy-wynik-w-wielkiej",
-      "publishedAt": "2026-11-28T09:25:06+00:00"
-    },
-    {
       "source": "cdaction",
       "title": "Black Friday, Sniper Ghost Warrior Contracts 2 i inne. Darmowe gry i okazje w tym tygodniu",
       "url": "https://cdaction.pl/newsy/black-friday-darmowe-gry-i-okazje-w-tym-tygodniu/",
@@ -497,12 +503,6 @@
       "title": "Następca Mass Effecta otrzymał wymagania sprzętowe. Karta graficzna za 10 tysięcy potrzebna do grania w 4K",
       "url": "https://cdaction.pl/newsy/nastepca-mass-effecta-otrzymal-wymagania-sprzetowe-karta-graficzna-za-10-tysiecy-potrzebna-do-grania-w-4k/",
       "publishedAt": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Reacher, sezon 5: Nowy przeciwnik Alana Ritchsona ma 1,98 m wzrostu i słynie z imponującej postury",
-      "url": "https://www.gry-online.pl/newsroom/reacher-sezon-5-nowy-przeciwnik-alana-ritchsona-ma-198-m-wzrostu/z83249f",
-      "publishedAt": "2026-11-28T05:50:00+00:00"
     },
     {
       "source": "pcgamer",
