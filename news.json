@@ -1,6 +1,90 @@
 {
   "articles": [
     {
+      "source": "gryonline",
+      "title": "Blisko 44 miliony graczy GTA 6 na samym PS5. Twórcy mówią, na jakie szalone detale poszły lata prac",
+      "url": "https://www.gry-online.pl/newsroom/blisko-44-miliony-graczy-gta-6-na-samym-ps5-tworcy-mowia-na-jakie/z6324d9",
+      "publishedAt": "2026-11-30T08:03:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Microsoft zdecydował. To koniec ZeniMax Media",
+      "url": "https://www.gram.pl/news/microsoft-zdecydowal-to-koniec-zenimax-media",
+      "publishedAt": "2026-11-30T08:00:00+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Nikt nie ogląda nowej magicznej animacji Disneya. Kina świecą pustkami",
+      "url": "https://pl.ign.com/filmy/78318/nikt-nie-oglada-nowej-magicznej-animacji-disneya-kina-swieca-pustkami",
+      "publishedAt": "2026-11-30T07:58:32+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "The Elder Scrolls 6: Sentinel jest już w pełnej produkcji. Todd Howard potwierdził to, co fani wiedzieli od dawna",
+      "url": "https://cdaction.pl/newsy/the-elder-scrolls-6-sentinel-jest-juz-w-pelnej-produkcji-todd-howard-potwierdzil-to-co-fani-wiedzieli-od-dawna/",
+      "publishedAt": "2026-11-30T07:56:09+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Kiedy premiera The Elder Scrolls 6? Todd Howard zabrał głos i rozczarował fanów",
+      "url": "https://www.ppe.pl/news/434985/kiedy-premiera-the-elder-scrolls-6-todd-howard-zabral-glos-i-rozczarowal-fanow.html",
+      "publishedAt": "2026-11-30T07:40:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Teraz nawet Christopher Nolan broni największej klapy Warner Bros. od lat",
+      "url": "https://www.gram.pl/news/teraz-nawet-christopher-nolan-broni-najwiekszej-klapy-warner-bros-od-lat",
+      "publishedAt": "2026-11-30T07:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "GTA 6 wygląda gorzej po aktualizacji? Gracze odkryli prosty sposób na przywrócenie grafiki na PS5",
+      "url": "https://www.ppe.pl/news/434984/gta-6-wyglada-gorzej-po-aktualizacji-gracze-odkryli-prosty-sposob-na-przywrocenie-grafiki-na-ps5.html",
+      "publishedAt": "2026-11-30T07:20:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Todd Howard zabrał głos! Dobre wieści dla wyczekujących The Elder Scrolls 6",
+      "url": "https://www.gram.pl/news/todd-howard-zabral-glos-dobre-wiesci-dla-wyczekujacych-the-elder-scrolls-6",
+      "publishedAt": "2026-11-30T07:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Masz Netflix... to możesz w przyszłości płacić za TVP. W pierwszym kraju opłata wyniesie prawie 1000 zł",
+      "url": "https://www.ppe.pl/news/434988/masz-netflix-to-mozesz-w-przyszlosci-placic-za-tvp-w-pierwszym-kraju-oplata-wyniesie-prawie-1000-zl.html",
+      "publishedAt": "2026-11-30T06:50:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "7 lat po premierze i taki wynik. Rockstar Games znów zachwyca popularnością swojej gry",
+      "url": "https://www.ppe.pl/news/434994/7-lat-po-premierze-i-taki-wynik-rockstar-games-znow-zachwyca-popularnoscia-swojej-gry.html",
+      "publishedAt": "2026-11-30T06:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "PlayStation rozdaje pieniądze graczom PS5! Nowa promocja w PS Store pozwala zgarnąć dodatkowy bonus",
+      "url": "https://www.ppe.pl/news/434993/playstation-rozdaje-pieniadze-graczom-ps5-nowa-promocja-w-ps-store-pozwala-zgarnac-dodatkowy-bonus.html",
+      "publishedAt": "2026-11-30T06:05:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Nowość Amazon Prime Video podbiła Polskę! Natychmiastowy TOP 1 i... bombardowanie recenzji?!",
+      "url": "https://www.ppe.pl/news/434990/nowosc-amazon-prime-video-podbila-polske-natychmiastowy-top-1-i-bombardowanie-recenzji.html",
+      "publishedAt": "2026-11-30T05:40:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "GTA 6 wykańcza nie tylko PS5? Nawet DualSense ma problem z grą Rockstar Games",
+      "url": "https://www.ppe.pl/news/434986/gta-6-wykancza-nie-tylko-ps5-nawet-dualsense-ma-problem-z-gra-rockstar-games.html",
+      "publishedAt": "2026-11-30T05:10:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Sony zwraca pieniądze za GTA 6! KATASTROFA Rockstar i problemy na PS5",
+      "url": "https://www.ppe.pl/news/434992/sony-zwraca-pieniadze-za-gta-6-katastrofa-rockstar-i-problemy-na-ps5.html",
+      "publishedAt": "2026-11-30T04:44:00+00:00"
+    },
+    {
       "source": "gram",
       "title": "Twórcy Until Dawn szykują nowy horror. Zmiana dotychczasowej formuły i... powrót znanej marki?",
       "url": "https://www.gram.pl/news/tworcy-until-dawn-szykuja-nowy-horror-zmiana-dotychczasowej-formuly-i-powrot-znanej-marki",
@@ -169,82 +253,16 @@
       "publishedAt": "2026-11-29T14:59:35+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Twórca Wiedźmina 4 i Cyberpunk 2077 jest ZACHWYCONY GTA VI. Gra pozwala spojrzeć na przyszłość branży",
-      "url": "https://www.ppe.pl/news/434979/tworca-wiedzmina-4-i-cyberpunk-2077-jest-zachwycony-gta-vi-gra-pozwala-spojrzec-na-przyszlosc-branzy.html",
-      "publishedAt": "2026-11-29T14:45:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "GTA 6 z mocnym startem nawet w Japonii! Cały świat szaleje za nowym hitem Rockstara",
-      "url": "https://www.ppe.pl/news/434975/gta-6-z-mocnym-startem-nawet-w-japonii-caly-swiat-szaleje-za-nowym-hitem-rockstara.html",
-      "publishedAt": "2026-11-29T14:30:00+00:00"
-    },
-    {
       "source": "gram",
       "title": "\"To idioci\". Michael z GTA 5 ostro o tych, którzy zarzucają GTA 6 „woke”",
       "url": "https://www.gram.pl/news/to-idioci-michael-z-gta-5-ostro-o-tych-ktorzy-zarzucaja-gta-6-woke",
       "publishedAt": "2026-11-29T14:30:00+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Brak tego “remake’u” do dziś dziwi najbardziej",
-      "url": "https://www.ppe.pl/publicystyka/434978/brak-tego-remake-u-do-dzis-dziwi-najbardziej.html",
-      "publishedAt": "2026-11-29T14:00:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Minęło 40 lat od premiery jednego z najlepszych horrorów science fiction na podstawie Lovecrafta. Ten film pokazał, jak uwspółcześnić klasykę",
-      "url": "https://www.gram.pl/news/minelo-40-lat-od-premiery-jednego-z-najlepszych-horrorow-science-fiction-na-podstawie-lovecrafta-ten-film-pokazal-jak-uwspolczesnic-klasyke",
-      "publishedAt": "2026-11-29T14:00:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Bestsellerowy Hollow Knight otrzyma darmowy dodatek, a do tego nadciągają nowe gry dla fanów Skyrima i Age of Empires",
       "url": "https://www.gry-online.pl/newsroom/bestsellerowy-hollow-knight-otrzyma-darmowy-dodatek-nadciagaja-no/ze324b3",
       "publishedAt": "2026-11-29T14:00:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Supermassive Games pracuje nad nowym horrorem. Oferta pracy wskazuje na powrót uznanej serii",
-      "url": "https://www.ppe.pl/news/434977/supermassive-games-pracuje-nad-nowym-horrorem-oferta-pracy-wskazuje-na-powrot-uznanej-serii.html",
-      "publishedAt": "2026-11-29T13:45:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Dwayne „The Rock” Johnson kończy z wrestlingiem? Po 30 latach na ringu ten gest wygląda jak pożegnanie",
-      "url": "https://www.gram.pl/news/dwayne-the-rock-johnson-konczy-z-wrestlingiem-po-30-latach-na-ringu-ten-gest-wyglada-jak-pozegnanie",
-      "publishedAt": "2026-11-29T13:40:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Gracze Mario Kart World mają powód, by wrócić. Nintendo dorzuciło sporo nowości",
-      "url": "https://www.ppe.pl/news/434974/gracze-mario-kart-world-maja-powod-by-wrocic-nintendo-dorzucilo-sporo-nowosci.html",
-      "publishedAt": "2026-11-29T13:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "GTA 6 straciło 89% widowni na streamach. Wystarczył niewiele ponad tydzień",
-      "url": "https://www.gram.pl/news/gta-6-stracilo-89-widowni-na-streamach-wystarczyl-niewiele-ponad-tydzien",
-      "publishedAt": "2026-11-29T13:30:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Najważniejsze premiery grudnia na streamingach. Tych seriali nie możecie przegapić!",
-      "url": "https://www.ppe.pl/publicystyka/434280/najwazniejsze-premiery-grudnia-na-streamingach-tych-seriali-nie-mozecie-przegapic.html",
-      "publishedAt": "2026-11-29T13:00:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Powrót do Śródziemia na PS5 i Xbox Series X|S coraz bliżej! Middle-earth: The Shadow Bundle z nowym ratingiem",
-      "url": "https://www.ppe.pl/news/434976/powrot-do-srodziemia-na-ps5-i-xbox-series-x-s-coraz-blizej-middle-earth-the-shadow-bundle-z-nowym-ratingiem.html",
-      "publishedAt": "2026-11-29T12:45:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Nowy Assassin’s Creed nabiera kształtów. Twórca składa graczom ważną obietnicę",
-      "url": "https://www.ppe.pl/news/434973/nowy-assassin-s-creed-nabiera-ksztaltow-tworca-sklada-graczom-wazna-obietnice.html",
-      "publishedAt": "2026-11-29T12:30:00+00:00"
     },
     {
       "source": "eurogamer",
@@ -386,7 +404,7 @@
     },
     {
       "source": "cdaction",
-      "title": "EA zamknęło BioWare, a teraz sprzedaje bluzę z Duncanem. Fani Dragon Age nie kryją oburzenia",
+      "title": "EA zamknęło BioWare, a teraz sprzedaje bluzę z Duncanem. Fani Dragon Age’a nie kryją oburzenia",
       "url": "https://cdaction.pl/newsy/ea-zamknelo-bioware-a-teraz-sprzedaje-bluze-z-duncanem-fani-dragon-age-nie-kryja-oburzenia/",
       "publishedAt": "2026-11-28T13:45:00+00:00"
     },
@@ -445,12 +463,6 @@
       "publishedAt": "2026-11-28T11:23:21+00:00"
     },
     {
-      "source": "ignpl",
-      "title": "Reżyser Wschodu słońca w dniu dożynek zdradza, że każdy film z serii Igrzyska śmierci początkowo dostawał kategorię R",
-      "url": "https://pl.ign.com/the-hunger-games-sunrise-on-the-reaping/78293/rezyser-wschodu-slonca-w-dniu-dozynek-zdradza-ze-kazdy-film-z-serii-igrzyska-smierci-poczatkowo-dost",
-      "publishedAt": "2026-11-28T11:22:41+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Największy sukces w karierze Nicolasa Cage’a wreszcie jest w streamingu. Film z 92% na Rotten Tomatoes przyniósł mu Oscara",
       "url": "https://www.gry-online.pl/newsroom/po-latach-najwiekszy-sukces-w-karierze-nicolasa-cagea-ktory-przyn/zd324bb",
@@ -491,12 +503,6 @@
       "title": "Black Friday, Sniper Ghost Warrior Contracts 2 i inne. Darmowe gry i okazje w tym tygodniu",
       "url": "https://cdaction.pl/newsy/black-friday-darmowe-gry-i-okazje-w-tym-tygodniu/",
       "publishedAt": "2026-11-28T09:00:00+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Pełnoprawne GTA w kieszeni w 2005 roku robiło kosmiczne wrażenie. Liberty City Stories pokazało prawdziwą moc PSP",
-      "url": "https://www.gry-online.pl/newsroom/pelnoprawne-gta-w-kieszeni-w-2005-roku-robilo-kosmiczne-wrazenie/z4324b9",
-      "publishedAt": "2026-11-28T08:00:00+00:00"
     },
     {
       "source": "cdaction",
@@ -665,12 +671,6 @@
       "title": "2. sezon „Rycerzy Doliny Rozdupy” Walaszka jest średni, czyli super [RECENZJA]",
       "url": "https://cdaction.pl/kultura/2-sezon-rycerzy-doliny-rozdupy-walaszka-jest-sredni-czyli-super-recenzja/",
       "publishedAt": "2026-11-27T15:15:43+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Współtwórca Path of Exile ostrzega, że branża gier zmierza w kierunku katastrofy. „Kiedyś granie było lepszym doświadczeniem”",
-      "url": "https://cdaction.pl/newsy/wspoltworca-path-of-exile-ostrzega-ze-branza-gier-zmierza-w-kierunku-katastrofy-kiedys-granie-bylo-lepszym-doswiadczeniem/",
-      "publishedAt": "2026-11-27T15:10:59+00:00"
     },
     {
       "source": "eurogamerpl",
