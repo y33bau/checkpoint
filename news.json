@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "source": "pcgamer",
+      "title": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
+      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+      "publishedAt": "2026-12-05T00:41:02+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
+      "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+      "publishedAt": "2026-12-04T23:38:18+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "PUBG creator's studio quietly filed for bankruptcy and ceased operations in August",
+      "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/",
+      "publishedAt": "2026-12-04T22:13:26+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Zakaz tworzenia poradników i publikowania materiałów. Twórcy nowego Professora Laytona zaskakują",
+      "url": "https://www.ppe.pl/news/435558/zakaz-tworzenia-poradnikow-i-publikowania-materialow-tworcy-nowego-professora-laytona-zaskakuja.html",
+      "publishedAt": "2026-12-04T20:55:08+00:00"
+    },
+    {
       "source": "ppe",
       "title": "Za GTA VI stoi ogromny sukces, ale za kulisami Rockstara trwa zupełnie inna historia",
       "url": "https://www.ppe.pl/publicystyka/435046/za-gta-vi-stoi-ogromny-sukces-ale-za-kulisami-rockstara-trwa-zupelnie-inna-historia.html",
@@ -17,6 +41,12 @@
       "title": "Netflix przejmie NAJWIĘKSZY HIT 2026 roku! Film zarobił najwięcej i zmierza do streamingu",
       "url": "https://www.ppe.pl/news/435554/netflix-przejmie-najwiekszy-hit-2026-roku-film-zarobil-najwiecej-i-zmierza-do-streamingu.html",
       "publishedAt": "2026-12-04T20:28:17+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "W Warszawie może powstać ulica Geralta z Rivii. Radni dali zielone światło",
+      "url": "https://www.gram.pl/news/w-warszawie-moze-powstac-ulica-geralta-z-rivii-radni-dali-zielone-swiatlo",
+      "publishedAt": "2026-12-04T20:20:00+00:00"
     },
     {
       "source": "eurogamer",
@@ -295,12 +325,6 @@
       "publishedAt": "2026-12-04T16:49:10+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Marvel's Wolverine otrzymał sporo nowości. Twórcy udostępnili je za darmo",
-      "url": "https://www.ppe.pl/news/435539/marvel-s-wolverine-otrzymal-sporo-nowosci-tworcy-udostepnili-je-za-darmo.html",
-      "publishedAt": "2026-12-04T16:41:28+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Szalenie ambitna gra survivalowa z otwartym światem pociągnęła swoich twórców na samo dno. To koniec PlayerUnknown Productions",
       "url": "https://www.gry-online.pl/newsroom/szalenie-ambitna-gra-survivalowa-z-otwartym-swiatem-pociagnela-sw/zf325ad",
@@ -338,7 +362,7 @@
     },
     {
       "source": "pcgamer",
-      "title": "AMD says neural rendering is in the works to match Nvidia – and of backporting FSR, 'we did it for love'",
+      "title": "AMD says neural rendering is in the works to match Nvidia—and of backporting FSR, 'we did it for love'",
       "url": "https://www.pcgamer.com/hardware/graphics-cards/amd-says-neural-rendering-is-in-the-works-to-match-nvidia-and-of-backporting-fsr-we-did-it-for-love/",
       "publishedAt": "2026-12-04T16:10:04+00:00"
     },
@@ -481,12 +505,6 @@
       "publishedAt": "2026-12-04T14:20:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "Amerykański Instytut Filmowy typuje filmy roku. Tylko co na liście robi ta klapa science fiction?",
-      "url": "https://www.gram.pl/news/amerykanski-instytut-filmowy-typuje-filmy-roku-tylko-co-na-liscie-robi-ta-klapa-science-fiction",
-      "publishedAt": "2026-12-04T14:10:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "W morzu zachwytów nad GTA 6 jeden element gry doprowadza fanów do szału. „Nie pojmuję, jakim cudem to spełnia ich standardy”",
       "url": "https://www.gry-online.pl/newsroom/w-morzu-zachwytow-nad-gta-6-jeden-element-gry-doprowadza-fanow-do/z73259d",
@@ -625,12 +643,6 @@
       "publishedAt": "2026-12-04T11:00:00+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "Dispatch season 2 is in development, and 'your choices from Season 1' will matter",
-      "url": "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/",
-      "publishedAt": "2026-12-04T10:58:49+00:00"
-    },
-    {
       "source": "eurogamerpl",
       "title": "Nowe Divinity ma przebić Baldur's Gate 3 pod każdym względem. Larian zapowiada wielkie zmiany",
       "url": "https://www.eurogamer.pl/nowe-divinity-ma-przebic-baldurs-gate-3-pod-kazdym-wzgledem-larian-zapowiada-wielkie-zmiany",
@@ -671,18 +683,6 @@
       "title": "Ksenomorfy powracają! Alien: Trilogy – Definitive Edition to kolejny remaster autorstwa Nightdive Studios",
       "url": "https://cdaction.pl/newsy/ksenomorfy-powracaja-alien-trilogy-definitive-edition-to-kolejny-remaster-autorstwa-nightdive-studios/",
       "publishedAt": "2026-12-04T09:30:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "How to get the Gallivanter Baller ST-D in GTA 6",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
-      "publishedAt": "2026-12-04T05:24:23+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "All active Petit Planet codes for December 2026 at launch",
-      "url": "https://www.pcgamer.com/games/life-sim/petit-planet-codes/",
-      "publishedAt": "2026-12-04T04:38:58+00:00"
     },
     {
       "source": "rps",
