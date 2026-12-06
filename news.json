@@ -1,6 +1,30 @@
 {
   "articles": [
     {
+      "source": "pcgamer",
+      "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
+      "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+      "publishedAt": "2026-12-06T00:14:51+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Gothic 3 Classic - recenzja gry. Powrót na stare śmieci, ze starymi błędami",
+      "url": "https://www.ppe.pl/recenzje/435332/gothic-3-classic-recenzja-gry-powrot-na-stare-smieci-ze-starymi-bledami.html",
+      "publishedAt": "2026-12-05T21:48:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
+      "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
+      "publishedAt": "2026-12-05T21:02:14+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
+      "url": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
+      "publishedAt": "2026-12-05T20:46:28+00:00"
+    },
+    {
       "source": "ppe",
       "title": "Nowy Mortal Kombat OFICJALNIE! Ed Boon potwierdza pracę nad nową odsłoną serii i podaje ważny szczegół",
       "url": "https://www.ppe.pl/news/435641/nowy-mortal-kombat-oficjalnie-ed-boon-potwierdza-prace-nad-nowa-odslona-serii-i-podaje-wazny-szczegol.html",
@@ -170,7 +194,7 @@
     },
     {
       "source": "ppe",
-      "title": "Czy będą  nowe gry o zombie? Ta moda powoli przemija",
+      "title": "Czy będą nowe gry o zombie? Ta moda powoli przemija",
       "url": "https://www.ppe.pl/publicystyka/435631/czy-beda-nowe-gry-o-zombie-ta-moda-powoli-przemija.html",
       "publishedAt": "2026-12-05T16:00:00+00:00"
     },
@@ -281,12 +305,6 @@
       "title": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
       "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
       "publishedAt": "2026-12-05T13:53:04+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Denis Villeneuve kompletuje obsadę Jamesa Bonda. Kolejne nazwisko może rozpalić fanów...",
-      "url": "https://www.ppe.pl/news/435625/denis-villeneuve-kompletuje-obsade-jamesa-bonda-kolejne-nazwisko-moze-rozpalic-fanow.html",
-      "publishedAt": "2026-12-05T13:30:00+00:00"
     },
     {
       "source": "gryonline",
@@ -505,22 +523,10 @@
       "publishedAt": "2026-12-04T19:00:00+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "Darktide's new Sisters of Battle class can whip teammates to make them fight harder: 'This is lifted straight from the tabletop game'",
-      "url": "https://www.pcgamer.com/games/fps/darktides-new-sisters-of-battle-class-can-whip-teammates-to-make-them-fight-harder-this-is-lifted-straight-from-the-tabletop-game/",
-      "publishedAt": "2026-12-04T19:00:00+00:00"
-    },
-    {
       "source": "eurogamerpl",
       "title": "Rockstar nie poszedł na skróty. Liczba unikalnych NPC-ów w GTA 6 robi wrażenie",
       "url": "https://www.eurogamer.pl/rockstar-nie-poszedl-na-skroty-liczba-unikalnych-npc-ow-w-gta-6-robi-wrazenie",
       "publishedAt": "2026-12-04T18:49:20+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters",
-      "url": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
-      "publishedAt": "2026-12-04T18:34:37+00:00"
     },
     {
       "source": "cdaction",
@@ -539,12 +545,6 @@
       "title": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
       "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
       "publishedAt": "2026-12-04T17:58:20+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
-      "publishedAt": "2026-12-04T17:29:48+00:00"
     },
     {
       "source": "eurogamerpl",
