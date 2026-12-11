@@ -1,10 +1,538 @@
 {
   "articles": [
     {
+      "source": "pcgamer",
+      "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
+      "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
+      "publishedAt": "2026-12-11T22:48:52+00:00"
+    },
+    {
       "source": "ppe",
-      "title": "Keanu Reeves w Cyberpunk: Night City Stories. Poznajcie nowy projekt CD Projekt RED",
-      "url": "https://www.ppe.pl/news/436273/keanu-reeves-w-cyberpunk-night-city-stories-poznajcie-nowy-projekt-cd-projekt-red.html",
-      "publishedAt": "2026-12-11T05:43:00+00:00"
+      "title": "Sony przejmie japońskiego giganta? PlayStation z MEGA ważną inwestycją",
+      "url": "https://www.ppe.pl/news/436224/sony-przejmie-japonskiego-giganta-playstation-z-mega-wazna-inwestycja.html",
+      "publishedAt": "2026-12-11T22:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Guns of Eschaton - recenzja gry. Bardzo dziki, nudny zachód",
+      "url": "https://www.ppe.pl/recenzje/436232/guns-of-eschaton-recenzja-gry-bardzo-dziki-nudny-zachod.html",
+      "publishedAt": "2026-12-11T21:30:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Co jeszcze wiemy o Wiedźminie 4? Nowy merch, postać Lady Gagi i inne wiadomości",
+      "url": "https://cdaction.pl/newsy/co-jeszcze-wiemy-o-wiedzminie-4-nowy-merch-postac-lady-gagi-i-inne-wiadomosci/",
+      "publishedAt": "2026-12-11T21:15:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Darmowy dodatek Hollow Knight: Silksong - Sea of Sorrow już dostępny. Gra podbiła Steam",
+      "url": "https://www.ppe.pl/news/436372/darmowy-dodatek-hollow-knight-silksong-sea-of-sorrow-juz-dostepny-gra-podbila-steam.html",
+      "publishedAt": "2026-12-11T21:00:26+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "We wrześniu w kinach, a już dzisiaj na HBO Max. HIT z błyskawiczną premierą w streamingu",
+      "url": "https://www.ppe.pl/news/436227/we-wrzesniu-w-kinach-a-juz-dzisiaj-na-hbo-max-hit-z-blyskawiczna-premiera-w-streamingu.html",
+      "publishedAt": "2026-12-11T20:59:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
+      "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+      "publishedAt": "2026-12-11T20:56:18+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Wiedźmin 4 i CD Projekt RED oskarżeni o „rusofobię”. Rosjanie krytykują Polaków",
+      "url": "https://www.ppe.pl/news/436368/wiedzmin-4-i-cd-projekt-red-oskarzeni-o-rusofobie-rosjanie-krytykuja-polakow.html",
+      "publishedAt": "2026-12-11T20:30:17+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "The 6 biggest no-shows of The Game Awards",
+      "url": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
+      "publishedAt": "2026-12-11T20:19:01+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Jak remake BioShocka chce ulepszyć klasyk - „Gdybyśmy nie spisywali największych zarzutów i nie próbowali ich naprawić, popełnilibyśmy błąd”",
+      "url": "https://pl.ign.com/bioshock/78899/jak-remake-bioshocka-chce-ulepszyc-klasyk-gdybysmy-nie-spisywali-najwiekszych-zarzutow-i-nie-probowa",
+      "publishedAt": "2026-12-11T20:09:22+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
+      "url": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
+      "publishedAt": "2026-12-11T20:06:20+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Bunt (2026) - recenzja serialu [Netflix]. Borys Szyc w życiowej formie",
+      "url": "https://www.ppe.pl/recenzje/436160/bunt-2026-recenzja-serialu-netflix-borys-szyc-w-zyciowej-formie.html",
+      "publishedAt": "2026-12-11T20:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "To najważniejsza premiera grudnia!? Path of Exile 2 już dostępne ZA DARMO!",
+      "url": "https://www.ppe.pl/news/436369/to-najwazniejsza-premiera-grudnia-path-of-exile-2-juz-dostepne-za-darmo.html",
+      "publishedAt": "2026-12-11T19:57:00+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "„To opowieść o moralności i śmiertelności” - BioShock Memento Mori ponownie zgłębi fundamentalne motywy serii",
+      "url": "https://pl.ign.com/bioshock-memento-mori/78896/to-opowiesc-o-moralnosci-i-smiertelnosci-bioshock-memento-mori-ponownie-zglebi-fundamentalne-motywy",
+      "publishedAt": "2026-12-11T19:54:21+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "„Widzieliśmy wszystkie plotki” - zwiastun BioShock Memento Mori celowo chce was zmylić",
+      "url": "https://pl.ign.com/bioshock-memento-mori/78898/widzielismy-wszystkie-plotki-zwiastun-bioshock-memento-mori-celowo-chce-was-zmylic",
+      "publishedAt": "2026-12-11T19:52:43+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "BioShock Memento Mori Screenshots",
+      "url": "https://pl.ign.com/bioshock-memento-mori/78897/bioshock-memento-mori-screenshots",
+      "publishedAt": "2026-12-11T19:52:43+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "How to reach Gamorga in Silksong",
+      "url": "https://www.pcgamer.com/games/action/silksong-gamorga-bugs-adrift/",
+      "publishedAt": "2026-12-11T19:51:47+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Reżyser Wiedźmina 4 o przeskoku generacyjnym na miarę GTA 5 i GTA 6: „Na pewno skala i szczegółowość”",
+      "url": "https://pl.ign.com/the-witcher-iv/78895/rezyser-wiedzmina-4-o-przeskoku-generacyjnym-na-miare-gta-5-i-gta-6-na-pewno-skala-i-szczegolowosc",
+      "publishedAt": "2026-12-11T19:40:22+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Wszystkie różnice i podobieństwa, jakie do tej pory wyłapaliśmy w Star Wars: Knights of the Old Republic Remake",
+      "url": "https://pl.ign.com/star-wars-knights-of-the-old-republic-remake/78894/wszystkie-roznice-i-podobienstwa-jakie-do-tej-pory-wylapalismy-w-star-wars-knights-of-the-old-republ",
+      "publishedAt": "2026-12-11T19:39:49+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Armored Core: Prisoner's Vigil - First Screenshots",
+      "url": "https://pl.ign.com/armored-core-prisoners-vigil/78893/armored-core-prisoners-vigil-first-screenshots",
+      "publishedAt": "2026-12-11T19:39:26+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Armored Core: Prisoner's Vigil - wszystko, co FromSoftware zdradziło o swojej największej grze o mechach, w tym o nowym lore, broniach i kooperacji",
+      "url": "https://pl.ign.com/armored-core-prisoners-vigil/78892/armored-core-prisoners-vigil-wszystko-co-fromsoftware-zdradzilo-o-swojej-najwiekszej-grze-o-mechach",
+      "publishedAt": "2026-12-11T19:39:26+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Gdzie rozgrywa się akcja gry Wiedźmin 4? Wszystko, co wiemy o mapie i świecie",
+      "url": "https://pl.ign.com/the-witcher-iv/78891/gdzie-rozgrywa-sie-akcja-gry-wiedzmin-4-wszystko-co-wiemy-o-mapie-i-swiecie",
+      "publishedAt": "2026-12-11T19:35:19+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Big Walk Developer Jake Strasser Accepts the Games for Impact Award at The Game Awards 2026",
+      "url": "https://pl.ign.com/big-walk/78885/big-walk-developer-jake-strasser-accepts-the-games-for-impact-award-at-the-game-awards-2026",
+      "publishedAt": "2026-12-11T19:33:35+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Microsoft wydał oświadczenie po apelu twórcy Big Walk o bojkot Xboksa na gali The Game Awards",
+      "url": "https://pl.ign.com/big-walk/78884/microsoft-wydal-oswiadczenie-po-apelu-tworcy-big-walk-o-bojkot-xboksa-na-gali-the-game-awards",
+      "publishedAt": "2026-12-11T19:33:35+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Ken Levine pomógł w pracach nad BioShock Remake. Rod Fergusson ujawnił szczegóły",
+      "url": "https://www.ppe.pl/news/436373/ken-levine-pomogl-w-pracach-nad-bioshock-remake-rod-fergusson-ujawnil-szczegoly.html",
+      "publishedAt": "2026-12-11T19:32:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Na Wiedźmina 4 jeszcze poczekamy. Ale już teraz możemy posłuchać muzyki, która będzie nam towarzyszyć w grze",
+      "url": "https://www.gram.pl/news/na-wiedzmina-4-jeszcze-poczekamy-ale-juz-teraz-mozemy-posluchac-muzyki-ktora-bedzie-nam-towarzyszyc-w-grze",
+      "publishedAt": "2026-12-11T19:30:00+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Persona 6 Character Tease - The Game Awards 2026",
+      "url": "https://pl.ign.com/persona-6/78890/persona-6-character-tease-the-game-awards-2026",
+      "publishedAt": "2026-12-11T19:22:39+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Fani reagują na zajawkę bohatera Persona 6 i spierają się, czy widzieliśmy Velvet Room",
+      "url": "https://pl.ign.com/persona-6/78889/fani-reaguja-na-zajawke-bohatera-persona-6-i-spieraja-sie-czy-widzielismy-velvet-room",
+      "publishedAt": "2026-12-11T19:22:39+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "CD Projekt Red o tym, czym Ciri z Wiedźmina 4 różni się od Geralta: „Potrafi być czasem odrobinę okrutna”",
+      "url": "https://pl.ign.com/the-witcher-iv/78887/cd-projekt-red-o-tym-czym-ciri-z-wiedzmina-4-rozni-sie-od-geralta-potrafi-byc-czasem-odrobine-okrutn",
+      "publishedAt": "2026-12-11T19:22:15+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Wiedźmin 4 z MNÓSTWEM SZCZEGÓŁÓW! CD Projekt RED ujawnia wielkie zmiany w fabule, wyborach i otwartym świecie",
+      "url": "https://www.ppe.pl/news/436367/wiedzmin-4-z-mnostwem-szczegolow-cd-projekt-red-ujawnia-wielkie-zmiany-w-fabule-wyborach-i-otwartym-swiecie.html",
+      "publishedAt": "2026-12-11T19:22:11+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Final Fantasy 7 Revelation przywraca Limit Breaki 4. poziomu, w tym Omnislash, oraz kultowe przywołanie Knights of the Round Table",
+      "url": "https://pl.ign.com/final-fantasy-vii-remake-part-3/78886/final-fantasy-7-revelation-przywraca-limit-breaki-4-poziomu-w-tym-omnislash-oraz-kultowe-przywolanie",
+      "publishedAt": "2026-12-11T19:14:33+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Twórcy The Lord of the Rings: Legolas zdradzili kolejne szczegóły gry. Na to czekają fani uniwersum?",
+      "url": "https://www.ppe.pl/news/436365/tworcy-the-lord-of-the-rings-legolas-zdradzili-kolejne-szczegoly-gry-na-to-czekaja-fani-uniwersum.html",
+      "publishedAt": "2026-12-11T19:12:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "All Silksong Squib Jig locations",
+      "url": "https://www.pcgamer.com/games/action/silksong-squib-jig-locations/",
+      "publishedAt": "2026-12-11T19:10:15+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Nintendo przygotowało specjalnego Switcha 2 dla fanów Dark Souls i Bloodborne. Za grę trzeba jednak zapłacić osobno",
+      "url": "https://www.gram.pl/news/nintendo-przygotowalo-specjalnego-switcha-2-dla-fanow-dark-souls-i-bloodborne-za-gre-trzeba-jednak-zaplacic-osobno",
+      "publishedAt": "2026-12-11T19:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Godzilla Minus Zero idzie jak burza! Filmowy hit J.J. Abramsa został w tyle",
+      "url": "https://www.ppe.pl/news/436363/godzilla-minus-zero-idzie-jak-burza-filmowy-hit-j-j-abramsa-zostal-w-tyle.html",
+      "publishedAt": "2026-12-11T18:47:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Po niemal 20 latach CD PROJEKT RED zrywa z tradycją. Wiedźmin 4 bez rosyjskiego dubbingu",
+      "url": "https://www.gram.pl/news/po-niemal-20-latach-cd-projekt-red-zrywa-z-tradycja-wiedzmin-4-bez-rosyjskiego-dubbingu",
+      "publishedAt": "2026-12-11T18:30:00+00:00"
+    },
+    {
+      "source": "rps",
+      "title": "Amplitude reveal Humankind 2's early access release date with a trailer about that meddling oaf, Mother Nature",
+      "url": "https://www.rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
+      "publishedAt": "2026-12-11T18:27:20+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Exodus might not be the Mass Effect successor I'm looking for",
+      "url": "https://www.pcgamer.com/games/rpg/exodus-might-not-be-the-mass-effect-successor-im-looking-for/",
+      "publishedAt": "2026-12-11T18:23:25+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "How to complete Strength of the Sea in Silksong",
+      "url": "https://www.pcgamer.com/games/action/silksong-strength-of-the-sea-riddle-solution/",
+      "publishedAt": "2026-12-11T18:14:57+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Gray Zone Warfare i Escape from Tarkov łączą siły! Wspólna akcja, zniżki i Twitch Drops",
+      "url": "https://www.ppe.pl/news/436361/gray-zone-warfare-i-escape-from-tarkov-lacza-sily-wspolna-akcja-znizki-i-twitch-drops.html",
+      "publishedAt": "2026-12-11T18:13:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "KOTOR Remake jednak nie trafi do Xbox Game Pass? Twórca rozwiewa wątpliwości po wycieku",
+      "url": "https://www.ppe.pl/news/436371/kotor-remake-jednak-nie-trafi-do-xbox-game-pass-tworca-rozwiewa-watpliwosci-po-wycieku.html",
+      "publishedAt": "2026-12-11T18:02:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Nikt wcześniej nie ocenił GTA 6 tak nisko. Jedna recenzja zmieniła układ sił na Metacriticu",
+      "url": "https://www.gram.pl/news/nikt-wczesniej-nie-ocenil-gta-6-tak-nisko-jedna-recenzja-zmienila-uklad-sil-na-metacriticu",
+      "publishedAt": "2026-12-11T18:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Trzeba zagrać w Wiedźmina 3 przed Wiedźminem 4? Oficjalny profil CD Projekt RED ma jasną radę dla graczy",
+      "url": "https://www.ppe.pl/news/436355/trzeba-zagrac-w-wiedzmina-3-przed-wiedzminem-4-oficjalny-profil-cd-projekt-red-ma-jasna-rade-dla-graczy.html",
+      "publishedAt": "2026-12-11T17:52:00+00:00"
+    },
+    {
+      "source": "eurogamerpl",
+      "title": "Już oficjalnie: Injustice 3 powstaje. Zobaczcie zwiastun z datą premiery",
+      "url": "https://www.eurogamer.pl/juz-oficjalnie-injustice-3-powstaje-zobaczcie-zwiastun-z-data-premiery",
+      "publishedAt": "2026-12-11T17:50:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Remake BioShocka znacznie rozszerzy to, co widzieliśmy w oryginale. „Zobaczycie zupełnie nowe części Rapture”",
+      "url": "https://cdaction.pl/newsy/remake-bioshocka-znacznie-rozszerzy-to-co-widzielismy-w-oryginale-zobaczycie-zupelnie-nowe-czesci-rapture/",
+      "publishedAt": "2026-12-11T17:45:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "After more than 3 years in early access, Witchfire, the 'RPG shooter' where you do murders for the Vatican, is set to launch in February",
+      "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
+      "publishedAt": "2026-12-11T17:29:05+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Sonic 4 już pobił rekord. W tak krótkim czasie nie dokonał tego żaden film!",
+      "url": "https://www.ppe.pl/news/436370/sonic-4-juz-pobil-rekord-w-tak-krotkim-czasie-nie-dokonal-tego-zaden-film.html",
+      "publishedAt": "2026-12-11T17:28:00+00:00"
+    },
+    {
+      "source": "rps",
+      "title": "Ask a talking frog youth to turn his bangin' choons down in Exodus' demo, which feels as Mass Effecty as you'd think",
+      "url": "https://www.rockpapershotgun.com/ask-a-talking-frog-youth-to-turn-his-bangin-choons-down-in-exodus-demo-which-feels-as-mass-effecty-as-youd-think",
+      "publishedAt": "2026-12-11T17:25:30+00:00"
+    },
+    {
+      "source": "rps",
+      "title": "Armored Core Prisoner's Vigil is a bigger, gloomier mech game set in a cocooned world, with new co-op and manual aiming features",
+      "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
+      "publishedAt": "2026-12-11T17:09:40+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "All Silksong Groll Egg locations: How to complete Egg Gathering",
+      "url": "https://www.pcgamer.com/games/action/silksong-groll-egg-locations-egg-gathering/",
+      "publishedAt": "2026-12-11T17:09:02+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Nawet w kolekcjonerce za 190 dolarów nie znajdziemy gry na kartridżu. FromSoftware ujawniło ceny nowej produkcji",
+      "url": "https://www.gram.pl/news/nawet-w-kolekcjonerce-za-190-dolarow-nie-znajdziemy-gry-na-kartridzu-fromsoftware-ujawnilo-ceny-nowej-produkcji",
+      "publishedAt": "2026-12-11T17:00:00+00:00"
+    },
+    {
+      "source": "eurogamerpl",
+      "title": "The Duskbloods z datą premiery. FromSoftware szykuje też kolekcjonerkę i Switcha 2 w limitowanej edycji",
+      "url": "https://www.eurogamer.pl/the-duskbloods-z-data-premiery-fromsoftware-szykuje-tez-kolekcjonerke-i-switcha-2-w-limitowanej-edycji",
+      "publishedAt": "2026-12-11T16:59:50+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "It feels like we're already in the cyberpocalypse",
+      "url": "https://www.pcgamer.com/software/security/it-feels-like-were-already-in-the-cyberpocalypse/",
+      "publishedAt": "2026-12-11T16:31:07+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "I grew up with Spyro, and I'm actually glad the new game'll be trying something new",
+      "url": "https://www.pcgamer.com/games/action/i-grew-up-with-spyro-and-im-actually-glad-the-new-gamell-be-trying-something-new/",
+      "publishedAt": "2026-12-11T16:22:43+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Po ponad 3 latach od ostatniego filmu Indiana Jones wraca w nowej produkcji. Premiera już na początku 2027 roku",
+      "url": "https://www.gram.pl/news/po-ponad-3-latach-od-ostatniego-filmu-indiana-jones-wraca-w-nowej-produkcji-premiera-juz-na-poczatku-2027-roku",
+      "publishedAt": "2026-12-11T16:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "How to start Sea of Sorrow in Silksong",
+      "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-how-to-start-access/",
+      "publishedAt": "2026-12-11T15:49:12+00:00"
+    },
+    {
+      "source": "rps",
+      "title": "Bioshock Memento Mori looks like it's about an arctic bunker city, I said moments before a colleague pointed out that it's probably about head-shooty teleportation weirdness",
+      "url": "https://www.rockpapershotgun.com/bioshock-memento-mori-looks-like-its-about-an-arctic-bunker-city-i-said-moments-before-a-colleague-pointed-out-that-its-probably-about-head-shooty-teleportation-weirdness",
+      "publishedAt": "2026-12-11T15:25:10+00:00"
+    },
+    {
+      "source": "eurogamer",
+      "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
+      "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
+      "publishedAt": "2026-12-11T15:09:20+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Rodzinna tragedia George’a R.R. Martina. Pisarz w żałobie",
+      "url": "https://www.gram.pl/news/rodzinna-tragedia-georgea-r-r-martina-pisarz-w-zalobie",
+      "publishedAt": "2026-12-11T15:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Netflix szykuje nowy serial włoskiego mistrza kina. To ekranizacja jego własnej powieści",
+      "url": "https://www.gram.pl/news/netflix-szykuje-nowy-serial-wloskiego-mistrza-kina-to-ekranizacja-jego-wlasnej-powiesci",
+      "publishedAt": "2026-12-11T14:50:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Z postapokaliptycznego miasta do średniowiecznych lochów. Odbierz DLC do Dying Light za darmo i zatrzymaj je na zawsze!",
+      "url": "https://cdaction.pl/newsy/z-postapokaliptycznego-miasta-do-sredniowiecznych-lochow-odbierz-dlc-do-dying-light-za-darmo-i-zatrzymaj-je-na-zawsze/",
+      "publishedAt": "2026-12-11T14:30:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Szpile: Wyjątkowa edycja bez GTA…",
+      "url": "https://cdaction.pl/szpile/szpile-wyjatkowa-edycja-bez-gta/",
+      "publishedAt": "2026-12-11T14:20:58+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
+      "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
+      "publishedAt": "2026-12-11T14:19:27+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Ponad milion graczy już zaufało Polakom. Ich gra wreszcie z datą premiery i rekordową przeceną",
+      "url": "https://www.gram.pl/news/ponad-milion-graczy-juz-zaufalo-polakom-ich-gra-wreszcie-z-data-premiery-i-rekordowa-przecena",
+      "publishedAt": "2026-12-11T14:10:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Po 3 latach powraca jedna z najlepszych ekranizacji gier od Amazona. Zwiastun zdradza pełną listę gier, które doczekają się adaptacji",
+      "url": "https://www.gram.pl/news/po-3-latach-powraca-jedna-z-najlepszych-ekranizacji-gier-od-amazona-zwiastun-zdradza-pelna-liste-gier-ktore-doczekaja-sie-adaptacji",
+      "publishedAt": "2026-12-11T14:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Ten niedoceniony remake katastroficznego klasyka ma już 20 lat. A ty masz tylko kilka dni, by nadrobić go na Netflixie",
+      "url": "https://www.gram.pl/news/ten-niedoceniony-remake-katastroficznego-klasyka-ma-juz-20-lat-a-ty-masz-tylko-kilka-dni-by-nadrobic-go-na-netflixie",
+      "publishedAt": "2026-12-11T13:50:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Gracze krytykują pierwszy raid w World of Warcraft: Forever. Blizzard potwierdza, że coś jest na rzeczy",
+      "url": "https://cdaction.pl/newsy/gracze-krytykuja-pierwszy-raid-w-world-of-warcraft-forever-blizzard-potwierdza-ze-cos-jest-na-rzeczy/",
+      "publishedAt": "2026-12-11T13:45:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Wiedźmin 4, wielki powrót BioShocka i cała masa niespodzianek. Oto wszystkie zapowiedzi z The Game Awards 2026",
+      "url": "https://www.gram.pl/news/wiedzmin-4-wielki-powrot-bioshocka-i-cala-masa-niespodzianek-oto-wszystkie-zapowiedzi-z-the-game-awards-2026",
+      "publishedAt": "2026-12-11T13:40:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Wiedźmin 4 zbliża się do ważnego etapu produkcji. Ciri zaoferuje możliwości, o których Geralt mógł tylko pomarzyć",
+      "url": "https://www.gram.pl/news/wiedzmin-4-zbliza-sie-do-waznego-etapu-produkcji-ciri-zaoferuje-mozliwosci-o-ktorych-geralt-mogl-tylko-pomarzyc",
+      "publishedAt": "2026-12-11T13:30:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Miecze, gołe klaty i rzuty kostką. Conan: The Black Pyramid wzoruje się na najlepszych, ale musi spędzić jeszcze trochę czasu w piekarniku [JUŻ GRALIŚMY]",
+      "url": "https://cdaction.pl/juz-gralismy/miecze-gole-klaty-i-rzuty-kostka-conan-the-black-pyramid-wzoruje-sie-na-najlepszych-ale-musi-spedzic-jeszcze-troche-czasu-w-piekarniku-juz-gralismy/",
+      "publishedAt": "2026-12-11T13:28:48+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
+      "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
+      "publishedAt": "2026-12-11T13:12:52+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Sam początek i już największa kontrowersja The Game Awards 2026. Rozpoczęcie zepsuło galę wielu graczom",
+      "url": "https://www.gram.pl/news/sam-poczatek-i-juz-najwieksza-kontrowersja-the-game-awards-2026-rozpoczecie-zepsulo-gale-wielu-graczom",
+      "publishedAt": "2026-12-11T13:10:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Twórca jednych z najlepszych dzieł science fiction wraca z nowym filmem. Znalazł kolejną gwiazdę do oczekiwanego widowiska",
+      "url": "https://www.gram.pl/news/tworca-jednych-z-najlepszych-dziel-science-fiction-wraca-z-nowym-filmem-znalazl-kolejna-gwiazde-do-oczekiwanego-widowiska",
+      "publishedAt": "2026-12-11T13:00:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Microsoft odpowiada twórcy Big Walk na głośny bojkot Xboksa. „Szanujemy prawo twórców i graczy do wyrażania swoich opinii”",
+      "url": "https://cdaction.pl/newsy/microsoft-odpowiada-tworcy-big-walk-na-glosny-bojkot-xboksa-szanujemy-prawo-tworcow-i-graczy-do-wyrazania-swoich-opinii/",
+      "publishedAt": "2026-12-11T13:00:00+00:00"
+    },
+    {
+      "source": "rps",
+      "title": "I hope Crystal Dynamics' just-revealed Lord of the Rings: Legolas captures how deeply embarrassing Legolas is, rather than just reskinning Lara Croft",
+      "url": "https://www.rockpapershotgun.com/i-hope-crystal-dynamics-just-revealed-lord-of-the-rings-legolas-captures-how-deeply-embarrassing-legolas-is-rather-than-just-reskinning-lara-croft",
+      "publishedAt": "2026-12-11T12:30:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Weterani Blizzarda podejmują się ostatniej próby uratowania nietypowej gry. „Liczby niezbędne do utrzymania jej przy życiu są osiągalne”",
+      "url": "https://cdaction.pl/newsy/weterani-blizzarda-podejmuja-sie-ostatniej-proby-uratowania-nietypowej-gry-liczby-niezbedne-do-utrzymania-jej-przy-zyciu-sa-osiagalne/",
+      "publishedAt": "2026-12-11T12:00:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Prezent dla gracza? Zamiast pytać, czego potrzebuje, przyjrzyj się temu, jak gra [PORADNIK GENESIS]",
+      "url": "https://cdaction.pl/technologie/prezent-dla-gracza-zamiast-pytac-czego-potrzebuje-przyjrzyj-sie-temu-jak-gra-poradnik-genesis/",
+      "publishedAt": "2026-12-11T11:56:16+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Dogłębna analiza zwiastuna Wiedźmina 4. Nowa Koniunkcja Sfer, powrót Iorwetha i wiele więcej",
+      "url": "https://cdaction.pl/newsy/doglebna-analiza-zwiastuna-wiedzmina-4-nowa-koniunkcja-sfer-powrot-iorwetha-i-wiele-wiecej/",
+      "publishedAt": "2026-12-11T11:04:29+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Halo, Warcraft i Little Nightmares na nowym zwiastunie 2. sezonu „Ukrytego poziomu”. Amazon wraca z grową antologią",
+      "url": "https://cdaction.pl/newsy/halo-warcraft-i-little-nightmares-na-nowym-zwiastunie-2-sezonu-ukrytego-poziomu-amazon-wraca-z-growa-antologia/",
+      "publishedAt": "2026-12-11T10:45:00+00:00"
+    },
+    {
+      "source": "rps",
+      "title": "\"We take human rights seriously,\" insist Microsoft, after Big Walk devs call on people to \"cancel your Game Pass\" over Israel war links during Game Awards speech",
+      "url": "https://www.rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech",
+      "publishedAt": "2026-12-11T10:37:10+00:00"
+    },
+    {
+      "source": "eurogamer",
+      "title": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
+      "url": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
+      "publishedAt": "2026-12-11T10:26:50+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Znamy datę premiery nowej gry FromSoftware. The Duskbloods otrzyma bogatą edycję kolekcjonerską i specjalnego Nintendo Switcha 2",
+      "url": "https://cdaction.pl/newsy/znamy-date-premiery-nowej-gry-fromsoftware-the-duskbloods-otrzyma-bogata-edycje-kolekcjonerska-i-specjalnego-nintendo-switcha-2/",
+      "publishedAt": "2026-12-11T10:00:00+00:00"
+    },
+    {
+      "source": "eurogamer",
+      "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 for $520, an amiibo, and a big Collector's Edition",
+      "url": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
+      "publishedAt": "2026-12-11T09:39:20+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "007 First Light z kolejną potężną aktualizacją. IO Interactive zapowiedziało również nową misję dla Jamesa Bonda",
+      "url": "https://cdaction.pl/newsy/007-first-light-z-kolejna-potezna-aktualizacja-io-interactive-zapowiedzialo-rowniez-nowa-misje-dla-jamesa-bonda/",
+      "publishedAt": "2026-12-11T09:30:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Szef Rockstar North przekonywał podczas przemowy na The Game Awards, że czas gier dla jednego gracza wcale nie przeminął. Gry-usługi jednak nie podbiły branży",
+      "url": "https://cdaction.pl/newsy/szef-rockstar-north-przekonywal-podczas-przemowy-na-the-game-awards-ze-czas-gier-dla-jednego-gracza-wcale-nie-przeminal-gry-uslugi-jednak-nie-podbily-branzy/",
+      "publishedAt": "2026-12-11T09:00:00+00:00"
+    },
+    {
+      "source": "eurogamer",
+      "title": "Former BioWare devs say studio's closure and cancellation of Mass Effect 5 was \"sad\", but creates a \"void\" for their game Exodus to fill",
+      "url": "https://www.eurogamer.net/bioware-closure-mass-effect-cancellation-exodus-archetype",
+      "publishedAt": "2026-12-11T09:00:00+00:00"
+    },
+    {
+      "source": "eurogamer",
+      "title": "After 24 years and cancellation worries, The Simpsons: Hit & Run remaster is real and coming from Activision's Crash Team Racing studio",
+      "url": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision",
+      "publishedAt": "2026-12-11T08:34:40+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Liberty Prime wkracza do akcji! Zobaczcie pierwszą zapowiedź 3. sezonu „Fallouta”",
+      "url": "https://cdaction.pl/newsy/liberty-prime-wkracza-do-akcji-zobaczcie-pierwsza-zapowiedz-3-sezonu-fallouta/",
+      "publishedAt": "2026-12-11T08:30:00+00:00"
+    },
+    {
+      "source": "eurogamerpl",
+      "title": "Nowy BioShock oficjalnie zapowiedziany. Oprócz tego pierwsza część doczeka się remake’u",
+      "url": "https://www.eurogamer.pl/nowy-bioshock-oficjalnie-zapowiedziany-oprocz-tego-pierwsza-czesc-doczeka-sie-remakeu",
+      "publishedAt": "2026-12-11T06:58:10+00:00"
     },
     {
       "source": "eurogamerpl",
@@ -13,100 +541,10 @@
       "publishedAt": "2026-12-11T05:37:20+00:00"
     },
     {
-      "source": "ppe",
-      "title": "„Anulujcie Game Passa. Bojkotujcie gry Xboksa” na The Game Awards. Twórca Big Walk z oświadczeniem",
-      "url": "https://www.ppe.pl/news/436267/anulujcie-game-passa-bojkotujcie-gry-xboksa-na-the-game-awards-tworca-big-walk-z-oswiadczeniem.html",
-      "publishedAt": "2026-12-11T05:22:51+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Wiedźmin 4 z pierwszymi szczegółami fabuły. Lady Gaga, Matthew Lewis i Travis Fimmel w grze CD Projekt RED",
-      "url": "https://www.ppe.pl/news/436266/wiedzmin-4-z-pierwszymi-szczegolami-fabuly-lady-gaga-matthew-lewis-i-travis-fimmel-w-grze-cd-projekt-red.html",
-      "publishedAt": "2026-12-11T04:59:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Spyro: A Realm Beyond - galeria screenshotów",
-      "url": "https://pl.ign.com/spyro-a-realm-beyond/78780/spyro-a-realm-beyond-gameplay-screenshots",
-      "publishedAt": "2026-12-11T04:56:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Spyro: A Realm Beyond to nowa odsłona znanej platformówki. Premiera już wiosną!",
-      "url": "https://pl.ign.com/the-game-awards/78779/spyro-a-realm-beyond-to-nowa-odslona-znanej-platformowki-premiera-juz-wiosna",
-      "publishedAt": "2026-12-11T04:56:00+00:00"
-    },
-    {
       "source": "eurogamerpl",
       "title": "GTA 6 triumfuje na The Game Awards. Oto pełna lista zwycięzców",
       "url": "https://www.eurogamer.pl/gta-6-triumfuje-na-the-game-awards-oto-pena-lista-zwyciezcow",
       "publishedAt": "2026-12-11T04:54:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Serial Fallout powróci za kilka miesięcy. Jest przybliżona data premiery 3. sezonu",
-      "url": "https://pl.ign.com/seriale/78775/serial-fallout-powroci-za-kilka-miesiecy-jest-przyblizona-data-premiery-3-sezonu",
-      "publishedAt": "2026-12-11T04:52:25+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Widzieliśmy w akcji Spyro: A Realm Beyond. Czy warto czekać na przygodę? Zobaczcie gameplay i zwiastun",
-      "url": "https://www.ppe.pl/publicystyka/435948/widzielismy-w-akcji-spyro-a-realm-beyond-czy-warto-czekac-na-przygode-zobaczcie-gameplay-i-zwiastun.html",
-      "publishedAt": "2026-12-11T04:48:11+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Rockstar rozbił bank, a Polacy świętują wielki sukces. Oto wyniki The Game Awards 2026",
-      "url": "https://www.gram.pl/news/the-game-awards-2026-nagrody",
-      "publishedAt": "2026-12-11T04:45:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "GTA 6 dokonało tego, czego nie udało się Red Dead Redemption 2. Ale jednego rekordu nie pobiło",
-      "url": "https://www.gram.pl/news/gta-6-dokonalo-tego-czego-nie-udalo-sie-red-dead-redemption-2-ale-jednego-rekordu-nie-pobilo",
-      "publishedAt": "2026-12-11T04:44:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Ace Attorney doczeka się nowej gry. Capcom zaskoczył widzów The Game Awards",
-      "url": "https://pl.ign.com/the-game-awards/78769/ace-attorney-doczeka-sie-nowej-gry-capcom-zaskoczyl-widzow-the-game-awards",
-      "publishedAt": "2026-12-11T04:43:56+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Secret Level powraca z 2. sezonem. Zwiastun animacji zaprasza fanów Halo, Warcrafta, Slay the Spire i nie tylko",
-      "url": "https://pl.ign.com/seriale/78766/secret-level-powraca-z-2-sezonem-zwiastun-animacji-zaprasza-fanow-halo-warcrafta-slay-the-spire-i-ni",
-      "publishedAt": "2026-12-11T04:41:07+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "BioWare gets tributes from the presenter and the winner of Best RPG at The Game Awards",
-      "url": "https://www.pcgamer.com/games/mass-effect/bioware-gets-tributes-from-the-presenter-and-the-winner-of-best-rpg-at-the-game-awards/",
-      "publishedAt": "2026-12-11T04:35:26+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Grand Theft Auto 6 dominates The Game Awards 2026",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
-      "publishedAt": "2026-12-11T04:34:23+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "GTA VI to Najlepsza Gra 2026 Roku. Oto pełna lista zwycięzców The Game Awards",
-      "url": "https://pl.ign.com/the-game-awards/78771/gta-vi-to-najlepsza-gra-2026-roku-oto-pelna-lista-zwyciezcow-the-game-awards",
-      "publishedAt": "2026-12-11T04:30:57+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Star Wars: Knights of the Old Republic Remake - galeria screenshotów",
-      "url": "https://pl.ign.com/star-wars-knights-of-the-old-republic-remake/78768/star-wars-knights-of-the-old-republic-remake-screenshots",
-      "publishedAt": "2026-12-11T04:23:23+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Star Wars: Knights of the Old Republic Remake oficjalnie zaprezentowany na pełnym akcji zwiastunie",
-      "url": "https://pl.ign.com/the-game-awards/78767/star-wars-knights-of-the-old-republic-remake-oficjalnie-zaprezentowany-na-pelnym-akcji-zwiastunie",
-      "publishedAt": "2026-12-11T04:23:23+00:00"
     },
     {
       "source": "eurogamerpl",
@@ -115,160 +553,10 @@
       "publishedAt": "2026-12-11T04:18:40+00:00"
     },
     {
-      "source": "ppe",
-      "title": "The Game Awards 2026 - podsumowanie. Wszystkie gry, zapowiedzi, trailery i gameplaye z TGA 2026",
-      "url": "https://www.ppe.pl/news/435947/the-game-awards-2026-podsumowanie-wszystkie-gry-zapowiedzi-trailery-i-gameplaye-z-tga-2026.html",
-      "publishedAt": "2026-12-11T04:18:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Injustice 3 oficjalnie zapowiedziane. Zwiastun potwierdza bardzo bliską datę premiery",
-      "url": "https://pl.ign.com/the-game-awards/78765/injustice-3-oficjalnie-zapowiedziane-zwiastun-potwierdza-bardzo-bliska-date-premiery",
-      "publishedAt": "2026-12-11T04:17:46+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Resident Evil: Veronica is coming fall 2027",
-      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-veronica-is-coming-fall-2027/",
-      "publishedAt": "2026-12-11T04:17:40+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Wiedźmin 4 na mocarnym zwiastunie! GERALT POWRACA Z PRZYTUPEM!",
-      "url": "https://www.ppe.pl/news/436175/wiedzmin-4-na-gameplay-traileru-geralt-powraca-z-przytupem.html",
-      "publishedAt": "2026-12-11T04:17:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Najlepsze gry 2026 roku z TGA 2026. Zwycięzcy wszystkich kategorii na The Game Awards 2026",
-      "url": "https://www.ppe.pl/news/435946/najlepsze-gry-2026-roku-z-tga-2026-zwyciezcy-wszystkich-kategorii-na-the-game-awards-2026.html",
-      "publishedAt": "2026-12-11T04:17:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Jedno z najlepszych RPG w historii Gwiezdnych Wojen powraca. Tak wygląda remake kultowego KOTOR-a",
-      "url": "https://www.gram.pl/news/jedno-z-najlepszych-rpg-w-historii-gwiezdnych-wojen-powraca-tak-wyglada-remake-kultowego-kotor-a",
-      "publishedAt": "2026-12-11T04:17:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Władca Pierścieni powraca z nową grą! Lord of the Rings: Legolas na The Game Awards",
-      "url": "https://www.ppe.pl/news/436247/wladca-pierscieni-powraca-z-nowa-gra-lord-of-the-rings-legolas-na-the-game-awards.html",
-      "publishedAt": "2026-12-11T04:16:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Star Wars KotOR wygląda nieziemsko! Klasyk został potraktowany z wielkim szacunkiem",
-      "url": "https://www.ppe.pl/news/436172/star-wars-kotor-wyglada-nieziemsko-klasyk-zostal-potraktowany-z-wielkim-szacunkiem.html",
-      "publishedAt": "2026-12-11T04:16:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "God of War Laufey to akcja, akcja i jeszcze raz akcja. PlayStation ma asa w rękawie",
-      "url": "https://www.ppe.pl/news/425055/god-of-war-laufey-to-akcja-akcja-i-raz-jeszcze-akcja-playstation-ma-asa-w-rekawie.html",
-      "publishedAt": "2026-12-11T04:15:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Resident Evil Veronica Remake wciska w fotel. To będzie najbardziej przerażająca historia w serii?",
-      "url": "https://www.ppe.pl/news/436184/resident-evil-veronica-remake-wciska-w-fotel-to-bedzie-najbardziej-przerazajaca-historia-w-serii.html",
-      "publishedAt": "2026-12-11T04:15:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Night City Stories nowym serialem ze świata Cyberpunka. Netflix szykuje kolejną wielką bombę?",
-      "url": "https://www.ppe.pl/news/436259/night-city-stories-nowym-serialem-ze-swiata-cyberpunka-netflix-szykuje-kolejna-wielka-bombe.html",
-      "publishedAt": "2026-12-11T04:14:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Resident Evil Requiem Echoes of Spencer oficjalnie! Twórcy rozwijają historię Leona i Chrisa Redfielda",
-      "url": "https://www.ppe.pl/news/371435/resident-evil-requiem-echoes-of-spencer-oficjalnie-tworcy-rozwijaja-historie-leona.html",
-      "publishedAt": "2026-12-11T04:14:00+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "KOTOR Remake oficjalnie zaprezentowany. Zwiastun odświeżonego RPG z uniwersum „Gwiezdnych Wojen” wygląda obłędnie",
-      "url": "https://cdaction.pl/newsy/kotor-remake-oficjalnie-zaprezentowany-zwiastun-odswiezonego-rpg-z-uniwersum-gwiezdnych-wojen-wyglada-oblednie/",
-      "publishedAt": "2026-12-11T04:13:12+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Najmroczniejsza odsłona w historii! Nowy gameplay z Metro 2039 na TGA 2026 robi piorunujące wrażenie",
-      "url": "https://www.ppe.pl/news/436245/najmroczniejsze-odslona-w-historii-nowy-gameplay-z-metro-2039-na-tga-2026-robi-piorunujace-wrazenie.html",
-      "publishedAt": "2026-12-11T04:13:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Crossfire zawstydza gatunek strzelanek! Next-genowa grafika i kampania zmiażdży jakością Call of Duty?",
-      "url": "https://www.ppe.pl/news/436174/crossfire-zawstydza-gatunek-strzelanek-next-genowa-grafika-i-kampania-zmiazdzy-jakoscia-call-of-duty.html",
-      "publishedAt": "2026-12-11T04:12:00+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "GTA 6 grą roku 2026! Oto pełna lista zwycięzców The Game Awards",
-      "url": "https://cdaction.pl/newsy/gta-6-gra-roku-2026-oto-pelna-lista-zwyciezcow/",
-      "publishedAt": "2026-12-11T04:11:31+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Kingdom Hearts 4 na nowym gameplayu. Square Enix zabiera nas do „Nawiedzonego Dworu” i „Zwierzogrodu”",
-      "url": "https://cdaction.pl/newsy/kingdom-hearts-4-na-nowym-gameplayu-square-enix-zabiera-nas-do-nawiedzonego-dworu-i-zwierzogrodu/",
-      "publishedAt": "2026-12-11T04:11:01+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Star Wars: Knights of the Old Republic Remake - Official Announcement Trailer | The Game Awards 2026",
-      "url": "https://pl.ign.com/star-wars-knights-of-the-old-republic-remake/78770/star-wars-knights-of-the-old-republic-remake-official-announcement-trailer-the-game-awards-2026",
-      "publishedAt": "2026-12-11T04:10:22+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Back 4 Blood 2 naprawdę powstaje. Gra zadebiutuje w przyszłym roku",
-      "url": "https://pl.ign.com/the-game-awards/78763/back-4-blood-2-naprawde-powstaje-gra-zadebiutuje-w-przyszlym-roku",
-      "publishedAt": "2026-12-11T04:09:15+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "The games featured in Secret Level Season 2 have been announced, and I guess this time Microsoft said yes when they asked for Halo",
-      "url": "https://www.pcgamer.com/movies-tv/the-games-featured-in-secret-level-season-2-have-been-announced-and-i-guess-this-time-microsoft-said-yes-when-they-asked-for-halo/",
-      "publishedAt": "2026-12-11T04:07:42+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Resident Evil Veronica z pierwszym gameplayem. Capcom chwali się datą premiery",
-      "url": "https://www.gram.pl/news/resident-evil-veronica-z-pierwszym-gameplayem-capcom-chwali-sie-data-premiery",
-      "publishedAt": "2026-12-11T04:03:00+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Resident Evil Veronica na nowym zwiastunie. Premiera pod koniec 2027 roku",
-      "url": "https://cdaction.pl/newsy/resident-evil-veronica-na-nowym-zwiastunie-premiera-pod-koniec-2027-roku/",
-      "publishedAt": "2026-12-11T04:02:50+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Przecieki okazały się prawdziwe. Injustice 3 już do nas zmierza",
-      "url": "https://cdaction.pl/newsy/przecieki-okazaly-sie-prawdziwe-injustice-3-juz-do-nas-zmierza/",
-      "publishedAt": "2026-12-11T04:00:17+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Twórcy Dark Souls i Elden Ring przygotowują nową grę. Premierę zaplanowano na 2027 rok",
-      "url": "https://pl.ign.com/the-game-awards/78760/tworcy-dark-souls-i-elden-ring-przygotowuja-nowa-gre-premiere-zaplanowano-na-2027-rok",
-      "publishedAt": "2026-12-11T03:58:25+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "Injustice 3 is real and it's coming April 2027",
       "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026",
       "publishedAt": "2026-12-11T03:58:10+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "4 lata temu twórca BioShocka zapowiedział tę grę. Teraz wreszcie ujawnił rok premiery",
-      "url": "https://www.gram.pl/news/4-lata-temu-tworca-bioshocka-zapowiedzial-te-gre-teraz-wreszcie-ujawnil-rok-premiery",
-      "publishedAt": "2026-12-11T03:56:00+00:00"
     },
     {
       "source": "eurogamer",
@@ -277,28 +565,10 @@
       "publishedAt": "2026-12-11T03:54:10+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "'I f**kin' love Johnny Silverhand': Keanu Reeves announces new Cyberpunk anthology on Netflix",
-      "url": "https://www.pcgamer.com/movies-tv/i-f-kin-love-johnny-silverhand-keanu-reeves-announces-new-cyberpunk-anthology-on-netflix/",
-      "publishedAt": "2026-12-11T03:48:05+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "Resident Evil Veronica gets autumn 2027 release date at The Game Awards 2026",
       "url": "https://www.eurogamer.net/resident-evil-veronica-the-game-awards-2026",
       "publishedAt": "2026-12-11T03:45:30+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Judas is coming in 2027 and tracking your choices with a hand-implanted soul",
-      "url": "https://www.pcgamer.com/games/fps/judas-is-coming-in-2027-and-tracking-your-choices-with-a-hand-implanted-soul/",
-      "publishedAt": "2026-12-11T03:45:24+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Cyberpunk 2077 otrzyma nowy serial animowany na Netfliksie. Keanu Reeves powróci jako Johnny Silverhand",
-      "url": "https://pl.ign.com/the-game-awards/78759/cyberpunk-2077-otrzyma-nowy-serial-animowany-na-netfliksie-keanu-reeves-powroci-jako-johnny-silverha",
-      "publishedAt": "2026-12-11T03:44:21+00:00"
     },
     {
       "source": "eurogamer",
@@ -313,112 +583,16 @@
       "publishedAt": "2026-12-11T03:43:00+00:00"
     },
     {
-      "source": "cdaction",
-      "title": "Tak wygląda nowa gra twórcy BioShocka. Judas na kolejnych fragmentach rozgrywki",
-      "url": "https://cdaction.pl/newsy/tak-wyglada-nowa-gra-tworcy-bioshocka-judas-na-kolejnych-fragmentach-rozgrywki/",
-      "publishedAt": "2026-12-11T03:38:50+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "It Takes Another Two zapowiedziane. Nowa gra kooperacyjna zmierza na PC i konsole",
-      "url": "https://pl.ign.com/the-game-awards/78757/it-takes-another-two-zapowiedziane-nowa-gra-kooperacyjna-zmierza-na-pc-i-konsole",
-      "publishedAt": "2026-12-11T03:37:37+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Nowa animowana antologia ze świata Cyberpunka zmierza na Netfliksa. „Night City Stories” zostało zapowiedziane podczas TGA",
-      "url": "https://cdaction.pl/newsy/nowa-animowana-antologia-ze-swiata-cyberpunka-zmierza-na-netfliksa-night-city-stories-zostalo-zapowiedziane-podczas-tga/",
-      "publishedAt": "2026-12-11T03:36:18+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "FromSoftware announces Armored Core 6 follow-up, Prisoner's Vigil, 'the largest entry' in the series with 'an all-new branching story' and co-op multiplayer",
-      "url": "https://www.pcgamer.com/games/action/fromsoftware-announces-armored-core-6-follow-up-prisoners-vigil/",
-      "publishedAt": "2026-12-11T03:36:13+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "CD Projekt Red reveals another Cyberpunk TV show, Night City Stories",
       "url": "https://www.eurogamer.net/cyberpunk-night-city-stories-reveal-cd-projekt-red-the-game-awards-2026",
       "publishedAt": "2026-12-11T03:36:00+00:00"
     },
     {
-      "source": "cdaction",
-      "title": "FromSoftware zapowiedziało nową grę. Armored Core: Prisoner’s Vigil to kolejne dzieło studia, które postawi na coopa",
-      "url": "https://cdaction.pl/newsy/fromsoftware-zapowiedzialo-nowa-gre-armored-core-prisoners-vigil-to-kolejne-dzielo-studia-ktore-postawi-na-coopa/",
-      "publishedAt": "2026-12-11T03:35:28+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Until Dawn 2 z nowym zwiastunem. Ekipa łowców duchów trafia na opuszczoną wyspę",
-      "url": "https://www.gram.pl/news/until-dawn-2-z-nowym-zwiastunem-ekipa-lowcow-duchow-trafia-na-opuszczona-wyspe",
-      "publishedAt": "2026-12-11T03:34:00+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "Armored Core Prisoner's Vigil is FromSoftware's next single-player title, coming 2027",
       "url": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026",
       "publishedAt": "2026-12-11T03:31:20+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Oryginalna odsłona gry BioShock otrzyma remake. Padł rok premiery",
-      "url": "https://pl.ign.com/the-game-awards/78756/oryginalna-odslona-gry-bioshock-otrzyma-remake-padl-rok-premiery",
-      "publishedAt": "2026-12-11T03:29:49+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "FromSoftware zaskoczyło na The Game Awards. Nową grę twórców Soulsów przejdziemy w coopie",
-      "url": "https://www.gram.pl/news/fromsoftware-zaskoczylo-na-the-game-awards-nowa-gre-tworcow-soulsow-przejdziemy-w-coopie",
-      "publishedAt": "2026-12-11T03:27:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Keanu Reeves powraca do świata Cyberpunka 2077. CD PROJEKT RED i Netflix szykują kolejną niespodziankę",
-      "url": "https://www.gram.pl/news/keanu-reeves-powraca-do-swiata-cyberpunka-2077-cd-projekt-red-i-netflix-szykuja-kolejna-niespodzianke",
-      "publishedAt": "2026-12-11T03:24:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Resident Evil is getting a wild Animatrix-style animated anthology and new Requiem DLC",
-      "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-is-getting-a-wild-animatrix-style-animated-anthology-and-new-requiem-dlc/",
-      "publishedAt": "2026-12-11T03:15:56+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Josef Fares drops a couple F-bombs, announces It Takes Two sequel",
-      "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/",
-      "publishedAt": "2026-12-11T03:12:07+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Kultowe GTA w świecie Simpsonów powraca po 23 latach. Zagramy już w przyszłym roku",
-      "url": "https://www.gram.pl/news/kultowe-gta-w-swiecie-simpsonow-powraca-po-23-latach-zagramy-juz-w-przyszlym-roku",
-      "publishedAt": "2026-12-11T03:08:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "It Takes Another Two zapowiedziane. Cody wraca, a Rose rusza z nim na przygodę",
-      "url": "https://www.gram.pl/news/it-takes-another-two-zapowiedziane-cody-wraca-a-rose-rusza-z-nim-na-przygode",
-      "publishedAt": "2026-12-11T03:08:00+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Fioletowy smok przyleciał na The Game Awards. Spyro: A Realm Beyond zaprezentowane na trailerze z datą premiery",
-      "url": "https://cdaction.pl/newsy/fioletowy-smok-przylecial-na-the-game-awards-spyro-a-realm-beyond-zaprezentowane-na-trailerze-z-data-premiery/",
-      "publishedAt": "2026-12-11T03:02:19+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Twórcy Left 4 Dead powracają z nową grą o zombie. Back 4 Blood 2 zostało zapowiedziane",
-      "url": "https://cdaction.pl/newsy/tworcy-left-4-dead-powracaja-z-nowa-gra-o-zombie-back-4-blood-2-zostalo-zapowiedziane/",
-      "publishedAt": "2026-12-11T03:00:34+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Spyro wraca po blisko 20 latach. W A Realm Beyond poleci, dokąd zechce",
-      "url": "https://www.gram.pl/news/spyro-wraca-po-blisko-20-latach-w-a-realm-beyond-poleci-dokad-zechce",
-      "publishedAt": "2026-12-11T02:59:00+00:00"
     },
     {
       "source": "eurogamer",
@@ -433,136 +607,16 @@
       "publishedAt": "2026-12-11T02:55:40+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "Here comes a singleplayer Ready or Not spinoff where you arrest people as a plain clothes cop",
-      "url": "https://www.pcgamer.com/games/fps/here-comes-a-singleplayer-ready-or-not-spinoff-where-you-arrest-people-as-a-plain-clothes-cop/",
-      "publishedAt": "2026-12-11T02:52:08+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Gra roku 2021 doczeka się kontynuacji. It Takes Another Two to nowa produkcja Hazelight Studios",
-      "url": "https://cdaction.pl/newsy/gra-roku-2021-doczeka-sie-kontynuacji-it-takes-another-two-to-nowa-produkcja-hazelight-studios/",
-      "publishedAt": "2026-12-11T02:51:44+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "God of War Laufey z nowym zwiastunem. Faye widzi śmierć Atreusa",
-      "url": "https://www.gram.pl/news/god-of-war-laufey-z-nowym-zwiastunem-faye-widzi-smierc-atreusa",
-      "publishedAt": "2026-12-11T02:48:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Back 4 Blood 2 is a ferocious follow-up to Turtle Rock's co-op zombie FPS with big maps, bigger bosses, and custom characters",
-      "url": "https://www.pcgamer.com/games/fps/back-4-blood-2-is-a-ferocious-follow-up-to-turtle-rocks-co-op-zombie-fps-with-big-maps-bigger-bosses-and-custom-characters/",
-      "publishedAt": "2026-12-11T02:47:13+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "Tomb Raider: Legacy of Atlantis gets a new trailer, shows off Lara Croft's newest look",
       "url": "https://www.eurogamer.net/tomb-raider-legacy-of-atlantis-tga-trailer",
       "publishedAt": "2026-12-11T02:47:10+00:00"
     },
     {
-      "source": "cdaction",
-      "title": "Zobacz Tomb Raider: Legacy of Atlantis na nowym zwiastunie fabularnym. Lara Croft znów powraca do korzeni",
-      "url": "https://cdaction.pl/newsy/zobacz-tomb-raider-legacy-of-atlantis-na-nowym-zwiastunie-fabularnym-lara-croft-znow-powraca-do-korzeni/",
-      "publishedAt": "2026-12-11T02:44:16+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Big Walk developer sounds off at The Game Awards: 'Free Palestine. Cancel your Game Pass subscription, boycott Xbox games'",
-      "url": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/",
-      "publishedAt": "2026-12-11T02:44:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "9 miesięcy czekaliśmy na ten pokaz. Resident Evil Requiem wreszcie z datą premiery fabularnego DLC",
-      "url": "https://www.gram.pl/news/resident-evil-requiem-echoes-of-spencer-oficjalnie-zapowiedziane-znamy-date-premiery-wyczekiwanego-dodatku",
-      "publishedAt": "2026-12-11T02:40:00+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Lords of the Fallen 2 na brutalnym trailerze z datą premiery. Mroczny soulslike CI Games jest już dostępny w przedsprzedaży",
-      "url": "https://cdaction.pl/newsy/lords-of-the-fallen-2-na-brutalnym-trailerze-z-data-premiery-mroczny-soulslike-ci-games-jest-juz-dostepny-w-przedsprzedazy/",
-      "publishedAt": "2026-12-11T02:37:02+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "The Lord of the Rings: Legolas właśnie zostało zapowiedziane. Crystal Dynamics zabiera nas do Śródziemia",
-      "url": "https://cdaction.pl/newsy/the-lord-of-the-rings-legolas-wlasnie-zostalo-zapowiedziane-crystal-dynamics-zabiera-nas-do-srodziemia/",
-      "publishedAt": "2026-12-11T02:32:42+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Szalona paleta barw i widowiskowe starcia na nowym trailerze God of War Laufey. Studio Santa Monica odkrywa karty",
-      "url": "https://cdaction.pl/newsy/szalona-paleta-barw-i-widowiskowe-starcia-na-nowym-trailerze-god-of-war-laufey-studio-santa-monica-odkrywa-karty/",
-      "publishedAt": "2026-12-11T02:32:40+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "The Simpsons: Hit & Run remaster is real, not cancelled, and coming next year",
-      "url": "https://www.pcgamer.com/games/the-simpsons-hit-and-run-remaster-is-real-not-cancelled-and-coming-next-year/",
-      "publishedAt": "2026-12-11T02:32:12+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Legolas dostanie własną grę. The Lord of the Rings: Legolas z materiałem na The Game Awards",
-      "url": "https://www.gram.pl/news/legolas-dostanie-wlasna-gre-the-lord-of-the-rings-legolas-z-materialem-na-the-game-awards",
-      "publishedAt": "2026-12-11T02:32:00+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
       "url": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
       "publishedAt": "2026-12-11T02:25:30+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Twórcy Atomic Heart pokazali swoją nową grę. Tym razem nawet otoczenie nie da nam spokoju",
-      "url": "https://www.gram.pl/news/tworcy-atomic-heart-pokazali-swoja-nowa-gre-tym-razem-nawet-otoczenie-nie-da-nam-spokoju",
-      "publishedAt": "2026-12-11T02:20:00+00:00"
-    },
-    {
-      "source": "eurogamer",
-      "title": "Resident Evil director Shinji Mikami unveils his latest project and it's just one of three in the works at his new studio",
-      "url": "https://www.eurogamer.net/resident-evil-director-shinji-mikami-project-sanguis",
-      "publishedAt": "2026-12-11T02:12:10+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Everyone's favorite communism-hating robot, Liberty Prime, just appeared in the teaser for Fallout Season 3",
-      "url": "https://www.pcgamer.com/games/fallout/everyones-favorite-communism-hating-robot-liberty-prime-just-appeared-in-the-teaser-for-fallout-season-3/",
-      "publishedAt": "2026-12-11T02:12:04+00:00"
-    },
-    {
-      "source": "eurogamer",
-      "title": "Forza Horizon veterans' story-led racing game Clutch gets a release date",
-      "url": "https://www.eurogamer.net/clutch-release-date-tga-forza-horizon-racing-game",
-      "publishedAt": "2026-12-11T02:12:00+00:00"
-    },
-    {
-      "source": "eurogamer",
-      "title": "FromSoftware's The Duskbloods finally gets a release date at The Game Awards 2026",
-      "url": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026",
-      "publishedAt": "2026-12-11T02:09:30+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "One of the best Tales games ever is getting a remake 20 years later",
-      "url": "https://www.pcgamer.com/games/rpg/one-of-the-best-tales-games-ever-is-getting-a-remake-20-years-later/",
-      "publishedAt": "2026-12-11T02:09:19+00:00"
-    },
-    {
-      "source": "eurogamer",
-      "title": "A demo for the Mass Effect-like Exodus is available to play right now, and here's what's in it",
-      "url": "https://www.eurogamer.net/exodus-demo-released-mass-effect-sci-fi-rpg",
-      "publishedAt": "2026-12-11T02:08:30+00:00"
-    },
-    {
-      "source": "eurogamer",
-      "title": "Metro 2039 sets the scene with a dark new trailer that puts real in-game footage onto 35mm film for authenticity",
-      "url": "https://www.eurogamer.net/metro-2039-35mm-film-trailer-game-awards",
-      "publishedAt": "2026-12-11T01:52:00+00:00"
     },
     {
       "source": "rps",
@@ -667,12 +721,6 @@
       "publishedAt": "2026-12-10T14:44:19+00:00"
     },
     {
-      "source": "rps",
-      "title": "You only live once in 007 First Light's free new DLC, cos it adds campaign permadeath alongside a roguelite challenge mode and weakness-detecting techno goggles",
-      "url": "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles",
-      "publishedAt": "2026-12-10T14:30:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Nadprzyrodzony hit Remedy staje się przystępniejszy. Control Resonant otrzymało tryb fabularny oraz demo na Steamie",
       "url": "https://www.gry-online.pl/newsroom/nadprzyrodzony-hit-remedy-staje-sie-przystepniejszy-control-reson/z43265d",
@@ -685,22 +733,10 @@
       "publishedAt": "2026-12-10T13:30:00+00:00"
     },
     {
-      "source": "rps",
-      "title": "Beat 'em up RPG Unrivaled Under The Sun will hone your fighting skills though the pugnacious application of cooking and gardening",
-      "url": "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening",
-      "publishedAt": "2026-12-10T13:30:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Zima w Kingdom Come 2. Twórca pokazał okolice Kutnej Hory w całkowicie innym klimacie",
       "url": "https://www.gry-online.pl/newsroom/swiat-kingdom-come-2-zostanie-pokryty-sniegiem-tworca-pokazal-oko/z932659",
       "publishedAt": "2026-12-10T13:15:00+00:00"
-    },
-    {
-      "source": "rps",
-      "title": "Tencent throw Ubisoft another €448 million in return for more control over Assassin's Creed, Far Cry and Rainbow Six subsidiary Vantage Studios",
-      "url": "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios",
-      "publishedAt": "2026-12-10T13:02:50+00:00"
     },
     {
       "source": "gryonline",
@@ -733,34 +769,16 @@
       "publishedAt": "2026-12-10T12:19:00+00:00"
     },
     {
-      "source": "rps",
-      "title": "Twin Peaks is finally getting an official videogame with the David Lynch estate's blessing, and it's an isometric adventure set in the Black Lodge",
-      "url": "https://www.rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge",
-      "publishedAt": "2026-12-10T11:20:00+00:00"
-    },
-    {
       "source": "eurogamerpl",
       "title": "Rockstar nie spieszy się z GTA 6 Online. Multiplayer może pojawić się dopiero latem 2027 roku",
       "url": "https://www.eurogamer.pl/rockstar-nie-spieszy-sie-z-gta-6-online-multiplayer-moze-pojawic-sie-dopiero-latem-2027-roku",
       "publishedAt": "2026-12-10T11:11:40+00:00"
     },
     {
-      "source": "rps",
-      "title": "GTA 6's online mode may not arrive until summer 2027 or later, report claims, which would give Rockstar a nice window to get PC folks on board beforehand",
-      "url": "https://www.rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-summer-2027-or-later-report-claims-which-would-give-rockstar-a-nice-window-to-get-pc-folks-on-board-beforehand",
-      "publishedAt": "2026-12-10T10:47:20+00:00"
-    },
-    {
       "source": "eurogamerpl",
       "title": "Kultowy serial Davida Lyncha otrzyma grową adaptację. Zobaczcie zwiastun Twin Peaks: The Game",
       "url": "https://www.eurogamer.pl/kultowy-serial-davida-lyncha-otrzyma-growa-adaptacje-zobaczcie-zwiastun-twin-peaks-the-game",
       "publishedAt": "2026-12-10T10:24:30+00:00"
-    },
-    {
-      "source": "rps",
-      "title": "Star Wars: Knights of the Old Republic remake trailer and screenshots escape Geoff Keighley's tractor beam, showing off new Ebon Hawk and redesigned cast",
-      "url": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-escape-geoff-keighleys-tractor-beam-showing-off-new-ebon-hawk-and-redesigned-cast",
-      "publishedAt": "2026-12-10T10:17:10+00:00"
     },
     {
       "source": "eurogamerpl",
@@ -791,24 +809,6 @@
       "title": "BAFTA ogłosiła listę nominacji. Dawnwalker powalczy o 6 nagród",
       "url": "https://www.eurogamer.pl/bafta-ogosila-liste-nominacji-dawnwalker-powalczy-o-6-nagrod",
       "publishedAt": "2026-12-09T10:54:30+00:00"
-    },
-    {
-      "source": "eurogamerpl",
-      "title": "Wpadka przed The Game Awards? Wiedźmin 4 niespodziewanie pojawił się w sklepie Xboxa",
-      "url": "https://www.eurogamer.pl/wpadka-przed-the-game-awards-wiedzmin-4-niespodziewanie-pojawil-sie-w-sklepie-xboxa",
-      "publishedAt": "2026-12-09T09:44:50+00:00"
-    },
-    {
-      "source": "eurogamerpl",
-      "title": "Capcom ma kolejny powód do świętowania. Onimusha: Way of the Sword rozeszła się w 2 milionach egzemplarzy",
-      "url": "https://www.eurogamer.pl/capcom-ma-kolejny-powod-do-swietowania-onimusha-way-of-the-sword-rozeszla-sie-w-2-milionach-egzemplarzy",
-      "publishedAt": "2026-12-08T19:08:10+00:00"
-    },
-    {
-      "source": "eurogamerpl",
-      "title": "W cztery lata zamknięto ponad 200 studiów. Prawie 90% z nich działało w Europie i Ameryce Północnej",
-      "url": "https://www.eurogamer.pl/w-cztery-lata-zamknieto-ponad-200-studiow-prawie-90-z-nich-dzialalo-w-europie-i-ameryce-polnocnej",
-      "publishedAt": "2026-12-08T18:01:30+00:00"
     },
     {
       "source": "planetagracza",
