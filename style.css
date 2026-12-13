@@ -1208,3 +1208,7 @@ body[data-view="now"] .featured-carousel{
 .gta-hero::after,.gta-card-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07031299 0%,#07031244 45%,transparent 70%),linear-gradient(0deg,#070312aa,transparent 55%);pointer-events:none}
 .gta-hero-text,.gta-card-hero button{z-index:1}
 .gta-hero-text h1{background:linear-gradient(180deg,#fff 40%,#ffc6e6);-webkit-background-clip:text;background-clip:text}
+
+.gta-hero,.gta-card-hero,.mission-art{position:relative}
+.gta-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mission-art .gta-photo{filter:saturate(1.1)}
