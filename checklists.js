@@ -268,15 +268,45 @@ function missionsViewGame() {
     (featured&&(featured.checklist||checklistTemplateId(featured))?featured:null)||missionGames()[0]||featured||available[0]||null;
 }
 
-// The game the mission controls act on: the open game card, the game picked on the Missions tab,
-// or the featured game on the home screen.
+// GTA VI from the library: the one being played first, then any copy that is not archived.
+function gtaGame() {
+  const copies=games.filter(game=>!game.archived&&checklistTemplateId(game)==='gta6');
+  return copies.find(game=>game.status==='Gram')||copies[0]||null;
+}
+
+// The home screen card follows the featured game when it has missions, otherwise GTA VI.
+function homeMissionGame() {
+  const featured=featuredGame();
+  return featured&&(featured.checklist||checklistTemplateId(featured))?featured:gtaGame();
+}
+
+// The game the mission controls act on: the open game card, GTA VI on its tab, the game picked on
+// the Missions page, or the game of the home screen card.
 function checklistTarget() {
   const game=active();
   if(game)return game;
   const view=location.hash.slice(1)||'now';
+  if(view==='gta6')return gtaGame();
   if(view==='missions')return missionsViewGame();
-  if(view==='now')return featuredGame()||null;
+  if(view==='now')return homeMissionGame()||null;
   return null;
+}
+
+function renderGtaView() {
+  const game=gtaGame();
+  if(!game)return pageHeading('GTA VI')+'<div class="panel gta-empty"><h3>'+t('Dodaj GTA VI do biblioteki, aby odhaczać misje.')+'</h3>'+
+    '<p class="muted">'+t('Pełna lista: prolog, 5 rozdziałów, Strangers & Freaks i wymagania 100%.')+'</p>'+
+    '<div class="actions">'+btn(t('Dodaj GTA VI (PlayStation)'),'gta6-add:PlayStation','primary')+btn(t('Dodaj GTA VI (Xbox)'),'gta6-add:Xbox')+'</div></div>';
+  return pageHeading('GTA VI')+'<div class="gta-hero">'+featureArtwork(game,{loading:'eager'})+'</div>'+missionsPanel(game,'Grand Theft Auto VI');
+}
+
+function addGtaGame(system) {
+  if(!['PlayStation','Xbox'].includes(system)||gtaGame())return;
+  const entry=game('Grand Theft Auto VI',system);
+  entry.status='Gram';
+  games.push(entry);
+  persist();
+  render();
 }
 
 function renderMissionsView() {
@@ -292,7 +322,8 @@ function renderMissionsView() {
   return pageHeading(t('Misje'))+picker+missionsPanel(game,game.title);
 }
 
-function missionsHomeCard(game) {
+function missionsHomeCard() {
+  const game=homeMissionGame();
   if(!game)return '';
   const templateId=checklistTemplateId(game);
   if(!game.checklist&&!templateId)return '';
@@ -310,8 +341,10 @@ function missionsHomeCard(game) {
   const storyPercent=stats.story.total?Math.floor(stats.story.done/stats.story.total*100):0;
   const undo=checklistUndo&&checklistUndo.gameId===game.id?
     '<p class="mission-undo" role="status">'+t('Zaliczone')+': '+esc(checklistUndo.name)+' '+btn(t('Cofnij'),'mission-undo')+'</p>':'';
-  return '<section class="panel missions-home" aria-label="'+t('Misje')+'">'+
-    '<div class="row"><h2>'+t('Misje')+'</h2>'+btn(t('Wszystkie misje'),'mission-open')+'</div>'+
+  const gta=templateId==='gta6';
+  const title=gta?'GTA VI':t('Misje')+' · '+game.title;
+  return '<section class="panel missions-home'+(gta?' is-gta':'')+'" aria-label="'+esc(title)+'">'+
+    '<div class="row"><h2>'+esc(title)+'</h2>'+btn(t('Wszystkie misje'),'mission-open')+'</div>'+
     (next?'<div class="missions-home-next"><span>'+t('Następna misja')+'</span><strong>'+esc(next.name)+'</strong>'+
       (next.hint?'<small>'+esc(next.hint)+'</small>':'')+'</div>'+btn(t('Zaliczone ✓'),'mission-next-done','primary'):
       '<p class="missions-home-next"><strong>'+t('Fabuła ukończona')+'</strong></p>')+undo+
@@ -448,6 +481,7 @@ function openChecklistPaste(game) {
 function missionAction(game,act) {
   if(act==='mission-paste'){openChecklistPaste(game);return true}
   if(act==='mission-open'){
+    if(checklistTemplateId(game)==='gta6'){location.hash='gta6';return true}
     preferences.missionsGameId=game.id;
     savePreferences();
     location.hash='missions';

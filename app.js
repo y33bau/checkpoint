@@ -303,6 +303,7 @@ function render(){
  if(view==='settings'){app.innerHTML=renderSettings();initializeGoogleSync()}
  else if(view==='news'){app.innerHTML=renderNews();loadNews()}
  else if(view==='connections'){app.innerHTML=renderConnections()}
+ else if(view==='gta6'&&!g){app.innerHTML=renderGtaView()}
  else if(view==='missions'&&!g){app.innerHTML=renderMissionsView()}
  else if(g){app.innerHTML=renderGameCard(g,openCardDetails)}
  else if(view==='library'){app.innerHTML=renderLibrary();renderLibraryResults()}
@@ -315,7 +316,7 @@ function render(){
      '<div class="panel empty-library"><h3>'+t('Twoja biblioteka jest pusta')+'</h3><div class="actions">'+
      '<a class="button primary" href="#connections">'+t('Zaimportuj moje gry')+'</a></div></div>';
    const profiles=homePlayerProfiles();
-   app.innerHTML=eveningPanel()+heading+featured+missionsHomeCard(current)+
+   app.innerHTML=eveningPanel()+heading+featured+missionsHomeCard()+
      '<details class="panel now-details"'+(openHomeDetails?' open':'')+'><summary>'+
      t(profiles?'Kolejka i profile':'Moja kolejka')+'</summary>'+gameShelf(queuedGames(current))+profiles+'</details>';
  }
@@ -402,6 +403,7 @@ function action(act){
    app.querySelector('.game-tabs [aria-pressed="true"]')?.focus({preventScroll:true});
    return;
  }
+ if(act.startsWith('gta6-add:')){addGtaGame(act.slice(9));return}
  if(act.startsWith('mission') && checklistTarget() && missionAction(checklistTarget(),act))return;
  if(act==='edit-start' && game){editStartRating(game);return}
  if(act==='critics-retry' && game){attachCriticScores([game]);return}

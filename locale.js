@@ -728,6 +728,10 @@ const english = {
   "Zaznacz cały rozdział": "Mark whole chapter done",
   "Odznacz rozdział": "Untick chapter",
   "Odznaczyć wszystkie misje w sekcji": "Untick every mission in",
+  "Dodaj GTA VI do biblioteki, aby odhaczać misje.": "Add GTA VI to your library to tick off missions.",
+  "Pełna lista: prolog, 5 rozdziałów, Strangers & Freaks i wymagania 100%.": "Full list: prologue, 5 chapters, Strangers & Freaks and the 100% requirements.",
+  "Dodaj GTA VI (PlayStation)": "Add GTA VI (PlayStation)",
+  "Dodaj GTA VI (Xbox)": "Add GTA VI (Xbox)",
 };
 
 function appLanguage() {

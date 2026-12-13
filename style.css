@@ -1188,3 +1188,8 @@ body[data-view="now"] .featured-carousel{
 .missions-home-bars{display:grid;gap:8px}
 .missions-home-bars span{display:block;margin-bottom:4px;font-size:13px;color:var(--soft)}
 .missions-home>button.primary{min-height:48px}
+
+.gta-hero{height:clamp(120px,32vw,220px);background:url(assets/afterglow-ambient-mobile.jpg) center/cover;overflow:hidden;border-radius:var(--radius);margin-bottom:12px;border:1px solid #865979}
+.gta-hero img{width:100%;height:100%;object-fit:cover}
+.gta-hero:empty{display:none}
+.missions-home.is-gta h2{letter-spacing:.04em;color:#ffd9e5}
