@@ -227,7 +227,7 @@ function checklistSection(section,model,list,nextId) {
     body=section.type==='completion'?rows.map(({item})=>requirementRow(item,model,list)).join(''):missionRows(rows,section,list,nextId);
   }
   return '<details class="mission-section"'+(current||section.type==='completion'&&checklistFilter==='completion'?' open':'')+' data-section="'+esc(section.id)+'">'+
-    '<summary>'+(model.template?.id==='gta6'&&gtaThemes[section.id]?'<div class="mission-art">'+gtaBanner(section.id)+'</div>':'')+'<span>'+esc(sectionTitle(section,model,list,nextId))+'</span><span class="mission-count">'+stats.done+' / '+stats.total+'</span>'+bar(percent)+'</summary>'+
+    '<summary>'+(model.template?.id==='gta6'&&gtaThemes[section.id]?'<div class="mission-art">'+gtaBanner(section.id)+gtaPhoto(section.id,800)+'</div>':'')+'<span>'+esc(sectionTitle(section,model,list,nextId))+'</span><span class="mission-count">'+stats.done+' / '+stats.total+'</span>'+bar(percent)+'</summary>'+
     (section.type!=='completion'||hidden?'<div class="actions mission-section-actions">'+(hidden?btn(t('Odkryj rozdział'),'mission-reveal-section:'+section.id):'')+
       (section.type==='completion'?'':stats.done<stats.total?btn(t('Zaznacz cały rozdział'),'mission-section-done:'+section.id):btn(t('Odznacz rozdział'),'mission-section-undone:'+section.id))+'</div>':'')+
     (body||'<p class="muted">'+t('Brak pozycji dla tych filtrów.')+'</p>')+'</details>';
@@ -298,7 +298,7 @@ function renderGtaView() {
     '<p class="muted">'+t('Pełna lista: prolog, 5 rozdziałów, Strangers & Freaks i wymagania 100%.')+'</p>'+
     '<div class="actions">'+btn(t('Dodaj GTA VI (PlayStation)'),'gta6-add:PlayStation','primary')+btn(t('Dodaj GTA VI (Xbox)'),'gta6-add:Xbox')+'</div></div>';
   const progress=game.runs[game.system]?.progress||0;
-  return '<section class="gta-hero">'+gtaHeroBanner(progress)+
+  return '<section class="gta-hero">'+gtaHeroBanner(progress)+gtaPhoto('hero',1280,'eager')+
     '<div class="gta-hero-text"><span class="eyebrow">'+esc(game.system)+'</span><h1>GTA VI</h1>'+
     '<p>'+t('Postęp')+' · '+progress+'%</p></div></section>'+missionsPanel(game,'Grand Theft Auto VI');
 }
@@ -346,7 +346,7 @@ function missionsHomeCard() {
     '<p class="mission-undo" role="status">'+t('Zaliczone')+': '+esc(checklistUndo.name)+' '+btn(t('Cofnij'),'mission-undo')+'</p>':'';
   const gta=templateId==='gta6';
   const title=gta?'GTA VI':t('Misje')+' · '+game.title;
-  const top=gta?'<div class="gta-card-hero">'+gtaHeroBanner(storyPercent,{compact:true})+
+  const top=gta?'<div class="gta-card-hero">'+gtaHeroBanner(storyPercent,{compact:true})+gtaPhoto('hero',800)+
       '<div class="gta-hero-text"><h2>GTA VI</h2><span>'+t('Fabuła')+' · '+stats.story.done+' / '+stats.story.total+'</span></div>'+
       btn(t('Wszystkie misje'),'mission-open')+'</div>':
     '<div class="row"><h2>'+esc(title)+'</h2>'+btn(t('Wszystkie misje'),'mission-open')+'</div>';
@@ -388,7 +388,7 @@ function missionsPanelContent(game,template,heading) {
     '<p class="mission-undo" role="status">'+t('Zaliczone')+': '+esc(checklistUndo.name)+' '+btn(t('Cofnij'),'mission-undo')+'</p>':'<p class="mission-undo" role="status"></p>';
   const source=template?.sources?.length?'<p class="muted mission-source">'+t('Lista')+': '+
     template.sources.map(item=>'<a href="'+esc(web(item.url))+'" target="_blank" rel="noopener noreferrer">'+esc(item.name)+'</a>').join(', ')+
-    (template.checkedAt?' · '+esc(template.checkedAt):'')+'</p>':'';
+    (template.checkedAt?' · '+esc(template.checkedAt):'')+'</p>'+(template.id==='gta6'?'<p class="muted mission-source">'+esc(t(gtaPhotoCredit))+'</p>':''):'';
   const custom=list?.custom?.sections?.length?'<div class="actions">'+btn(t('Usuń moją listę'),'mission-custom-remove')+'</div>':'';
   return header+checklistSummary(game,model,list)+
     (next?'<p class="mission-next"><span>'+t('Następna misja')+'</span><strong>'+esc(next.name)+'</strong></p>':'')+

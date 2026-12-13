@@ -118,3 +118,29 @@ function gtaHeroBanner(progress=0,{compact=false}={}) {
     '<rect y="'+(h-4)+'" width="'+(4*Math.max(0,Math.min(100,progress)))+'" height="4" fill="#5ee6c8"/>'+
     '</svg>';
 }
+
+// Official GTA VI images published by Rockstar Games on rockstargames.com/VI, loaded from there (not copied
+// into this repository) at a reduced width. Marketing art only, nothing from later in the story. When an
+// image does not load, it removes itself and the drawn banner underneath stays visible.
+const gtaPhotoBase='https://www.rockstargames.com/VI/_next/static/media/';
+const gtaPhotos={
+  hero:'poster_full.0az_iud2g3y4j.jpg',
+  prologue:'trailer-1.06b6paykx247w.jpg',
+  c1:'trailer-2.0l.7aqib91fz6.jpg',
+  c2:'an-extended-look-mobile.0f0-3vo3w9u26.jpg',
+  c3:'mobile.0mi46.hy2kwfa.jpg',
+  c4:'launch-trailer-mobile.11.007xolt5y2.jpg',
+  c5:'pre-load.0zuzm7cd1f3h1.jpg',
+  strangers:'VINTAGE_VICE_CITY_PACK_01.05zaof7o1uz.3.jpg',
+  'h-tasks':'meta.0t8ty~nlmxq2s.jpg',
+  'h-exploration':'mobile.0xsc-b1pnezup.jpg',
+  'h-discovery':'ultimate_mobile_en_us.03~7e7tlo4k4r.jpg',
+};
+const gtaPhotoCredit='Grafiki: Rockstar Games (rockstargames.com/VI). Projekt fanowski, niezwiązany z Rockstar Games ani Take-Two Interactive.';
+
+function gtaPhoto(key,width=800,loading='lazy') {
+  const file=gtaPhotos[key];
+  if(!file)return '';
+  return '<img class="gta-photo" alt="" src="'+gtaPhotoBase+file+'?akim=1&amp;imdensity=1&amp;imwidth='+width+'" loading="'+loading+'" decoding="async" '+
+    'referrerpolicy="no-referrer" onerror="this.remove()">';
+}

@@ -732,6 +732,7 @@ const english = {
   "Pełna lista: prolog, 5 rozdziałów, Strangers & Freaks i wymagania 100%.": "Full list: prologue, 5 chapters, Strangers & Freaks and the 100% requirements.",
   "Dodaj GTA VI (PlayStation)": "Add GTA VI (PlayStation)",
   "Dodaj GTA VI (Xbox)": "Add GTA VI (Xbox)",
+  "Grafiki: Rockstar Games (rockstargames.com/VI). Projekt fanowski, niezwiązany z Rockstar Games ani Take-Two Interactive.": "Images: Rockstar Games (rockstargames.com/VI). Fan project, not affiliated with Rockstar Games or Take-Two Interactive.",
 };
 
 function appLanguage() {
