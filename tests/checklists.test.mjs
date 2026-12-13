@@ -14,7 +14,7 @@ function load(globals={}) {
     location:{hash:''},featuredGame:()=>null,games:[],preferences:{},
     ...globals,
   });
-  for(const file of ['checklists.js','media.js'])runInContext(readFileSync(new URL('../'+file,import.meta.url),'utf8'),context);
+  for(const file of ['gta-art.js','checklists.js','media.js'])runInContext(readFileSync(new URL('../'+file,import.meta.url),'utf8'),context);
   runInContext('this.loaded=checklistLoaded',context);
   context.loaded.set('gta6',template);
   return context;
@@ -192,4 +192,16 @@ test('the GTA VI tab finds GTA VI in the library, can add it, and the home card 
   assert.equal(context.gtaGame().id,'new');
   assert.equal(context.gtaGame().status,'Gram');
   assert.equal(context.gtaGame().system,'Xbox');
+});
+
+test('every GTA VI section has its own banner and the banners have unique SVG ids',()=>{
+  const context=load();
+  const ids=new Set();
+  for(const section of template.sections){
+    const svg=context.gtaBanner(section.id);
+    assert.match(svg,/^<svg [^>]*viewBox="0 0 400 120"/,section.id);
+    for(const [,id] of svg.matchAll(/id="([^"]+)"/g)){assert(!ids.has(id),id);ids.add(id)}
+  }
+  assert.match(context.gtaHeroBanner(40),/<svg/);
+  assert.notEqual(context.gtaHeroBanner(0),context.gtaHeroBanner(0,{compact:true}));
 });

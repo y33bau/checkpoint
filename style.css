@@ -1189,7 +1189,22 @@ body[data-view="now"] .featured-carousel{
 .missions-home-bars span{display:block;margin-bottom:4px;font-size:13px;color:var(--soft)}
 .missions-home>button.primary{min-height:48px}
 
-.gta-hero{height:clamp(120px,32vw,220px);background:url(assets/afterglow-ambient-mobile.jpg) center/cover;overflow:hidden;border-radius:var(--radius);margin-bottom:12px;border:1px solid #865979}
-.gta-hero img{width:100%;height:100%;object-fit:cover}
-.gta-hero:empty{display:none}
 .missions-home.is-gta h2{letter-spacing:.04em;color:#ffd9e5}
+
+.gta-banner{display:block;width:100%;height:100%}
+.gta-hero{position:relative;height:clamp(170px,44vw,280px);margin:6px 0 14px;overflow:hidden;border-radius:var(--radius);border:1px solid #b45d9a;box-shadow:0 0 28px #ff4fa333}
+.gta-hero-text{position:absolute;left:16px;bottom:14px;display:grid;gap:2px;text-shadow:0 2px 12px #000}
+.gta-hero-text h1{margin:0;font-size:clamp(40px,12vw,72px);line-height:.9;letter-spacing:.04em;color:#fff;
+  background:linear-gradient(180deg,#fff 30%,#ffb3dc);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 10px #ff4fa3aa)}
+.gta-hero-text p{margin:0;color:#d9fff6;font-weight:700}
+.gta-hero-text .eyebrow{justify-self:start}
+.gta-card-hero{position:relative;height:110px;margin:-4px -4px 0;overflow:hidden;border-radius:12px}
+.gta-card-hero .gta-hero-text{left:12px;bottom:10px}
+.gta-card-hero h2{margin:0;font-size:2rem;letter-spacing:.06em;color:#fff;filter:drop-shadow(0 0 8px #ff4fa3)}
+.gta-card-hero span{font-size:13px;color:#d9fff6;font-weight:700}
+.gta-card-hero button{position:absolute;top:10px;right:10px;background:#0a0620cc}
+.mission-art{grid-column:1/-1;height:78px;margin:-8px -12px 4px;overflow:hidden;border-radius:11px 11px 0 0}
+.mission-section[open] .mission-art{height:96px}
+.gta-hero::after,.gta-card-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07031299 0%,#07031244 45%,transparent 70%),linear-gradient(0deg,#070312aa,transparent 55%);pointer-events:none}
+.gta-hero-text,.gta-card-hero button{z-index:1}
+.gta-hero-text h1{background:linear-gradient(180deg,#fff 40%,#ffc6e6);-webkit-background-clip:text;background-clip:text}
