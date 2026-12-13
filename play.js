@@ -599,7 +599,8 @@ async function prepareChronicle(game) {
 function openSessionForm(game) {
   const run=game.runs[game.system];
   const minutes=input(t('Czas gry (min)'),'minutes',30,'type="number" min="1" max="1440" required');
-  const progress=input(t('Postęp (%)'),'progress',run.progress,'type="number" min="0" max="100" required');
+  const locked=checklistProgressLocked(game);
+  const progress=input(t(locked?'Postęp (%) · liczony z misji':'Postęp (%)'),'progress',run.progress,'type="number" min="0" max="100" required'+(locked?' readonly':''));
   const notes=input(t('Co udało się zrobić?'),'note')+input(t('Następny cel'),'goal',run.goal);
   const presets=[15,30,60].map(value=>'<button type="button" data-minutes="'+value+'" aria-pressed="'+(value===30)+'">'+value+' min</button>').join('');
   const extras='<details><summary>'+t('Dodaj szczegóły')+'</summary>'+notes+'</details>';

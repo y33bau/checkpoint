@@ -429,7 +429,7 @@ button.danger { color:#ffb3b5;border-color:#81515b; }
  .score-option span{min-height:44px}
 }
 
-.game-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:18px 0 4px;padding:5px;border:1px solid var(--line);border-radius:12px;background:#18141f}
+.game-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:18px 0 4px;padding:5px;border:1px solid var(--line);border-radius:12px;background:#18141f}
 .game-tabs button{border-color:transparent;background:transparent;text-align:center;padding-inline:7px}
 .game-tabs [aria-pressed=true]{background:var(--rose);border-color:#865979;color:#ffd9e5}
 .game-section-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space);align-items:start}
@@ -1138,3 +1138,39 @@ body[data-view="now"] .featured-carousel{
 @media(max-width:500px){
   .evening-heading .evening-filter-button{font-size:.77rem;padding-inline:8px}
 }
+
+/* Mission checklists */
+.missions .mission-summary{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px}
+.missions .mission-summary p{margin:0}
+.mission-mode{display:grid;gap:4px;margin:0;font-size:14px}
+.mission-next{display:grid;gap:2px;margin:0;padding:10px 12px;border:1px solid #865979;border-radius:12px;background:#2a1d32}
+.mission-next span{font-size:13px;color:#ffce98}
+.mission-filters{display:flex;flex-wrap:wrap;gap:6px}
+.mission-filters button{min-height:36px;padding:4px 12px}
+.mission-filters [aria-pressed=true]{background:var(--rose);border-color:#865979;color:#ffd9e5}
+.mission-undo:empty{display:none}
+.mission-undo{display:flex;align-items:center;gap:10px;margin:0;font-size:14px}
+.mission-section{border:1px solid var(--line);border-radius:12px;padding:0 12px;background:#18141f}
+.mission-section>summary{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 10px;min-height:48px;padding:8px 0;cursor:pointer;font-weight:700}
+.mission-section>summary .bar{grid-column:1/-1}
+.mission-section h4{margin:14px 0 2px;font-size:14px;color:#ffce98}
+.mission-section h4 small{font-weight:400;color:var(--mint)}
+.mission-count{font-variant-numeric:tabular-nums;font-weight:400}
+.mission-row{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;min-height:48px;margin:0;padding:6px 0;border-top:1px solid var(--line);cursor:pointer}
+.mission-row input[type=checkbox]{width:24px;height:24px;flex:none}
+.mission-name{flex:1;min-width:0}
+.mission-name em{font-style:normal;opacity:.65;font-size:13px}
+.mission-name small{display:block;opacity:.7}
+.mission-row small{opacity:.75;font-size:12px}
+.mission-row:has(input:checked) .mission-name{text-decoration:line-through;opacity:.6}
+.mission-row.is-next{background:linear-gradient(90deg,rgba(255,121,203,.12),transparent)}
+.mission-row.is-hidden button{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;width:100%;min-height:44px;border:0;background:transparent;text-align:left;padding:0;filter:blur(.2px);opacity:.7}
+.mission-row.is-hidden button span:first-child{flex:1;letter-spacing:.04em}
+.mission-warn{color:#ffce98}
+.mission-row.requirement{cursor:default}
+.mission-row.requirement.is-complete .mission-name{color:var(--mint)}
+.mission-counter{display:flex;align-items:center;gap:6px}
+.mission-counter input{width:110px;min-height:40px}
+.mission-counter button{min-height:40px;min-width:48px}
+.mission-source{font-size:12px}
+@media (max-width:520px){.game-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.mission-counter input{width:90px}}
