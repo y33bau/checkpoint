@@ -401,6 +401,7 @@ function action(act){
    app.querySelector('.game-tabs [aria-pressed="true"]')?.focus({preventScroll:true});
    return;
  }
+ if(act.startsWith('mission') && game && missionAction(game,act))return;
  if(act==='edit-start' && game){editStartRating(game);return}
  if(act==='critics-retry' && game){attachCriticScores([game]);return}
  if(act==='evening-more'){nextEveningPage();return}
@@ -660,6 +661,9 @@ app.onchange=event=>{
     renderLibraryResults();
   }
   if(target.id==='system'){active().system=target.value;persist();render()}
+  if(target.id==='mission-mode'&&active()){changeChecklistMode(active(),target.value);return}
+  if(target.dataset.mission!==undefined&&active()){setMissionDone(active(),target.dataset.mission,target.checked);return}
+  if(target.dataset.missionCount!==undefined&&active()){setRequirementCount(active(),target.dataset.missionCount,target.value);return}
   if(target.dataset.task!==undefined){
     active().tasks[Number(target.dataset.task)].done=target.checked;
     persist();

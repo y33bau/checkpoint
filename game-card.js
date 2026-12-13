@@ -45,7 +45,7 @@ function gameRatings(game) {
     '<div>'+chroniclePanel(game)+'</div></div>';
 }
 
-const gameTabs={overview:'Przegląd',goals:'Cele i poradniki',ratings:'Oceny i kronika'};
+const gameTabs={overview:'Przegląd',missions:'Misje',goals:'Cele i poradniki',ratings:'Oceny i kronika'};
 let currentGameTab='overview';
 let displayedGameId;
 function renderGameCard(game,detailsOpen=false) {
@@ -58,6 +58,7 @@ function renderGameCard(game,detailsOpen=false) {
   const run=game.runs[game.system];
   const views={
     overview:()=>'<div class="game-section-grid"><div>'+returnPanel(game,run)+sessionLog(run)+'</div><div>'+playthroughPanel(game)+voicePanel()+'</div></div>',
+    missions:()=>missionsPanel(game),
     goals:()=>mapsAndGoals(game),
     ratings:()=>gameRatings(game),
   };
