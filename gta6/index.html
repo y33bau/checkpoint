@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#120424">
+  <meta name="description" content="Fanowski tracker misji GTA VI: rozdziały, Strangers & Freaks i 100%.">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <title>GTA VI Tracker</title>
+  <link rel="stylesheet" href="../style.css?v=tracker1">
+  <link rel="stylesheet" href="tracker.css?v=tracker1">
+</head>
+<body class="tracker">
+  <header class="tracker-bar">
+    <strong>GTA VI <span>Tracker</span></strong>
+    <div class="actions">
+      <button type="button" data-act="tracker-export">Eksportuj</button>
+      <label class="button" for="tracker-file">Importuj</label>
+      <input type="file" id="tracker-file" accept="application/json" hidden>
+    </div>
+  </header>
+  <main id="app"></main>
+  <footer class="tracker-footer">
+    <p id="tracker-status" role="status"></p>
+    <p><a href="../">Checkpoint — dziennik gracza</a></p>
+  </footer>
+  <dialog id="modal"><form id="form" method="dialog"><div id="fields"></div>
+    <div class="actions"><button type="button" id="close">Anuluj</button><button class="primary" id="save">Zapisz</button></div></form></dialog>
+  <script src="shim.js?v=tracker1"></script>
+  <script src="../gta-art.js?v=tracker1"></script>
+  <script src="../checklists.js?v=tracker1"></script>
+  <script src="tracker.js?v=tracker1"></script>
+</body>
+</html>

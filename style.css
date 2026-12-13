@@ -1212,3 +1212,4 @@ body[data-view="now"] .featured-carousel{
 .gta-hero,.gta-card-hero,.mission-art{position:relative}
 .gta-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .mission-art .gta-photo{filter:saturate(1.1)}
+.gta-tracker-link{margin:0 0 12px}
