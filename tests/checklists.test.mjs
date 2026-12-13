@@ -166,12 +166,30 @@ test('a whole chapter can be marked done, undone with Cofnij, and unticked after
 test('the home card shows the next mission of the featured game and ticks it',()=>{
   const game=gta();
   const context=load({games:[game],featuredGame:()=>game,preferences:{},location:{hash:'#now'},btn:(label,act)=>'<button data-act="'+act+'">'+label+'</button>'});
-  const html=context.missionsHomeCard(game);
+  const html=context.missionsHomeCard();
   assert.match(html,/Prologue/);
   assert.match(html,/mission-next-done/);
   assert.equal(context.checklistTarget().id,'g1');
   context.missionAction(game,'mission-next-done');
   assert(game.checklist.done['prologue-prologue']);
-  assert.match(context.missionsHomeCard(game),/Gone Fishing/);
-  assert.equal(context.missionsHomeCard(gta({title:'Hades'})),'');
+  assert.match(context.missionsHomeCard(),/Gone Fishing/);
+  const hades=gta({title:'Hades'});
+  assert.equal(load({games:[hades],featuredGame:()=>hades}).missionsHomeCard(),'');
+});
+
+test('the GTA VI tab finds GTA VI in the library, can add it, and the home card falls back to it',()=>{
+  const library=[gta({id:'old',status:'W kolejce'}),gta({id:'arch',archived:true})];
+  const hades=gta({id:'h',title:'Hades'});
+  const context=load({games:library,featuredGame:()=>hades,location:{hash:'#gta6'},
+    game:(title,system)=>({id:'new',title,system,status:'W kolejce',runs:{[system]:{progress:0,goal:'',sessions:[]}},scores:[],maps:[],tasks:[]})});
+  assert.equal(context.gtaGame().id,'old');
+  assert.equal(context.checklistTarget().id,'old');
+  assert.equal(context.homeMissionGame().id,'old','Hades has no list, so the home card shows GTA VI');
+  context.addGtaGame('PlayStation');
+  assert.equal(library.length,2,'no second copy while one exists');
+  library.splice(0,1);
+  context.addGtaGame('Xbox');
+  assert.equal(context.gtaGame().id,'new');
+  assert.equal(context.gtaGame().status,'Gram');
+  assert.equal(context.gtaGame().system,'Xbox');
 });
