@@ -303,6 +303,7 @@ function render(){
  if(view==='settings'){app.innerHTML=renderSettings();initializeGoogleSync()}
  else if(view==='news'){app.innerHTML=renderNews();loadNews()}
  else if(view==='connections'){app.innerHTML=renderConnections()}
+ else if(view==='missions'&&!g){app.innerHTML=renderMissionsView()}
  else if(g){app.innerHTML=renderGameCard(g,openCardDetails)}
  else if(view==='library'){app.innerHTML=renderLibrary();renderLibraryResults()}
  else{
@@ -314,7 +315,7 @@ function render(){
      '<div class="panel empty-library"><h3>'+t('Twoja biblioteka jest pusta')+'</h3><div class="actions">'+
      '<a class="button primary" href="#connections">'+t('Zaimportuj moje gry')+'</a></div></div>';
    const profiles=homePlayerProfiles();
-   app.innerHTML=eveningPanel()+heading+featured+
+   app.innerHTML=eveningPanel()+heading+featured+missionsHomeCard(current)+
      '<details class="panel now-details"'+(openHomeDetails?' open':'')+'><summary>'+
      t(profiles?'Kolejka i profile':'Moja kolejka')+'</summary>'+gameShelf(queuedGames(current))+profiles+'</details>';
  }
@@ -401,7 +402,7 @@ function action(act){
    app.querySelector('.game-tabs [aria-pressed="true"]')?.focus({preventScroll:true});
    return;
  }
- if(act.startsWith('mission') && game && missionAction(game,act))return;
+ if(act.startsWith('mission') && checklistTarget() && missionAction(checklistTarget(),act))return;
  if(act==='edit-start' && game){editStartRating(game);return}
  if(act==='critics-retry' && game){attachCriticScores([game]);return}
  if(act==='evening-more'){nextEveningPage();return}
@@ -661,9 +662,10 @@ app.onchange=event=>{
     renderLibraryResults();
   }
   if(target.id==='system'){active().system=target.value;persist();render()}
-  if(target.id==='mission-mode'&&active()){changeChecklistMode(active(),target.value);return}
-  if(target.dataset.mission!==undefined&&active()){setMissionDone(active(),target.dataset.mission,target.checked);return}
-  if(target.dataset.missionCount!==undefined&&active()){setRequirementCount(active(),target.dataset.missionCount,target.value);return}
+  if(target.id==='missions-game'){preferences.missionsGameId=target.value;savePreferences();render();return}
+  if(target.id==='mission-mode'&&checklistTarget()){changeChecklistMode(checklistTarget(),target.value);return}
+  if(target.dataset.mission!==undefined&&checklistTarget()){setMissionDone(checklistTarget(),target.dataset.mission,target.checked);return}
+  if(target.dataset.missionCount!==undefined&&checklistTarget()){setRequirementCount(checklistTarget(),target.dataset.missionCount,target.value);return}
   if(target.dataset.task!==undefined){
     active().tasks[Number(target.dataset.task)].done=target.checked;
     persist();

@@ -228,7 +228,8 @@ function checklistSection(section,model,list,nextId) {
   }
   return '<details class="mission-section"'+(current||section.type==='completion'&&checklistFilter==='completion'?' open':'')+' data-section="'+esc(section.id)+'">'+
     '<summary><span>'+esc(sectionTitle(section,model,list,nextId))+'</span><span class="mission-count">'+stats.done+' / '+stats.total+'</span>'+bar(percent)+'</summary>'+
-    (hidden?'<div class="actions">'+btn(t('Odkryj rozdział'),'mission-reveal-section:'+section.id)+'</div>':'')+
+    (section.type!=='completion'||hidden?'<div class="actions mission-section-actions">'+(hidden?btn(t('Odkryj rozdział'),'mission-reveal-section:'+section.id):'')+
+      (section.type==='completion'?'':stats.done<stats.total?btn(t('Zaznacz cały rozdział'),'mission-section-done:'+section.id):btn(t('Odznacz rozdział'),'mission-section-undone:'+section.id))+'</div>':'')+
     (body||'<p class="muted">'+t('Brak pozycji dla tych filtrów.')+'</p>')+'</details>';
 }
 
@@ -256,7 +257,70 @@ function checklistSummary(game,model,list) {
     available.map(id=>'<option value="'+id+'"'+(id===mode?' selected':'')+'>'+t(modes[id])+'</option>').join('')+'</select></label></div>';
 }
 
-function missionsPanel(game) {
+function missionGames() {
+  return games.filter(game=>!game.archived&&(game.checklist||checklistTemplateId(game)));
+}
+
+function missionsViewGame() {
+  const available=games.filter(game=>!game.archived);
+  const featured=featuredGame();
+  return available.find(game=>game.id===preferences.missionsGameId)||
+    (featured&&(featured.checklist||checklistTemplateId(featured))?featured:null)||missionGames()[0]||featured||available[0]||null;
+}
+
+// The game the mission controls act on: the open game card, the game picked on the Missions tab,
+// or the featured game on the home screen.
+function checklistTarget() {
+  const game=active();
+  if(game)return game;
+  const view=location.hash.slice(1)||'now';
+  if(view==='missions')return missionsViewGame();
+  if(view==='now')return featuredGame()||null;
+  return null;
+}
+
+function renderMissionsView() {
+  const game=missionsViewGame();
+  if(!game)return pageHeading(t('Misje'))+'<div class="panel empty-library"><h3>'+t('Twoja biblioteka jest pusta')+'</h3><div class="actions">'+
+    '<a class="button primary" href="#connections">'+t('Zaimportuj moje gry')+'</a></div></div>';
+  const withLists=new Set(missionGames().map(item=>item.id));
+  const choices=games.filter(item=>!item.archived).sort((a,b)=>Number(withLists.has(b.id))-Number(withLists.has(a.id))||
+    Number(b.status==='Gram')-Number(a.status==='Gram')||a.title.localeCompare(b.title));
+  const picker='<label class="missions-game">'+t('Gra')+'<select id="missions-game">'+choices.map(item=>
+    '<option value="'+esc(item.id)+'"'+(item.id===game.id?' selected':'')+'>'+esc(item.title)+(withLists.has(item.id)?' · '+t('lista misji'):'')+'</option>').join('')+
+    '</select></label>';
+  return pageHeading(t('Misje'))+picker+missionsPanel(game,game.title);
+}
+
+function missionsHomeCard(game) {
+  if(!game)return '';
+  const templateId=checklistTemplateId(game);
+  if(!game.checklist&&!templateId)return '';
+  const template=templateId?checklistLoaded.get(templateId):null;
+  if(templateId&&!template){
+    loadChecklistTemplate(templateId).then(()=>{if((location.hash.slice(1)||'now')==='now')render()}).catch(()=>{});
+    return '';
+  }
+  const list=game.checklist;
+  const model=checklistModel(game,template);
+  if(!model.sections.length)return '';
+  const stats=checklistStats(model,list);
+  const next=nextStoryMission(model,list);
+  const locale=new Intl.NumberFormat(appLocale());
+  const storyPercent=stats.story.total?Math.floor(stats.story.done/stats.story.total*100):0;
+  const undo=checklistUndo&&checklistUndo.gameId===game.id?
+    '<p class="mission-undo" role="status">'+t('Zaliczone')+': '+esc(checklistUndo.name)+' '+btn(t('Cofnij'),'mission-undo')+'</p>':'';
+  return '<section class="panel missions-home" aria-label="'+t('Misje')+'">'+
+    '<div class="row"><h2>'+t('Misje')+'</h2>'+btn(t('Wszystkie misje'),'mission-open')+'</div>'+
+    (next?'<div class="missions-home-next"><span>'+t('Następna misja')+'</span><strong>'+esc(next.name)+'</strong>'+
+      (next.hint?'<small>'+esc(next.hint)+'</small>':'')+'</div>'+btn(t('Zaliczone ✓'),'mission-next-done','primary'):
+      '<p class="missions-home-next"><strong>'+t('Fabuła ukończona')+'</strong></p>')+undo+
+    '<div class="missions-home-bars"><div><span>'+t('Fabuła')+' · '+stats.story.done+' / '+stats.story.total+'</span>'+bar(storyPercent)+'</div>'+
+    (stats.completion!==null?'<div><span>100% · '+locale.format(Math.floor(stats.completion*100))+'%</span>'+bar(Math.floor(stats.completion*100))+'</div>':'')+
+    '</div></section>';
+}
+
+function missionsPanel(game,heading) {
   const templateId=checklistTemplateId(game);
   const template=templateId?checklistLoaded.get(templateId):null;
   if(templateId&&!template){
@@ -264,15 +328,15 @@ function missionsPanel(game) {
       const target=app.querySelector('#missions-panel');
       if(target)target.innerHTML='<p class="muted" role="status">'+t('Nie udało się wczytać listy misji. Spróbuj ponownie później.')+'</p>';
     });
-    return '<section class="panel feature-panel missions" id="missions-panel"><h2>'+t('Misje')+'</h2><p class="muted" role="status">'+t('Wczytuję listę misji…')+'</p></section>';
+    return '<section class="panel feature-panel missions" id="missions-panel" data-heading="'+esc(heading||'')+'"><h2>'+esc(heading||t('Misje'))+'</h2><p class="muted" role="status">'+t('Wczytuję listę misji…')+'</p></section>';
   }
-  return '<section class="panel feature-panel missions" id="missions-panel">'+missionsPanelContent(game,template)+'</section>';
+  return '<section class="panel feature-panel missions" id="missions-panel" data-heading="'+esc(heading||'')+'">'+missionsPanelContent(game,template,heading)+'</section>';
 }
 
-function missionsPanelContent(game,template) {
+function missionsPanelContent(game,template,heading) {
   const list=game.checklist;
   const model=checklistModel(game,template);
-  const header='<div class="row"><h2>'+t('Misje')+'</h2><div class="actions">'+btn(t('Wklej listę'),'mission-paste')+'</div></div>';
+  const header='<div class="row"><h2>'+esc(heading||t('Misje'))+'</h2><div class="actions">'+btn(t('Wklej listę'),'mission-paste')+'</div></div>';
   if(!model.sections.length){
     return header+'<p class="muted">'+t('Ta gra nie ma jeszcze gotowej listy misji. Wklej listę z poradnika: linia zaczynająca się od # to rozdział, każda kolejna linia to misja.')+'</p>';
   }
@@ -295,14 +359,15 @@ function missionsPanelContent(game,template) {
 
 function refreshMissionsPanel(game) {
   const target=app.querySelector('#missions-panel');
-  if(!target||active()?.id!==game.id)return;
+  if(checklistTarget()?.id!==game.id)return;
+  if(!target){if(app.querySelector('.missions-home'))render();return}
   const open=new Set([...target.querySelectorAll('details.mission-section[open]')].map(item=>item.dataset.section));
   const focused=document.activeElement&&target.contains(document.activeElement)?
     (document.activeElement.dataset.mission?'[data-mission="'+CSS.escape(document.activeElement.dataset.mission)+'"]':
      document.activeElement.dataset.missionCount?'[data-mission-count="'+CSS.escape(document.activeElement.dataset.missionCount)+'"]':
      document.activeElement.dataset.act?'[data-act="'+CSS.escape(document.activeElement.dataset.act)+'"]':''):'';
   const templateId=checklistTemplateId(game);
-  target.innerHTML=missionsPanelContent(game,templateId?checklistLoaded.get(templateId):null);
+  target.innerHTML=missionsPanelContent(game,templateId?checklistLoaded.get(templateId):null,target.dataset.heading);
   for(const details of target.querySelectorAll('details.mission-section'))if(open.has(details.dataset.section))details.open=true;
   if(focused)target.querySelector(focused)?.focus({preventScroll:true});
 }
@@ -329,7 +394,7 @@ function setMissionDone(game,id,done) {
   if(!item||item.kind==='requirement')return;
   if(done)list.done[id]=Date.now();
   else delete list.done[id];
-  checklistUndo=done?{gameId:game.id,id,name:item.name}:undefined;
+  checklistUndo=done?{gameId:game.id,ids:[id],name:item.name}:undefined;
   saveChecklist(game,model);
 }
 
@@ -382,6 +447,18 @@ function openChecklistPaste(game) {
 
 function missionAction(game,act) {
   if(act==='mission-paste'){openChecklistPaste(game);return true}
+  if(act==='mission-open'){
+    preferences.missionsGameId=game.id;
+    savePreferences();
+    location.hash='missions';
+    return true;
+  }
+  if(act==='mission-next-done'){
+    const {list,model}=currentChecklist(game);
+    const next=nextStoryMission(model,list);
+    if(next)setMissionDone(game,next.id,true);
+    return true;
+  }
   if(act.startsWith('mission-filter:')){
     const value=act.slice(15);
     if(['all','story','side','completion'].includes(value))checklistFilter=value;
@@ -394,7 +471,12 @@ function missionAction(game,act) {
   }
   if(act==='mission-hide-done'){checklistHideDone=!checklistHideDone;refreshMissionsPanel(game);return true}
   if(act==='mission-undo'){
-    if(checklistUndo?.gameId===game.id)setMissionDone(game,checklistUndo.id,false);
+    if(checklistUndo?.gameId===game.id){
+      const {list,model}=currentChecklist(game);
+      for(const id of checklistUndo.ids)delete list.done[id];
+      checklistUndo=undefined;
+      saveChecklist(game,model);
+    }
     checklistUndo=undefined;refreshMissionsPanel(game);return true;
   }
   if(act.startsWith('mission-plus:')){
@@ -411,6 +493,20 @@ function missionAction(game,act) {
   } else if(act.startsWith('mission-reveal-section:')){
     const id=act.slice(23);
     if(model.sections.some(section=>section.id===id)&&!list.revealedSections.includes(id))list.revealedSections.push(id);
+  } else if(act.startsWith('mission-section-done:')||act.startsWith('mission-section-undone:')){
+    const done=act.startsWith('mission-section-done:');
+    const section=model.sections.find(item=>item.id===act.slice(act.indexOf(':')+1));
+    if(!section||section.type==='completion')return true;
+    if(done){
+      const ids=section.items.map(item=>item.id).filter(id=>!missionDone(list,id));
+      const at=Date.now();
+      for(const id of ids)list.done[id]=at;
+      checklistUndo=ids.length?{gameId:game.id,ids,name:t(section.name)+' ('+ids.length+')'}:undefined;
+    } else {
+      if(!window.confirm(t('Odznaczyć wszystkie misje w sekcji')+' „'+t(section.name)+'”?'))return true;
+      for(const item of section.items)delete list.done[item.id];
+      checklistUndo=undefined;
+    }
   } else if(act==='mission-reveal-all'){
     list.revealAll=true;
   } else if(act==='mission-hide-all'){

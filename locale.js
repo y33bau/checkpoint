@@ -721,6 +721,13 @@ const english = {
   "100% · Odkrycia": "100% · Discovery",
   "ukryte": "hidden",
   "Stuknij, aby odkryć następną": "Tap to reveal the next one",
+  "Wszystkie misje": "All missions",
+  "Zaliczone ✓": "Done ✓",
+  "lista misji": "mission list",
+  "Gra": "Game",
+  "Zaznacz cały rozdział": "Mark whole chapter done",
+  "Odznacz rozdział": "Untick chapter",
+  "Odznaczyć wszystkie misje w sekcji": "Untick every mission in",
 };
 
 function appLanguage() {

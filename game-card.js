@@ -45,7 +45,7 @@ function gameRatings(game) {
     '<div>'+chroniclePanel(game)+'</div></div>';
 }
 
-const gameTabs={overview:'Przegląd',missions:'Misje',goals:'Cele i poradniki',ratings:'Oceny i kronika'};
+const gameTabs={overview:'Przegląd',goals:'Cele i poradniki',ratings:'Oceny i kronika'};
 let currentGameTab='overview';
 let displayedGameId;
 function renderGameCard(game,detailsOpen=false) {
@@ -58,13 +58,13 @@ function renderGameCard(game,detailsOpen=false) {
   const run=game.runs[game.system];
   const views={
     overview:()=>'<div class="game-section-grid"><div>'+returnPanel(game,run)+sessionLog(run)+'</div><div>'+playthroughPanel(game)+voicePanel()+'</div></div>',
-    missions:()=>missionsPanel(game),
     goals:()=>mapsAndGoals(game),
     ratings:()=>gameRatings(game),
   };
   const archiveLabel=game.archived?'Przywróć do biblioteki':'Archiwizuj grę';
   const mainAction=game.archived?btn(t(archiveLabel),'archive-game','primary'):btn(t('Zapisz sesję'),'session','primary');
-  return banner(game,'<div class="actions">'+mainAction+'</div>')+
+  const missions=game.checklist||checklistTemplateId(game)?btn(t('Misje'),'mission-open'):'';
+  return banner(game,'<div class="actions">'+mainAction+missions+'</div>')+
     '<details class="panel game-details"'+(detailsOpen?' open':'')+'><summary>'+t('Więcej')+'</summary>'+
     '<div class="game-tabs" role="group" aria-label="'+t('Sekcje karty gry')+'">'+tabs+'</div>'+
     views[currentGameTab]()+
