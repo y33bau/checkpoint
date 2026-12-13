@@ -1,0 +1,9 @@
+body.tracker{padding-bottom:24px}
+.tracker-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;width:min(980px,100% - 24px);margin:14px auto 0}
+.tracker-bar strong{font-size:1.3rem;letter-spacing:.06em;color:#ffd9e5}
+.tracker-bar strong span{color:var(--mint)}
+.tracker-bar label.button{cursor:pointer}
+body.tracker #app{width:min(980px,100% - 24px);margin:0 auto}
+.tracker-import{display:grid;gap:10px;margin-block:12px}
+.tracker-footer{width:min(980px,100% - 24px);margin:16px auto;font-size:13px;opacity:.8}
+.tracker-footer #tracker-status:empty{display:none}

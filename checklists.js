@@ -300,7 +300,9 @@ function renderGtaView() {
   const progress=game.runs[game.system]?.progress||0;
   return '<section class="gta-hero">'+gtaHeroBanner(progress)+gtaPhoto('hero',1280,'eager')+
     '<div class="gta-hero-text"><span class="eyebrow">'+esc(game.system)+'</span><h1>GTA VI</h1>'+
-    '<p>'+t('Postęp')+' · '+progress+'%</p></div></section>'+missionsPanel(game,'Grand Theft Auto VI');
+    '<p>'+t('Postęp')+' · '+progress+'%</p></div></section>'+
+    (typeof gtaTrackerApp==='undefined'?'<p class="gta-tracker-link"><a class="button" href="gta6/" target="_blank" rel="noopener">'+t('Otwórz GTA VI Tracker jako osobną aplikację')+'</a></p>':'')+
+    missionsPanel(game,'Grand Theft Auto VI');
 }
 
 function addGtaGame(system) {
