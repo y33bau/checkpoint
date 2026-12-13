@@ -114,7 +114,7 @@ label { display:grid;gap:5px;margin:12px 0; }
 
 nav {
   position:fixed;z-index:3;bottom:max(10px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);
-  width:min(660px,100% - 20px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;
+  width:min(720px,100% - 20px);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:3px;
   padding:5px;border:1px solid #9376ca;border-radius:16px;background:#090b18f5;
   backdrop-filter:blur(16px);box-shadow:0 10px 36px #050309a8;
 }
@@ -429,7 +429,7 @@ button.danger { color:#ffb3b5;border-color:#81515b; }
  .score-option span{min-height:44px}
 }
 
-.game-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:18px 0 4px;padding:5px;border:1px solid var(--line);border-radius:12px;background:#18141f}
+.game-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:18px 0 4px;padding:5px;border:1px solid var(--line);border-radius:12px;background:#18141f}
 .game-tabs button{border-color:transparent;background:transparent;text-align:center;padding-inline:7px}
 .game-tabs [aria-pressed=true]{background:var(--rose);border-color:#865979;color:#ffd9e5}
 .game-section-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space);align-items:start}
@@ -1173,4 +1173,18 @@ body[data-view="now"] .featured-carousel{
 .mission-counter input{width:110px;min-height:40px}
 .mission-counter button{min-height:40px;min-width:48px}
 .mission-source{font-size:12px}
-@media (max-width:520px){.game-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.mission-counter input{width:90px}}
+@media (max-width:520px){.mission-counter input{width:90px}}
+
+.nav-icon-missions{border:1.5px solid currentColor;border-radius:3px}
+.nav-icon-missions::before{content:"";position:absolute;left:4px;top:1px;width:4px;height:8px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.missions-game{display:grid;gap:4px;margin:0 0 6px}
+.missions-home{display:grid;gap:12px;margin-block:14px;border-color:#865979;background:linear-gradient(120deg,#2a1d32,#1b1626 70%)}
+.missions-home .row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.missions-home h2{margin:0}
+.missions-home-next{display:grid;gap:2px;margin:0}
+.missions-home-next span{font-size:13px;color:#ffce98}
+.missions-home-next strong{font-size:1.25rem}
+.missions-home-next small{opacity:.7}
+.missions-home-bars{display:grid;gap:8px}
+.missions-home-bars span{display:block;margin-bottom:4px;font-size:13px;color:var(--soft)}
+.missions-home>button.primary{min-height:48px}

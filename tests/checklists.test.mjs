@@ -10,7 +10,8 @@ function load(globals={}) {
     URL,AbortSignal,Intl,crypto,
     appLocale:()=>'pl',t:label=>label,esc:value=>String(value??''),web:value=>value,bar:()=>'',btn:()=>'',
     systems:['Xbox','Steam','PlayStation','Nintendo','PC'],statuses:['Gram','W kolejce','Ukończona'],
-    persist(){},render(){},app:{querySelector:()=>null},active:()=>null,
+    persist(){},render(){},savePreferences(){},app:{querySelector:()=>null},active:()=>null,
+    location:{hash:''},featuredGame:()=>null,games:[],preferences:{},
     ...globals,
   });
   for(const file of ['checklists.js','media.js'])runInContext(readFileSync(new URL('../'+file,import.meta.url),'utf8'),context);
@@ -138,4 +139,39 @@ test('backups accept games with and without a checklist and reject a broken one'
   const mode=JSON.parse(JSON.stringify(game));
   mode.checklist.progressMode='auto';
   assert.throws(()=>context.validateBackup(backup([mode])));
+});
+
+test('a whole chapter can be marked done, undone with Cofnij, and unticked after confirming',()=>{
+  let answer=false;
+  const context=load({window:{confirm:()=>answer}});
+  const game=gta();
+  context.setMissionDone(game,'c2-new-look',true);
+  const before=game.checklist.done['c2-new-look'];
+  context.missionAction(game,'mission-section-done:c2');
+  const c2=template.sections.find(section=>section.id==='c2').items;
+  assert(c2.every(item=>game.checklist.done[item.id]));
+  context.missionAction(game,'mission-undo');
+  assert.deepEqual(Object.keys(game.checklist.done),['c2-new-look']);
+  assert.equal(game.checklist.done['c2-new-look'],before);
+  context.missionAction(game,'mission-section-done:c2');
+  context.missionAction(game,'mission-section-undone:c2');
+  assert.equal(Object.keys(game.checklist.done).length,c2.length,'declined confirmation keeps the ticks');
+  answer=true;
+  context.missionAction(game,'mission-section-undone:c2');
+  assert.equal(Object.keys(game.checklist.done).length,0);
+  context.missionAction(game,'mission-section-done:h-tasks');
+  assert.equal(Object.keys(game.checklist.done).length,0,'100% sections have no bulk tick');
+});
+
+test('the home card shows the next mission of the featured game and ticks it',()=>{
+  const game=gta();
+  const context=load({games:[game],featuredGame:()=>game,preferences:{},location:{hash:'#now'},btn:(label,act)=>'<button data-act="'+act+'">'+label+'</button>'});
+  const html=context.missionsHomeCard(game);
+  assert.match(html,/Prologue/);
+  assert.match(html,/mission-next-done/);
+  assert.equal(context.checklistTarget().id,'g1');
+  context.missionAction(game,'mission-next-done');
+  assert(game.checklist.done['prologue-prologue']);
+  assert.match(context.missionsHomeCard(game),/Gone Fishing/);
+  assert.equal(context.missionsHomeCard(gta({title:'Hades'})),'');
 });
