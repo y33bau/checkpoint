@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "source": "ppe",
+      "title": "GIGA zestaw w Xbox Game Pass. Wyjątkowe przygody Bethesdy w usłudze Microsoftu",
+      "url": "https://www.ppe.pl/news/436843/giga-zestaw-w-xbox-game-pass-wyjatkowe-przygody-bethesdy-w-usludze-microsoftu.html",
+      "publishedAt": "2026-12-17T05:40:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Ostatnia szansa na zgarnięcie WIELKIEJ gry! Dzisiaj otrzymacie kolejny prezent",
+      "url": "https://www.ppe.pl/news/436834/ostatnia-szansa-na-zgarniecie-wielkiej-gry-dzisiaj-otrzymacie-kolejny-prezent.html",
+      "publishedAt": "2026-12-17T05:11:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Ponad 9 mln odsłon w 3 dni. Hiszpański kryminał jest hitem i nr 1 Netflixa ubiegłego tygodnia",
+      "url": "https://www.gry-online.pl/newsroom/ponad-9-mln-odslon-w-3-dni-hiszpanski-kryminal-jest-hitem-i-nr-1/z732729",
+      "publishedAt": "2026-12-17T04:50:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Netflix z finałem jednej z najlepszych serii filmów akcji w historii. Dzisiaj zobaczycie „ostatnią misję”",
+      "url": "https://www.ppe.pl/news/436842/netflix-z-finalem-jednej-z-najlepszych-serii-filmow-akcji-w-historii-dzisiaj-zobaczycie-ostatnia-misje.html",
+      "publishedAt": "2026-12-17T04:43:22+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Path of Exile 2 zmaga się obecnie z problemem, który Diablo rozwiązało 12 lat temu",
+      "url": "https://www.gry-online.pl/newsroom/path-of-exile-2-zmaga-sie-obecnie-z-problemem-ktory-diablo-rozwia/z632737",
+      "publishedAt": "2026-12-17T04:30:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
+      "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
+      "publishedAt": "2026-12-17T01:59:34+00:00"
+    },
+    {
       "source": "pcgamer",
       "title": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
       "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
@@ -409,22 +445,10 @@
       "publishedAt": "2026-12-16T16:30:00+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Gothic 1 Remake wciąż święci triumfy. Nowa wersja kultowej gry przekroczyła ważną barierę",
-      "url": "https://www.ppe.pl/news/436827/gothic-1-remake-wciaz-swieci-triumfy-nowa-wersja-kultowej-gry-przekroczyla-wazna-bariere.html",
-      "publishedAt": "2026-12-16T16:26:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Zapowiedziane ponad 5 lat temu „koreańskie Pokemony” wracają. Twórcy Crimson Desert ujawnili okno premiery [Aktualizacja]",
       "url": "https://www.gry-online.pl/newsroom/zapowiedziane-ponad-5-lat-temu-koreanskie-pokemony-wracaja-tworcy/z532655",
       "publishedAt": "2026-12-16T16:20:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Rogue Trooper wygląda obłędnie na Unreal Engine 5! Twórca Warcrafta pokazał pierwszy zwiastun",
-      "url": "https://www.ppe.pl/news/436822/rogue-trooper-wyglada-oblednie-na-unreal-engine-5-tworca-warcrafta-pokazal-pierwszy-zwiastun.html",
-      "publishedAt": "2026-12-16T16:16:00+00:00"
     },
     {
       "source": "pcgamer",
@@ -445,22 +469,10 @@
       "publishedAt": "2026-12-16T16:06:15+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "Why The Witcher 4 is doubling down on schools even though author Andrzej Sapkowski calls them 'unworthy of development and narratively incorrect'",
-      "url": "https://www.pcgamer.com/games/the-witcher/why-the-witcher-4-is-doubling-down-on-schools-even-though-author-andrzej-sapkowski-calls-them-unworthy-of-development-and-narratively-incorrect/",
-      "publishedAt": "2026-12-16T16:05:42+00:00"
-    },
-    {
       "source": "rps",
       "title": "Demi and the Fractured Dream's tightly woven mix of Zelda and Jak and Daxter makes its February release date all the more tantalising",
       "url": "https://www.rockpapershotgun.com/demi-and-the-fractured-dreams-tightly-woven-mix-of-zelda-and-jak-and-daxter-makes-its-february-release-date-all-the-more-tantalising",
       "publishedAt": "2026-12-16T16:04:10+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "KOTOR Remake miał nie zostać pokazany na TGA 2026. Geoff Keighley chciał wyrzucić oczekiwany zwiastun",
-      "url": "https://www.ppe.pl/news/436826/kotor-remake-mial-nie-zostac-pokazany-na-tga-2026-geoff-keighley-chcial-wyrzucic-oczekiwany-zwiastun.html",
-      "publishedAt": "2026-12-16T16:00:28+00:00"
     },
     {
       "source": "gryonline",
@@ -571,12 +583,6 @@
       "publishedAt": "2026-12-16T13:28:33+00:00"
     },
     {
-      "source": "gryonline",
-      "title": "11 nowości w języku polskim. Crunchyroll z solidnymi premierami na początek 2027 roku",
-      "url": "https://www.gry-online.pl/newsroom/11-nowosci-w-jezyku-polskim-crunchyroll-z-solidnymi-premierami-na/z132723",
-      "publishedAt": "2026-12-16T13:02:00+00:00"
-    },
-    {
       "source": "cdaction",
       "title": "Gwiazda Sarosa myśli o rezygnacji z aktorstwa w grach przez toksyczną społeczność. „Jeśli jesteś kobietą albo należysz do mniejszości, od razu na ciebie naskakują”",
       "url": "https://cdaction.pl/newsy/gwiazda-sarosa-mysli-o-rezygnacji-z-aktorstwa-w-grach-przez-toksyczna-spolecznosc-jesli-jestes-kobieta-albo-nalezysz-do-mniejszosci-od-razu-na-ciebie-naskakuja/",
@@ -587,12 +593,6 @@
       "title": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust",
       "url": "https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust",
       "publishedAt": "2026-12-16T13:00:00+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Nowy szef WoW-a stawia na jakość i opóźnia patch 12.2. „Liczba aktualizacji nie ma znaczenia, jeśli cierpi coś ważniejszego”",
-      "url": "https://www.gry-online.pl/newsroom/nowy-szef-wow-a-stawia-na-jakosc-i-opoznia-patch-122-liczba-aktua/z33272e",
-      "publishedAt": "2026-12-16T12:50:05+00:00"
     },
     {
       "source": "cdaction",
