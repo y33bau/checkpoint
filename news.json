@@ -1,6 +1,96 @@
 {
   "articles": [
     {
+      "source": "ignpl",
+      "title": "Chiny całkowicie zakazują GTA 6 w serwisach streamingowych, ale gracze wciąż znajdują sposoby na obejście blokady",
+      "url": "https://pl.ign.com/grand-theft-auto-vi/79035/chiny-calkowicie-zakazuja-gta-6-w-serwisach-streamingowych-ale-gracze-wciaz-znajduja-sposoby-na-obej",
+      "publishedAt": "2026-12-18T00:09:31+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Jak twórcy Metro 2039 projektują postapokaliptyczną broń, by naprawdę działała - IGN First",
+      "url": "https://pl.ign.com/metro-2039/79032/jak-tworcy-metro-2039-projektuja-postapokaliptyczna-bron-by-naprawde-dzialala-ign-first",
+      "publishedAt": "2026-12-18T00:06:48+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Atomic Heart: The Cube to wciągające, przyjazne solistom podejście do formuły Destiny | Zapowiedź IGN",
+      "url": "https://pl.ign.com/atomic-heart-the-cube/79028/atomic-heart-the-cube-to-wciagajace-przyjazne-solistom-podejscie-do-formuly-destiny-zapowiedz-ign",
+      "publishedAt": "2026-12-18T00:06:02+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Pierwsza na świecie postać na 100. poziomie w Path of Exile 2. Potrzeba było 92 godzin grindu i setek Exalted Orbów",
+      "url": "https://pl.ign.com/path-of-exile-2/79027/pierwsza-na-swiecie-postac-na-100-poziomie-w-path-of-exile-2-potrzeba-bylo-92-godzin-grindu-i-setek",
+      "publishedAt": "2026-12-17T23:48:35+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Takiego Dark Souls jeszcze nie było. Teraz można grać z pierwszej osoby",
+      "url": "https://www.ppe.pl/news/436933/takiego-dark-souls-jeszcze-nie-bylo-teraz-mozna-grac-z-pierwszej-osoby.html",
+      "publishedAt": "2026-12-17T21:53:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Red Dead Redemption 2 w GTA 6. Arthur Morgan przeniósł do gry nawet kultowe dialogi",
+      "url": "https://www.ppe.pl/news/436945/red-dead-redemption-2-w-gta-6-arthur-morgan-przeniosl-do-gry-nawet-kultowe-dialogi.html",
+      "publishedAt": "2026-12-17T21:31:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Need for Speed i Cyberpunk 2077 w przeglądarce! AI pomogło stworzyć nowe gry",
+      "url": "https://www.ppe.pl/news/436940/need-for-speed-i-cyberpunk-2077-w-przegladarce-ai-pomoglo-stworzyc-nowe-gry.html",
+      "publishedAt": "2026-12-17T21:05:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
+      "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
+      "publishedAt": "2026-12-17T21:04:26+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "'This is going to be a bloodbath': WoW: Forever's upcoming permadeath mode has players worried Blizzard is dropping it too early",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/this-is-going-to-be-a-bloodbath-wow-forevers-upcoming-permadeath-mode-has-players-worried-blizzard-is-dropping-it-too-early/",
+      "publishedAt": "2026-12-17T21:02:52+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Co oglądać w weekend - Netflix, Amazon Prime, SkyShowtime, Canal+, kina",
+      "url": "https://www.ppe.pl/publicystyka/436350/co-ogladac-w-weekend-netflix-amazon-prime-skyshowtime-canal-kina.html",
+      "publishedAt": "2026-12-17T20:30:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Attack on Titan otrzyma amerykański remake od Warner Bros. Za sterami aktorskiej wersji reżyser Jurassic World",
+      "url": "https://www.gram.pl/news/attack-on-titan-otrzyma-amerykanski-remake-od-warner-bros-za-sterami-aktorskiej-wersji-rezyser-jurassic-world",
+      "publishedAt": "2026-12-17T20:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Kiedyś wymagało to lat pracy. Znany programista nie ukrywa rozczarowania",
+      "url": "https://www.ppe.pl/news/436942/kiedys-wymagalo-to-lat-pracy-znany-programista-nie-ukrywa-rozczarowania.html",
+      "publishedAt": "2026-12-17T20:15:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Sekiro: No defeat (2026) - recenzja 1. odcinka serialu [Crunchyroll]. Wierna adaptacja gry From Software",
+      "url": "https://www.ppe.pl/recenzje/436941/sekiro-no-defeat-2026-recenzja-1-odcinka-serialu-crunchyroll-wierna-adaptacja-gry-from-software.html",
+      "publishedAt": "2026-12-17T20:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "TikTok ma zapłacić niemal 2 mld euro. Unia Europejska chce wyłączyć jedną z jego kluczowych funkcji",
+      "url": "https://www.gram.pl/news/tiktok-ma-zaplacic-niemal-2-mld-euro-unia-europejska-chce-wylaczyc-jedna-z-jego-kluczowych-funkcji",
+      "publishedAt": "2026-12-17T20:00:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Trzymajcie mocno portfele. Zimowa wyprzedaż na Steamie właśnie ruszyła",
+      "url": "https://cdaction.pl/newsy/trzymajcie-mocno-portfele-zimowa-wyprzedaz-na-steamie-wlasnie-ruszyla/",
+      "publishedAt": "2026-12-17T19:45:32+00:00"
+    },
+    {
       "source": "gryonline",
       "title": "Brak GTA 6 na PC sprawił, że walka o Steam Awards 2026 jest niezwykle zacięta. 3 polskie gry mają szansę na wygraną",
       "url": "https://www.gry-online.pl/newsroom/brak-gta-6-na-pc-sprawil-ze-walka-o-steam-awards-2026-jest-niezwy/z632764",
@@ -19,6 +109,12 @@
       "publishedAt": "2026-12-17T19:30:00+00:00"
     },
     {
+      "source": "gram",
+      "title": "Polacy stworzyli RPG o wampirach. Ale nie chcieli, by gracze bali się za bardzo",
+      "url": "https://www.gram.pl/news/polacy-stworzyli-rpg-o-wampirach-ale-nie-chcieli-by-gracze-bali-sie-za-bardzo",
+      "publishedAt": "2026-12-17T19:30:00+00:00"
+    },
+    {
       "source": "pcgamer",
       "title": "The first 10 GTA 6 mods we want when it comes to PC",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
@@ -26,7 +122,7 @@
     },
     {
       "source": "cdaction",
-      "title": "Kultowa strategia z lat ’90 dostała multiplayer także na GOG-u. GOG Preservation Program znacznie się powiększył",
+      "title": "Kultowa strategia z lat 90. dostała multiplayer także na GOG-u. GOG Preservation Program znacznie się powiększył",
       "url": "https://cdaction.pl/newsy/kultowa-strategia-z-lat-90-dostala-multiplayer-takze-na-gog-u-gog-preservation-program-znacznie-sie-powiekszyl/",
       "publishedAt": "2026-12-17T19:19:02+00:00"
     },
@@ -86,7 +182,7 @@
     },
     {
       "source": "pcgamer",
-      "title": "A notorious puzzle stumped this roguelike's community for seven years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
+      "title": "A notorious puzzle stumped this roguelike's community for 7 years, then it was solved using AI: 'It's like running a marathon 90% of the way and then I pick you up with a golf cart'",
       "url": "https://www.pcgamer.com/games/roguelike/a-notorious-puzzle-stumped-this-roguelikes-community-for-seven-years-then-it-was-solved-using-ai-its-like-running-a-marathon-90-percent-of-the-way-and-then-i-pick-you-up-with-a-golf-cart/",
       "publishedAt": "2026-12-17T18:14:30+00:00"
     },
@@ -247,34 +343,10 @@
       "publishedAt": "2026-12-17T16:30:00+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Galaxy S27 Ultra może dostać specjalnego Snapdragona. Samsung podkręci najmocniejszy układ Qualcomma",
-      "url": "https://www.ppe.pl/news/436911/galaxy-s27-ultra-moze-dostac-specjalnego-snapdragona-samsung-podkreci-najmocniejszy-uklad-qualcomma.html",
-      "publishedAt": "2026-12-17T16:27:00+00:00"
-    },
-    {
       "source": "cdaction",
       "title": "Z głębokiej wody prosto na wielką pustynię. Kolejna gra za darmo w Epic Games Storze",
       "url": "https://cdaction.pl/newsy/z-glebokiej-wody-prosto-na-wielka-pustynie-kolejna-gra-za-darmo-w-epic-games-storze/",
       "publishedAt": "2026-12-17T16:20:53+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "To koniec South America. Ale nie koniec żartów",
-      "url": "https://www.gram.pl/news/to-koniec-south-america-ale-nie-koniec-zartow-qb",
-      "publishedAt": "2026-12-17T16:10:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Donkey Kong Bananza działa na Switchu. Nowa gra Nintendo działa na starszej konsoli",
-      "url": "https://www.ppe.pl/news/436932/donkey-kong-bananza-dziala-na-switchu-nowa-gra-nintendo-dziala-na-starszej-konsoli.html",
-      "publishedAt": "2026-12-17T16:04:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Druga darmowa świąteczna gra od Epic Games Store. Kolejny hit do odebrania, ale tylko przez 24 godziny (Aktualizacja)",
-      "url": "https://www.gram.pl/news/druga-darmowa-swiateczna-gra-od-epic-games-store-ostatnia-okazja-na-odebranie-produkcji-aaaa",
-      "publishedAt": "2026-12-17T16:03:00+00:00"
     },
     {
       "source": "gryonline",
@@ -289,12 +361,6 @@
       "publishedAt": "2026-12-17T16:02:45+00:00"
     },
     {
-      "source": "gram",
-      "title": "Mega Man: Dual Override ma datę premiery. Capcom pokazał ostatnich bossów",
-      "url": "https://www.gram.pl/news/mega-man-dual-override-ma-date-premiery-capcom-pokazal-ostatnich-bossow",
-      "publishedAt": "2026-12-17T16:00:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "2. gra za darmo na Święta 2026 w Epic Games Store",
       "url": "https://www.gry-online.pl/newsroom/2-gra-za-darmo-na-swieta-2026-w-epic-games-store/z63275e",
@@ -305,12 +371,6 @@
       "title": "Weteran serii Halo pomoże Activision w stworzeniu nowej odsłony serii. Odpowiadał też za kultowy dodatek do Destiny",
       "url": "https://cdaction.pl/newsy/weteran-serii-halo-pomoze-activision-w-stworzeniu-nowej-odslony-serii-odpowiadal-tez-za-kultowy-dodatek-do-destiny/",
       "publishedAt": "2026-12-17T15:45:11+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Netflix szykuje wielkie fantasy! Znamy datę premiery filmu z gwiazdorską obsadą",
-      "url": "https://www.ppe.pl/news/436931/netflix-szykuje-wielkie-fantasy-znamy-date-premiery-filmu-z-gwiazdorska-obsada.html",
-      "publishedAt": "2026-12-17T15:40:00+00:00"
     },
     {
       "source": "rps",
@@ -325,14 +385,8 @@
       "publishedAt": "2026-12-17T15:29:46+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Honor Power 3 wygląda jak sprzęt na wyprawę. Dwa wielkie światła i największa na świecie bateria",
-      "url": "https://www.ppe.pl/news/436910/honor-power-3-wyglada-jak-sprzet-na-wyprawe-dwa-wielkie-swiatla-i-najwieksza-na-swiecie-bateria.html",
-      "publishedAt": "2026-12-17T15:23:00+00:00"
-    },
-    {
       "source": "gryonline",
-      "title": "CD Projekt Red wysyła fanom Wiedźmina 4 sprzeczne sygnały w kwestii Lady Gagi i jej postaci",
+      "title": "Wiedźmin 4 dla Lady Gagi czy Lady Gaga dla Wiedźmina 4? CD Projekt Red wysyła sprzeczne sygnały",
       "url": "https://www.gry-online.pl/newsroom/wiedzmin-4-dla-lady-gagi-czy-lady-gaga-dla-wiedzmina-4-cd-projekt/z43275c",
       "publishedAt": "2026-12-17T15:17:00+00:00"
     },
@@ -355,9 +409,9 @@
       "publishedAt": "2026-12-17T15:01:03+00:00"
     },
     {
-      "source": "ppe",
-      "title": "GTA 6 na PC już działa, ale Nexus Mods apeluje do graczy. Jest ważne ostrzeżenie",
-      "url": "https://www.ppe.pl/news/436930/gta-6-na-pc-juz-dziala-ale-nexus-mods-apeluje-do-graczy-jest-wazne-ostrzezenie.html",
+      "source": "ignpl",
+      "title": "How Metro 2039’s Post-Apocalyptic Guns Are Built to Actually Work | IGN First",
+      "url": "https://pl.ign.com/metro-2039/79033/how-metro-2039s-post-apocalyptic-guns-are-built-to-actually-work-ign-first",
       "publishedAt": "2026-12-17T15:00:00+00:00"
     },
     {
@@ -383,12 +437,6 @@
       "title": "Oceny Tabletop Simulator na Steamie runęły z „Bardzo pozytywnych” do „Przytłaczająco negatywnych” - oto dlaczego",
       "url": "https://pl.ign.com/tabletop-simulator/79017/oceny-tabletop-simulator-na-steamie-runely-z-bardzo-pozytywnych-do-przytlaczajaco-negatywnych-oto-dl",
       "publishedAt": "2026-12-17T14:44:01+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Stranger Than Heaven otrzymało demo! Możesz już rozpocząć oczekiwaną przygodę, ale jest jeden ważny haczyk",
-      "url": "https://www.ppe.pl/news/436937/stranger-than-heaven-otrzymalo-demo-mozesz-juz-rozpoczac-oczekiwana-przygode-ale-jest-jeden-wazny-haczyk.html",
-      "publishedAt": "2026-12-17T14:41:00+00:00"
     },
     {
       "source": "ignpl",
@@ -427,34 +475,16 @@
       "publishedAt": "2026-12-17T14:16:44+00:00"
     },
     {
-      "source": "ignpl",
-      "title": "Channing Tatum zdradza, że Marvel odrzucił czarno-czerwone oczy Gambita, bo widzom 'trudno byłoby się z nimi utożsamić'",
-      "url": "https://pl.ign.com/avengers-doomsday/78999/channing-tatum-zdradza-ze-marvel-odrzucil-czarno-czerwone-oczy-gambita-bo-widzom-trudno-byloby-sie-z",
-      "publishedAt": "2026-12-17T14:16:08+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Unia Europejska karze TikToka na 1 900 000 000 euro za sposób, w jaki zaprojektowano aplikację",
       "url": "https://www.gry-online.pl/newsroom/unia-europejska-karze-tiktoka-na-1-900-000-000-euro-za-sposob-w-j/z33275b",
       "publishedAt": "2026-12-17T14:06:00+00:00"
     },
     {
-      "source": "ignpl",
-      "title": "Fani MCU obejrzeli w streamingu ponad miliard godzin filmów Marvela przed premierą Avengers: Doomsday",
-      "url": "https://pl.ign.com/avengers-doomsday/78998/fani-mcu-obejrzeli-w-streamingu-ponad-miliard-godzin-filmow-marvela-przed-premiera-avengers-doomsday",
-      "publishedAt": "2026-12-17T14:03:35+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Najpierw był polski hit, teraz Netflix wraca do tej historii z nowym projektem. To może być przebój 2027 roku",
       "url": "https://www.gry-online.pl/newsroom/najpierw-byl-polski-hit-teraz-netflix-wraca-do-tej-historii-z-now/z432753",
       "publishedAt": "2026-12-17T14:02:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Współzałożyciel BioWare: zainteresowanie rządu Kanady ratowaniem studia osłabło",
-      "url": "https://pl.ign.com/bioware/78997/wspolzalozyciel-bioware-zainteresowanie-rzadu-kanady-ratowaniem-studia-oslablo",
-      "publishedAt": "2026-12-17T14:01:53+00:00"
     },
     {
       "source": "cdaction",
@@ -479,18 +509,6 @@
       "title": "Overwatch's ranked 6v6 role queue is proving to be a popular addition, as Aaron Keller reveals that 'around 15% of all play hours in Overwatch are now within this mode'",
       "url": "https://www.pcgamer.com/games/fps/overwatchs-ranked-6v6-role-queue-is-proving-to-be-a-popular-addition-as-aaron-keller-reveals-that-around-15-percent-of-all-play-hours-in-overwatch-are-now-within-this-mode/",
       "publishedAt": "2026-12-17T13:33:34+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Mega Man: Dual Override ma datę premiery. Właściciele PC i konsol zagrają już wiosną",
-      "url": "https://pl.ign.com/pc/78991/mega-man-dual-override-ma-date-premiery-wlasciciele-pc-i-konsol-zagraja-juz-wiosna",
-      "publishedAt": "2026-12-17T13:30:53+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Mega Man: Dual Override – TGS 2026 Proto Man Screenshots",
-      "url": "https://pl.ign.com/mega-man-dual-override/77586/mega-man-dual-override-tgs-2026-proto-man-screenshots",
-      "publishedAt": "2026-12-17T13:30:53+00:00"
     },
     {
       "source": "cdaction",
@@ -589,34 +607,16 @@
       "publishedAt": "2026-12-17T12:30:00+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "Matthew Mercer created Julian as his D&D character for Critical Role because he 'quickly realized we needed a sh*t-stirrer'",
-      "url": "https://www.pcgamer.com/movies-tv/matthew-mercer-created-julian-as-his-d-and-d-character-for-critical-role-because-he-quickly-realized-we-needed-a-sh-t-stirrer/",
-      "publishedAt": "2026-12-17T12:29:58+00:00"
-    },
-    {
       "source": "cdaction",
       "title": "Blizzard ułatwia raidy w WoW: Forever. Nowa fala zmian już do nas zmierza, choć ekonomia gry musi jeszcze trochę poczekać",
       "url": "https://cdaction.pl/newsy/blizzard-ulatwia-raidy-w-wow-forever-nowa-fala-zmian-juz-do-nas-zmierza-choc-ekonomia-gry-musi-jeszcze-troche-poczekac/",
       "publishedAt": "2026-12-17T12:00:04+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "Gigabyte is teasing a new 'ultra-thin' Nova Lake gaming laptop, but the AI marketing is putting me off",
-      "url": "https://www.pcgamer.com/hardware/gaming-laptops/gigabyte-is-teasing-a-new-ultra-thin-nova-lake-gaming-laptop-but-the-ai-marketing-is-putting-me-off/",
-      "publishedAt": "2026-12-17T11:34:29+00:00"
-    },
-    {
       "source": "rps",
       "title": "Over 160 devs at Hardspace: Shipbreaker makers Blackbird Interactive unionise to \"solidify and protect\" the studio's \"employee first ideals\"",
       "url": "https://www.rockpapershotgun.com/over-160-devs-at-hardspace-shipbreaker-makers-blackbird-interactive-unionise-to-solidify-and-protect-the-studios-employee-first-ideals",
       "publishedAt": "2026-12-17T11:31:20+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Path of Exile 2 z długą listą poprawek. Mimo ogromnego sukcesu Grinding Gear Games nie osiada na laurach",
-      "url": "https://cdaction.pl/newsy/path-of-exile-2-z-dluga-lista-poprawek-mimo-ogromnego-sukcesu-grinding-gear-games-nie-osiada-na-laurach/",
-      "publishedAt": "2026-12-17T11:30:13+00:00"
     },
     {
       "source": "rps",
