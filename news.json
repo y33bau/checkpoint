@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "source": "rps",
+      "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+      "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+      "publishedAt": "2026-12-19T22:55:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+      "publishedAt": "2026-12-19T22:50:57+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+      "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+      "publishedAt": "2026-12-19T22:41:42+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
+      "publishedAt": "2026-12-19T22:41:17+00:00"
+    },
+    {
+      "source": "rps",
+      "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+      "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+      "publishedAt": "2026-12-19T21:33:00+00:00"
+    },
+    {
       "source": "pcgamer",
       "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
       "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
@@ -28,7 +58,7 @@
       "source": "ppe",
       "title": "Ray Gunn (2026) - recenzja filmu [Netflix]. Animowane neo-noir od Brada Birda",
       "url": "https://www.ppe.pl/recenzje/437113/ray-gunn-2026-recenzja-filmu-netflix-animowane-neo-noir-od-brada-birda.html",
-      "publishedAt": "2026-12-19T19:21:23+00:00"
+      "publishedAt": "2026-12-19T19:21:00+00:00"
     },
     {
       "source": "ppe",
@@ -86,6 +116,12 @@
     },
     {
       "source": "pcgamer",
+      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+      "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
+      "publishedAt": "2026-12-19T18:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
       "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
       "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
       "publishedAt": "2026-12-19T18:00:00+00:00"
@@ -94,12 +130,6 @@
       "source": "pcgamer",
       "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
       "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
-      "publishedAt": "2026-12-19T18:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-      "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
       "publishedAt": "2026-12-19T18:00:00+00:00"
     },
     {
@@ -547,12 +577,6 @@
       "publishedAt": "2026-12-18T21:13:20+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-      "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-      "publishedAt": "2026-12-18T20:04:21+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
       "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
@@ -587,18 +611,6 @@
       "title": "Minęły 2 lata, a znakomita kosmiczna strzelanka wciąż rośnie w siłę. Do Space Marine 2 zmierza sporo nowości, w tym klasa postaci",
       "url": "https://www.gry-online.pl/newsroom/minely-2-lata-a-znakomita-kosmiczna-strzelanka-wciaz-rosnie-w-sil/z53278a",
       "publishedAt": "2026-12-18T18:20:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
-      "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
-      "publishedAt": "2026-12-18T18:10:17+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "The spirit of '90s FMV games is alive and well in China",
-      "url": "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/",
-      "publishedAt": "2026-12-18T18:00:00+00:00"
     },
     {
       "source": "eurogamer",
@@ -781,22 +793,10 @@
       "publishedAt": "2026-12-17T16:39:20+00:00"
     },
     {
-      "source": "rps",
-      "title": "Undertale and Spelunky engine builders GameMaker lay off staff, citing need to \"change our business model\"",
-      "url": "https://www.rockpapershotgun.com/undertale-and-spelunky-engine-builders-gamemaker-lay-off-staff-citing-need-to-change-our-business-model",
-      "publishedAt": "2026-12-17T15:31:10+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
       "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
       "publishedAt": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "source": "rps",
-      "title": "Creative Assembly finally give Total War: Warhammer 40,000's riskiest, sneakiest faction the Eldar a proper video showing",
-      "url": "https://www.rockpapershotgun.com/creative-assembly-finally-give-total-war-warhammer-40000s-riskiest-sneakiest-faction-the-eldar-a-proper-video-showing",
-      "publishedAt": "2026-12-17T13:30:00+00:00"
     },
     {
       "source": "eurogamerpl",
