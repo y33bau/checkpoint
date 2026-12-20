@@ -1,16 +1,142 @@
 {
   "articles": [
     {
+      "source": "pcgamer",
+      "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+      "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+      "publishedAt": "2026-12-20T21:27:12+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+      "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+      "publishedAt": "2026-12-20T20:41:10+00:00"
+    },
+    {
       "source": "gryonline",
-      "title": "GTA 6 ściąga do serii nowe graczki. Guardian: to w dużej mierze zasługa pierwszej pełnoprawnej bohaterki",
+      "title": "Forza kusi wizją raju, BeamNG igraszkami w śniegu, a Steam promocjami. Motoprzegląd Drauga",
+      "url": "https://www.gry-online.pl/newsroom/forza-kusi-wizja-raju-beamng-igraszkami-w-sniegu-a-steam-promocja/zd3261a",
+      "publishedAt": "2026-12-20T20:16:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Trzęsienie ziemi na polskiej scenie Metin2. Popularny youtuber ostrzega graczy przed wydawaniem pieniędzy",
+      "url": "https://www.gram.pl/news/trzesienie-ziemi-na-polskiej-scenie-metin2-popularny-youtuber-ostrzega-graczy-przed-wydawaniem-pieniedzy",
+      "publishedAt": "2026-12-20T20:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+      "publishedAt": "2026-12-20T19:59:36+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Świetny polski hit z 2023 roku trafił na Nintendo Switch i Switch 2. Wielka opowieść w twojej kieszeni",
+      "url": "https://www.ppe.pl/news/437174/swietny-polski-hit-z-2023-roku-trafil-na-nintendo-switch-i-switch-2-wielka-opowiesc-w-twojej-kieszeni.html",
+      "publishedAt": "2026-12-20T19:30:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Remake kultowej Zeldy zdetronizował hit Switcha 2. Wystarczył nieco ponad miesiąc",
+      "url": "https://www.gram.pl/news/remake-kultowej-zeldy-zdetronizowal-hit-switcha-2-wystarczyl-nieco-ponad-miesiac",
+      "publishedAt": "2026-12-20T19:30:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Bohater pierwszego Metro stanie się antagonistą Metro 2039. Głuchowski przekonuje, że nie powinniśmy być zaskoczeni",
+      "url": "https://www.gram.pl/news/bohater-pierwszego-metro-stanie-sie-antagonista-metro-2039-gluchowski-przekonuje-ze-nie-powinnismy-byc-zaskoczeni",
+      "publishedAt": "2026-12-20T19:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Heroes of Might and Magic III Remake z prezentacją kolejnej frakcji. Gra znów zachwyca widokami?",
+      "url": "https://www.ppe.pl/news/437173/heroes-of-might-and-magic-iii-remake-z-prezentacja-kolejnej-frakcji-gra-znow-zachwyca-widokami.html",
+      "publishedAt": "2026-12-20T18:45:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Nintendo rozwiąże jeden z największych problemów Switcha 2? Z pomocą ma przyjść... sztuczna inteligencja",
+      "url": "https://www.gram.pl/news/nintendo-rozwiaze-jeden-z-najwiekszych-problemow-switcha-2-z-pomoca-ma-przyjsc-sztuczna-inteligencja",
+      "publishedAt": "2026-12-20T18:30:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Epic Games Store z kolejną darmową grą. Tym razem można odebrać produkcję o prowadzeniu specyficznego biznesu",
+      "url": "https://cdaction.pl/newsy/epic-games-store-z-kolejna-darmowa-gra-tym-razem-mozna-odebrac-produkcje-o-prowadzeniu-specyficznego-biznesu/",
+      "publishedAt": "2026-12-20T18:21:43+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Analitycy wskazują, że Call of Duty: Modern Warfare 4 to ogromna porażka, więc Activision staje w obronie gry",
+      "url": "https://www.ppe.pl/news/437172/analitycy-wskazuja-ze-call-of-duty-modern-warfare-4-to-ogromna-porazka-wiec-activision-staje-w-obronie-gry.html",
+      "publishedAt": "2026-12-20T18:00:01+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Zapowiedź Alana Wake’a 3 ukryta w CONTROL Resonant? Sam Lake zachęca graczy do rozwiązania zagadki",
+      "url": "https://www.gram.pl/news/zapowiedz-alana-wakea-3-ukryta-w-control-resonant-sam-lake-zacheca-graczy-do-rozwiazania-zagadki",
+      "publishedAt": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "What's your top videogame track of 2026?",
+      "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+      "publishedAt": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
+      "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
+      "publishedAt": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+      "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+      "publishedAt": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "The Witcher review (2007)",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+      "publishedAt": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Sekretna tożsamość twórcy Megabonk ujawniona - za hitem stoi youtuber",
+      "url": "https://pl.ign.com/megabonk/79168/sekretna-tozsamosc-tworcy-megabonk-ujawniona-za-hitem-stoi-youtuber-danidev",
+      "publishedAt": "2026-12-20T17:33:59+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Fani BioShocka czekali na powrót serii ponad dekadę. Wystarczył tydzień, by pokazali siłę tej marki",
+      "url": "https://www.gram.pl/news/fani-bioshocka-czekali-na-powrot-serii-ponad-dekade-wystarczyl-tydzien-by-pokazali-sile-tej-marki",
+      "publishedAt": "2026-12-20T17:30:00+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Resident Evil Veronica to szansa Capcomu, by zamienić niedoskonałego klasyka w jedną z najlepszych gier 2027 roku - Opinia",
+      "url": "https://pl.ign.com/resident-evil-veronica/79167/resident-evil-veronica-to-szansa-capcomu-by-zamienic-niedoskonalego-klasyka-w-jedna-z-najlepszych-gi",
+      "publishedAt": "2026-12-20T17:19:11+00:00"
+    },
+    {
+      "source": "eurogamer",
+      "title": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
+      "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
+      "publishedAt": "2026-12-20T17:18:10+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Kobiety, które wcześniej omijały GTA, sięgają po szóstkę. Według Guardiana w dużej mierze dzięki Lucii",
       "url": "https://www.gry-online.pl/newsroom/gta-6-sciaga-do-serii-nowe-graczki-guardian-to-w-duzej-mierze-zas/z73279b",
       "publishedAt": "2026-12-20T17:15:37+00:00"
     },
     {
-      "source": "ignpl",
-      "title": "Twórca Naruto ujawnia szczegóły fabuły nowej mangi i obiecuje premierę w 2027 roku",
-      "url": "https://pl.ign.com/naruto/79166/tworca-naruto-ujawnia-szczegoly-fabuly-nowej-mangi-i-obiecuje-premiere-w-2027-roku",
-      "publishedAt": "2026-12-20T17:08:19+00:00"
+      "source": "gram",
+      "title": "Avengers: Doomsday już zarabia wielką kasę. Film Marvela pobił rekord należący do Spider-Mana i to kosztem Diuny 3, która lekko zawodzi w pierwszy weekend",
+      "url": "https://www.gram.pl/news/avengers-doomsday-juz-zarabia-wielka-kase-film-marvela-pobil-rekord-nalezacy-do-spider-mana-i-to-kosztem-diuny-3-ktora-lekko-zawodzi-w-pierwszy-weekend",
+      "publishedAt": "2026-12-20T17:10:00+00:00"
     },
     {
       "source": "ppe",
@@ -217,12 +343,6 @@
       "publishedAt": "2026-12-20T13:30:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "Avengers: Doomsday wyłonił się z chaosu. Aktorom płacono za czekanie, aż ktoś uporządkuje fabułę",
-      "url": "https://www.gram.pl/news/avengers-doomsday-wylonil-sie-z-chaosu-aktorom-placono-za-czekanie-az-ktos-uporzadkuje-fabule",
-      "publishedAt": "2026-12-20T13:30:00+00:00"
-    },
-    {
       "source": "ignpl",
       "title": "Vampire Party – Trailer Screenshots",
       "url": "https://pl.ign.com/gallery/79141/vampire-party-trailer-screenshots",
@@ -241,22 +361,10 @@
       "publishedAt": "2026-12-20T13:00:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "Techland nie chciał robić Dead Island metodą kopiuj-wklej. Tak narodziło się Dying Light",
-      "url": "https://www.gram.pl/news/techland-nie-chcial-robic-dead-island-metoda-kopiuj-wklej-tak-narodzilo-sie-dying-light",
-      "publishedAt": "2026-12-20T13:00:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Wyczekiwany Squadron 42 wreszcie ma datę premiery, a „polski Skyrim” doczeka się następcy",
       "url": "https://www.gry-online.pl/newsroom/wyczekiwany-squadron-42-wreszcie-ma-date-premiery-a-polski-skyrim/z0326cb",
       "publishedAt": "2026-12-20T13:00:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Chiny miały odwołać przedpremierowe pokazy „Diuny: Części trzeciej” po słowach kostiumografki o Dalajlamie",
-      "url": "https://pl.ign.com/dune-part-three/79145/chiny-mialy-odwolac-przedpremierowe-pokazy-diuny-czesci-trzeciej-po-slowach-kostiumografki-o-dalajla",
-      "publishedAt": "2026-12-20T12:46:35+00:00"
     },
     {
       "source": "gryonline",
@@ -283,12 +391,6 @@
       "publishedAt": "2026-12-20T12:30:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "Marvel wygrywa z wielkim science fiction. Ale jest też lepszy od Spider-Mana",
-      "url": "https://www.gram.pl/news/marvel-wygrywa-z-wielkim-science-fiction-ale-jest-tez-lepszy-od-spider-mana",
-      "publishedAt": "2026-12-20T12:30:00+00:00"
-    },
-    {
       "source": "eurogamerpl",
       "title": "Pragmata może stać się nową serią Capcomu. Producent widzi potencjał na więcej",
       "url": "https://www.eurogamer.pl/pragmata-moze-stac-sie-nowa-seria-capcomu-producent-widzi-potencjal-na-wiecej",
@@ -307,12 +409,6 @@
       "publishedAt": "2026-12-20T12:00:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "\"Wciąż przeżywam żałobę po BioWare\". Reżyser Wiedźmina 4 nie ukrywa swoich emocji",
-      "url": "https://www.gram.pl/news/wciaz-przezywam-zalobe-po-bioware-rezyser-wiedzmina-4-nie-ukrywa-swoich-emocji",
-      "publishedAt": "2026-12-20T12:00:00+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "Like a Dragon boss says he's \"truly sorry\" for upsetting fans, but the series will keep making games for \"grown men\"",
       "url": "https://www.eurogamer.net/like-a-dragon-yokoyama-apology-female-fans",
@@ -322,12 +418,6 @@
       "source": "ppe",
       "title": "Gracze PlayStation tracą swoje konta?! Nawet dodatkowe zabezpieczenia mogą nie wystarczyć",
       "url": "https://www.ppe.pl/news/437133/gracze-playstation-traca-swoje-konta-nawet-dodatkowe-zabezpieczenia-moga-nie-wystarczyc.html",
-      "publishedAt": "2026-12-20T11:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Pod tym względem Diablo 3 jest wciąż lepsze od Diablo 4. Gracze znów chwalą starszą odsłonę serii",
-      "url": "https://www.gram.pl/news/pod-tym-wzgledem-diablo-3-jest-wciaz-lepsze-od-diablo-4-gracze-znow-chwala-starsza-odslone-serii",
       "publishedAt": "2026-12-20T11:30:00+00:00"
     },
     {
@@ -343,24 +433,6 @@
       "publishedAt": "2026-12-20T11:06:20+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Nie tylko Zły Mikołaj. Dziesięć propozycji na nietypowy świąteczny seans",
-      "url": "https://www.ppe.pl/publicystyka/436802/nie-tylko-zly-mikolaj-dziesiec-propozycji-na-nietypowy-swiateczny-seans.html",
-      "publishedAt": "2026-12-20T11:00:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Narodzenie Króla. Zero A.D. – recenzja filmu. Chrześcijańska Diuna?",
-      "url": "https://www.gram.pl/artykul/narodzenie-krola-zero-a-d-recenzja-filmu-chrzescijanska-diuna",
-      "publishedAt": "2026-12-20T11:00:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Metro 2039 było zbyt mroczne nawet dla swoich twórców. Dopiero wojna w Ukrainie zmieniła ich zdanie",
-      "url": "https://www.gram.pl/news/metro-2039-bylo-zbyt-mroczne-nawet-dla-swoich-tworcow-dopiero-wojna-w-ukrainie-zmienila-ich-zdanie",
-      "publishedAt": "2026-12-20T11:00:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Darmowy tryb, nowi dowódcy i fabularny dodatek Aftermath. Popularna strategia Dawn of War 4 szykuje mocny 2027 rok",
       "url": "https://www.gry-online.pl/newsroom/darmowy-tryb-nowi-dowodcy-i-fabularny-dodatek-aftermath-popularna/zb32796",
@@ -373,22 +445,10 @@
       "publishedAt": "2026-12-20T10:33:55+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Xbox z nowymi grami! Microsoft potwierdził premiery na kolejny tydzień",
-      "url": "https://www.ppe.pl/news/437116/xbox-z-nowymi-grami-microsoft-potwierdzil-premiery-na-kolejny-tydzien-2.html",
-      "publishedAt": "2026-12-20T10:30:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "To jeden z największych seriali Prime Video. 60 mln widzów uczyniło go rekordzistą",
       "url": "https://www.gry-online.pl/newsroom/to-jeden-z-najwiekszych-seriali-prime-video-60-mln-widzow-uczynil/z63277c",
       "publishedAt": "2026-12-20T10:02:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Ten polski serial to arcydzieło. PRL aż wylewa się z ekranu",
-      "url": "https://www.ppe.pl/publicystyka/437118/ten-polski-serial-to-arcydzielo-prl-az-wylewa-sie-z-ekranu.html",
-      "publishedAt": "2026-12-20T10:00:00+00:00"
     },
     {
       "source": "gryonline",
@@ -433,22 +493,10 @@
       "publishedAt": "2026-12-19T22:41:42+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
-      "publishedAt": "2026-12-19T22:41:17+00:00"
-    },
-    {
       "source": "rps",
       "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
       "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
       "publishedAt": "2026-12-19T21:33:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
-      "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-      "publishedAt": "2026-12-19T20:09:16+00:00"
     },
     {
       "source": "rps",
@@ -463,27 +511,9 @@
       "publishedAt": "2026-12-19T18:52:05+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
-      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
-      "publishedAt": "2026-12-19T18:43:29+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-      "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
-      "publishedAt": "2026-12-19T18:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-      "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
-      "publishedAt": "2026-12-19T18:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-      "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+      "source": "cdaction",
+      "title": "Wielki mod przywracający wycięty wątek do Wiedźmina 3, dostanie polski dubbing. Mamy pierwszy teaser",
+      "url": "https://cdaction.pl/newsy/wielki-mod-przywracajacy-wyciety-watek-do-wiedzmina-3-dostanie-polski-dubbing-mamy-pierwszy-teaser/",
       "publishedAt": "2026-12-19T18:00:00+00:00"
     },
     {
@@ -491,12 +521,6 @@
       "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
       "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
       "publishedAt": "2026-12-19T17:55:10+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
-      "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
-      "publishedAt": "2026-12-19T17:00:00+00:00"
     },
     {
       "source": "rps",
@@ -563,12 +587,6 @@
       "title": "An Outlast movie is once again in the works",
       "url": "https://www.eurogamer.net/outlast-movie-neon-jt-petty",
       "publishedAt": "2026-12-19T12:05:00+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Masashi Kishimoto stworzył Naruto jako kontynuację innej świetnej serii. „Bez niej nie byłoby mojego dzieła”",
-      "url": "https://www.gry-online.pl/newsroom/masashi-kishimoto-stworzyl-naruto-jako-kontynuacje-innej-swietnej/z5326fd",
-      "publishedAt": "2026-12-19T12:02:00+00:00"
     },
     {
       "source": "cdaction",
@@ -703,12 +721,6 @@
       "publishedAt": "2026-12-18T16:00:53+00:00"
     },
     {
-      "source": "eurogamer",
-      "title": "We're finally getting our first Legend of Zelda trailer, courtesy of a dedicated Nintendo Direct next week",
-      "url": "https://www.eurogamer.net/were-finally-getting-our-first-legend-of-zelda-trailer-courtesy-of-a-dedicated-nintendo-direct-next-week",
-      "publishedAt": "2026-12-18T15:56:50+00:00"
-    },
-    {
       "source": "cdaction",
       "title": "Rozpalanie ognia będzie w tym niezależnym survivalu prawdziwym wyzwaniem. The Long Dark 2 na 20-minutowym gameplayu",
       "url": "https://cdaction.pl/newsy/rozpalanie-ognia-bedzie-w-tym-niezaleznym-survivalu-prawdziwym-wyzwaniem-the-long-dark-2-na-20-minutowym-gameplayu/",
@@ -721,22 +733,10 @@
       "publishedAt": "2026-12-18T15:27:50+00:00"
     },
     {
-      "source": "cdaction",
-      "title": "Co pięć minut wpadałem pod mapę, ale bawiłem się świetnie. Zagrałem w Clutch i mam obawy o jego stan techniczny",
-      "url": "https://cdaction.pl/juz-gralismy/co-piec-minut-wpadalem-pod-mape-ale-bawilem-sie-swietnie-zagralem-w-clutch-i-mam-obawy-o-jego-stan-techniczny/",
-      "publishedAt": "2026-12-18T15:13:41+00:00"
-    },
-    {
       "source": "eurogamerpl",
       "title": "Niezdecydowani piloci mogą za darmo polatać myśliwcem. Ace Combat 8 otrzymało demo",
       "url": "https://www.eurogamer.pl/niezdecydowani-piloci-moga-za-darmo-polatac-mysliwcem-ace-combat-8-otrzymalo-demo",
       "publishedAt": "2026-12-18T15:00:20+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Gothic 3 Classic z kolejnymi poprawkami. Nowy hotfix usuwa absurdalne błędy i crashe",
-      "url": "https://cdaction.pl/newsy/gothic-3-classic-z-kolejnymi-poprawkami-nowy-hotfix-usuwa-absurdalne-bledy-i-crashe/",
-      "publishedAt": "2026-12-18T14:45:35+00:00"
     },
     {
       "source": "rps",
