@@ -1,6 +1,66 @@
 {
   "articles": [
     {
+      "source": "ppe",
+      "title": "Aktor GTA 6 otrzymuje „groźby śmierci”! Gracze są wściekli za zachowanie jego postaci wobec Lucii",
+      "url": "https://www.ppe.pl/news/437393/aktor-gta-6-otrzymuje-grozby-smierci-gracze-sa-wsciekli-za-zachowanie-jego-postaci-wobec-lucii.html",
+      "publishedAt": "2026-12-23T05:48:24+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "PlayStation ostrzega graczy PS5! Konta klientów zagrożone? Sprawdźcie zabezpieczenia",
+      "url": "https://www.ppe.pl/news/437392/playstation-ostrzega-graczy-ps5-konta-klientow-zagrozone-sprawdzcie-zabezpieczenia.html",
+      "publishedAt": "2026-12-23T05:28:48+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Clint Eastwood nie żyje. Legenda Hollywood miała 96 lat",
+      "url": "https://www.ppe.pl/news/437391/clint-eastwood-nie-zyje-legenda-hollywood-miala-96-lat.html",
+      "publishedAt": "2026-12-23T05:07:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Za 14 dni premiera 6-odcinkowego thrillera Apple TV. Hugh Laurie w jednym z najbardziej obiecujących seriali kryminalnych 2027 roku",
+      "url": "https://www.gry-online.pl/newsroom/za-14-dni-premiera-6-odcinkowego-thrillera-apple-tv-hugh-laurie-w/z5327d5",
+      "publishedAt": "2026-12-23T04:50:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "W październiku w kinach, a już dzisiaj na Amazon Prime Video. Gwiazdorska obsada w thrillerze",
+      "url": "https://www.ppe.pl/news/437382/w-pazdzierniku-w-kinach-a-juz-dzisiaj-na-amazon-prime-video-gwiazdorska-obsada-w-thrillerze.html",
+      "publishedAt": "2026-12-23T04:34:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Wiedźmin 4 zachowa nieliniowość „trójki”, ale mocniej powiąże regiony. To może oznaczać tylko jedno",
+      "url": "https://www.gry-online.pl/newsroom/wiedzmin-4-zachowa-nieliniowosc-trojki-ale-mocniej-powiaze-region/z4327ec",
+      "publishedAt": "2026-12-23T04:30:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "My favorite game this year is a timely reminder about the importance of human connection",
+      "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
+      "publishedAt": "2026-12-23T03:49:40+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
+      "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+      "publishedAt": "2026-12-23T00:27:32+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "The 6 things we want most from GTA 6 Online",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
+      "publishedAt": "2026-12-23T00:18:56+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl dostaje path tracing i DLSS Ray Reconstruction",
+      "url": "https://www.gram.pl/news/s-t-a-l-k-e-r-shadow-of-chernobyl-dostalo-path-tracing-i-dlss-ray-reconstruction",
+      "publishedAt": "2026-12-23T00:15:00+00:00"
+    },
+    {
       "source": "rps",
       "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
       "url": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
@@ -211,12 +271,6 @@
       "publishedAt": "2026-12-22T17:32:35+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Najbardziej kontrowersyjna mechanika Rockstara mogła nie ujrzeć światła dziennego. Twórca GTA 6 ujawnia kulisy",
-      "url": "https://www.ppe.pl/news/437369/najbardziej-kontrowersyjna-mechanika-rockstara-mogla-nie-ujrzec-swiatla-dziennego-tworca-gta-6-ujawnia-kulisy.html",
-      "publishedAt": "2026-12-22T17:30:00+00:00"
-    },
-    {
       "source": "gram",
       "title": "Amerykanie sięgają po polski megahit. Powstanie remake jednego z najlepszych polskich filmów ostatnich lat",
       "url": "https://www.gram.pl/news/amerykanie-siegaja-po-polski-megahit-powstanie-remake-jednego-z-najlepszych-polskich-filmow-ostatnich-lat",
@@ -229,22 +283,10 @@
       "publishedAt": "2026-12-22T17:24:08+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Ken Levine ocenił pomysł odświeżenia BioShocka. Nie każdy klasyk potrzebuje remake'u",
-      "url": "https://www.ppe.pl/news/437360/ken-levine-ocenil-pomysl-odswiezenia-bioshocka-nie-kazdy-klasyk-potrzebuje-remake-u.html",
-      "publishedAt": "2026-12-22T17:15:00+00:00"
-    },
-    {
       "source": "rps",
       "title": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
       "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
       "publishedAt": "2026-12-22T17:14:20+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Kolejny duży tytuł bez wydania pudełkowego. Limited Run Games anuluje kilka projektów",
-      "url": "https://www.ppe.pl/news/437365/kolejny-duzy-tytul-bez-wydania-pudelkowego-limited-run-games-anuluje-kilka-projektow.html",
-      "publishedAt": "2026-12-22T17:01:00+00:00"
     },
     {
       "source": "gram",
@@ -263,12 +305,6 @@
       "title": "The Crew Motorfest - Zwiastun Elite Bundle 10",
       "url": "https://pl.ign.com/the-crew-motorfest-1/79208/the-crew-motorfest-zwiastun-elite-bundle-10",
       "publishedAt": "2026-12-22T16:51:28+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Tak będzie wyglądać Chrono Trigger w nowoczesnym wydaniu! Kultowe jRPG otrzyma remaster HD-2D",
-      "url": "https://www.ppe.pl/news/437355/tak-bedzie-wygladac-chrono-trigger-w-nowoczesnym-wydaniu-kultowe-jrpg-otrzyma-remaster-hd-2d.html",
-      "publishedAt": "2026-12-22T16:45:00+00:00"
     },
     {
       "source": "cdaction",
@@ -463,22 +499,10 @@
       "publishedAt": "2026-12-22T13:30:00+00:00"
     },
     {
-      "source": "gryonline",
-      "title": "Beyerdynamic MMX 100 Wireless - recenzja słuchawek dla graczy",
-      "url": "https://www.gry-online.pl/opinie/beyerdynamic-mmx-100-wireless-recenzja-sluchawek-bezprzewodowych/zc49f9",
-      "publishedAt": "2026-12-22T13:15:00+00:00"
-    },
-    {
       "source": "gram",
       "title": "PlayStation 6 przewidzi ruchy graczy? Sony patentuje nową, niezwykłą technologię do następcy DualSense",
       "url": "https://www.gram.pl/news/playstation-6-przewidzi-ruchy-graczy-sony-patentuje-nowa-niezwykla-technologie-do-nastepcy-dualsense",
       "publishedAt": "2026-12-22T13:10:00+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Po 4 latach fani wysoko ocenianego hitu fantasy wreszcie będą mogli obejrzeć wyczekiwaną ekranizację",
-      "url": "https://www.gry-online.pl/newsroom/po-4-latach-fani-wysoko-ocenianego-hitu-fantasy-wreszcie-beda-mog/z3327d3",
-      "publishedAt": "2026-12-22T13:02:00+00:00"
     },
     {
       "source": "cdaction",
@@ -497,12 +521,6 @@
       "title": "Twórcy Kingdom Come: Deliverance 2 sprzedają ogromną figurkę Jana Žižki. Cena zwala z nóg, nawet jak na gadżet kolekcjonerski",
       "url": "https://cdaction.pl/newsy/tworcy-kingdom-come-deliverance-2-sprzedaja-ogromna-figurke-jana-zizki-cena-zwala-z-nog-nawet-jak-na-gadzet-kolekcjonerski/",
       "publishedAt": "2026-12-22T12:30:39+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Czy ta przebojowa seria filmów akcji jest już definitywnie martwa? Aktor widzi tylko jedną drogę",
-      "url": "https://www.gram.pl/news/czy-ta-przebojowa-seria-filmow-akcji-jest-juz-definitywnie-martwa-aktor-odpowiada",
-      "publishedAt": "2026-12-22T12:30:00+00:00"
     },
     {
       "source": "eurogamer",
@@ -545,18 +563,6 @@
       "title": "Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'",
       "url": "https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/",
       "publishedAt": "2026-12-22T11:47:35+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs/",
-      "publishedAt": "2026-12-22T11:43:27+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'",
-      "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
-      "publishedAt": "2026-12-22T11:37:00+00:00"
     },
     {
       "source": "eurogamerpl",
@@ -659,12 +665,6 @@
       "title": "Poznaliśmy najgorsze gry 2026 roku według Metacritica. Na szczycie „listy chały” wylądowali recydywiści",
       "url": "https://cdaction.pl/newsy/poznalismy-najgorsze-gry-2026-roku-wedlug-metacritica-na-szczycie-listy-chaly-wyladowali-recydywisci/",
       "publishedAt": "2026-12-22T07:52:22+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "The Half-Life 3 subreddit has gone feral",
-      "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
-      "publishedAt": "2026-12-21T23:55:03+00:00"
     },
     {
       "source": "eurogamer",
