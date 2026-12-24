@@ -1,16 +1,328 @@
 {
   "articles": [
     {
+      "source": "ppe",
+      "title": "HBO Max szykuje mocne zakończenie From! Główny aktor zdradził, że finał będzie bardzo krwawy",
+      "url": "https://www.ppe.pl/news/437560/hbo-max-szykuje-mocne-zakonczenie-from-glowny-aktor-zdradzil-ze-final-bedzie-bardzo-krwawy.html",
+      "publishedAt": "2026-12-24T18:25:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+      "publishedAt": "2026-12-24T18:03:33+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Avengers: Doomsday (2026) – recenzja ze spoilerami, opinia o filmie [Disney]. Zagłada, ale kina",
+      "url": "https://www.ppe.pl/publicystyka/437464/avengers-doomsday-2026-recenzja-ze-spoilerami-opinia-o-filmie-disney-zaglada-ale-kina.html",
+      "publishedAt": "2026-12-24T18:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Konami rozbudziło nadzieje fanów Silent Hill. Czy Polacy wreszcie pokażą swój wyczekiwany horror?",
+      "url": "https://www.gram.pl/news/konami-rozbudzilo-nadzieje-fanow-silent-hill-czy-polacy-wreszcie-pokaza-swoj-wyczekiwany-horror",
+      "publishedAt": "2026-12-24T18:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
+      "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
+      "publishedAt": "2026-12-24T18:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Najważniejsza premiera świąt nadchodzi! Kiedy pierwsze i nowe odcinki Harry'ego Pottera?",
+      "url": "https://www.ppe.pl/news/437558/najwazniejsza-premiera-swiat-nadchodzi-kiedy-pierwsze-i-nowe-odcinki-harry-ego-pottera.html",
+      "publishedAt": "2026-12-24T17:50:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
+      "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
+      "publishedAt": "2026-12-24T17:36:37+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Na 27 lat przed The Last of Us to science fiction straszyło widzów. Stacja skasowała go po zaledwie 19 odcinkach",
+      "url": "https://www.gram.pl/news/na-27-lat-przed-the-last-of-us-to-science-fiction-straszylo-widzow-stacja-skasowala-go-po-zaledwie-19-odcinkach",
+      "publishedAt": "2026-12-24T17:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "PS6 Canis zapowiada się potężnie! Nowy układ ma być ponad dwa razy szybszy od PS5",
+      "url": "https://www.ppe.pl/news/437559/ps6-canis-zapowiada-sie-poteznie-nowy-uklad-ma-byc-ponad-dwa-razy-szybszy-od-ps5.html",
+      "publishedAt": "2026-12-24T17:25:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "No Man’s Sky wraca do wydarzeń sprzed dekady. Można zdobyć przedmioty, których nie chcecie przegapić",
+      "url": "https://www.ppe.pl/news/437556/no-man-s-sky-wraca-do-wydarzen-sprzed-dekady-mozna-zdobyc-przedmioty-ktorych-nie-chcecie-przegapic.html",
+      "publishedAt": "2026-12-24T17:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Capcom mógł po cichu pozbyć się Denuvo z Resident Evil Requiem. I to w samym środku wyprzedaży na Steamie",
+      "url": "https://www.gram.pl/news/capcom-mogl-po-cichu-pozbyc-sie-denuvo-z-resident-evil-requiem-i-to-w-samym-srodku-wyprzedazy-na-steamie",
+      "publishedAt": "2026-12-24T17:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "2026 was the year I got into MOBAs, but only one managed to stick",
+      "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
+      "publishedAt": "2026-12-24T17:00:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Doskonale oceniany erpeg za darmo. Epic Games Store z wigilijnym prezentem",
+      "url": "https://cdaction.pl/newsy/doskonale-oceniany-erpeg-za-darmo-epic-games-store-z-wigilijnym-prezentem/",
+      "publishedAt": "2026-12-24T16:34:05+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Steam rozdaje gry na święta! Aż 5 pozycji do zgarnięcia za 0 zł",
+      "url": "https://www.ppe.pl/news/437557/steam-rozdaje-gry-na-swieta-az-5-pozycji-do-zgarniecia-za-0-zl.html",
+      "publishedAt": "2026-12-24T16:30:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Wigilijny prezent od Epic Games Store. Jeden z najbardziej docenionych RPG-ów za darmo pod choinkę",
+      "url": "https://www.gram.pl/news/wigilijny-prezent-od-epic-games-store-jeden-z-najbardziej-docenionych-rpg-ow-za-darmo-pod-choinke",
+      "publishedAt": "2026-12-24T16:10:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "9. gra za darmo na Święta 2026 w Epic Games Store",
+      "url": "https://www.gry-online.pl/newsroom/9-gra-za-darmo-na-swieta-2026-w-epic-games-store/z632818",
+      "publishedAt": "2026-12-24T16:01:52+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Najlepszy port GTA 6 na PC nie daje za wygraną. Twórca już wypuścił nową wersję",
+      "url": "https://www.ppe.pl/news/437555/najlepszy-port-gta-6-na-pc-nie-daje-za-wygrana-tworca-juz-wypuscil-nowa-wersje.html",
+      "publishedAt": "2026-12-24T16:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Gracze PC zdominowali sprzedaż Crimson Desert. Ale jeden rynek mocno rozczarował Koreańczyków",
+      "url": "https://www.gram.pl/news/gracze-pc-zdominowali-sprzedaz-crimson-desert-ale-jeden-rynek-mocno-rozczarowal-koreanczykow",
+      "publishedAt": "2026-12-24T16:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
+      "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
+      "publishedAt": "2026-12-24T16:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "To już pewne. Samuel L. Jackson i Taylor Sheridan dali Paramount+ kolejny hit",
+      "url": "https://www.gram.pl/news/to-juz-pewne-samuel-l-jackson-i-taylor-sheridan-dali-paramount-nowy-hit",
+      "publishedAt": "2026-12-24T15:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Sony ma problem! Kolejny hit z PlayStation trafia na PC w nowej odsłonie",
+      "url": "https://www.ppe.pl/news/437554/sony-ma-problem-kolejny-hit-z-playstation-trafia-na-pc-w-nowej-odslonie.html",
+      "publishedAt": "2026-12-24T15:03:59+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Kontrowersyjny film science fiction od twórcy Nosferatu. Ta produkcja już dzieli publiczność",
+      "url": "https://www.gram.pl/news/kontrowersyjny-film-science-fiction-od-tworcy-nosferatu-ta-produkcja-juz-dzieli-publicznosc",
+      "publishedAt": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Dlaczego wrogowie w System Shocku 2 mieli dziwne animacje strzelania? To wszystko wina Thiefa",
+      "url": "https://cdaction.pl/newsy/dlaczego-wrogowie-w-system-shocku-2-mieli-dziwne-animacje-strzelania-to-wszystko-wina-thiefa/",
+      "publishedAt": "2026-12-24T14:45:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Activision chwali się sukcesem Call of Duty. To najlepiej oceniana odsłona od ponad dekady",
+      "url": "https://www.ppe.pl/news/437551/activision-chwali-sie-sukcesem-call-of-duty-to-najlepiej-oceniana-odslona-od-ponad-dekady.html",
+      "publishedAt": "2026-12-24T14:30:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Potwierdzono przyczynę śmierci Clinta Eastwooda. Rodzina ujawniła szczegóły",
+      "url": "https://www.gram.pl/news/potwierdzono-przyczyne-smierci-clinta-eastwooda-rodzina-ujawnila-szczegoly",
+      "publishedAt": "2026-12-24T14:20:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "DEBEŚCIAKI 2026: Najlepsza muzyka/ścieżka dźwiękowa",
+      "url": "https://www.ppe.pl/news/437347/debesciaki-2026-najlepsza-muzyka-sciezka-dzwiekowa.html",
+      "publishedAt": "2026-12-24T14:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Red Dead Redemption 3 to następna gra Rockstara? Były deweloper uważa, że studio wykorzysta AI",
+      "url": "https://www.gram.pl/news/red-dead-redemption-3-to-nastepna-gra-rockstara-byly-deweloper-uwaza-ze-studio-wykorzysta-ai",
+      "publishedAt": "2026-12-24T14:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
+      "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
+      "publishedAt": "2026-12-24T14:00:00+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Jaka jest najbardziej wyczekiwana gra? Zagłosuj w Plebiscycie IGN Polska na Wiedźmina 4, Heroes 3 Remake, Metro 2039, Cyberpunka 2 lub 10 innych hitów",
+      "url": "https://pl.ign.com/plebiscyt-ign-polska-2026/79238/jaka-jest-najbardziej-wyczekiwana-gra-zaglosuj-w-plebiscycie-ign-polska-na-wiedzmina-4-heroes-3-rema",
+      "publishedAt": "2026-12-24T13:46:27+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Jurassic Park: Survival ma zachwycić graczy. Szef studia w końcu wyjaśnił, dlaczego gra tak długo powstaje",
+      "url": "https://www.ppe.pl/news/437552/jurassic-park-survival-ma-zachwycic-graczy-szef-studia-w-koncu-wyjasnil-dlaczego-gra-tak-dlugo-powstaje.html",
+      "publishedAt": "2026-12-24T13:45:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "PlayStation chciało świętować, a wyszedł AI slop. Piękna rocznica obiektem żartów",
+      "url": "https://www.ppe.pl/news/437548/playstation-chcialo-swietowac-a-wyszedl-ai-slop-piekna-rocznica-obiektem-zartow.html",
+      "publishedAt": "2026-12-24T13:29:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Xbox w 2027 roku. To „być albo nie być”?",
+      "url": "https://www.ppe.pl/publicystyka/437181/xbox-w-2027-roku-to-byc-albo-nie-byc.html",
+      "publishedAt": "2026-12-24T13:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Avengers: Doomsday otrzyma wersję reżyserską? Twórcy stawiają sprawę jasno, ale czy można im ufać?",
+      "url": "https://www.gram.pl/news/avengers-doomsday-otrzyma-wersje-rezyserska-tworcy-stawiaja-sprawe-jasno-ale-czy-mozna-im-ufac",
+      "publishedAt": "2026-12-24T13:00:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Mortal Shell 2 osiąga ważny kamień milowy. Twórcy mają powody do świętowania",
+      "url": "https://cdaction.pl/newsy/mortal-shell-2-osiaga-wazny-kamien-milowy-tworcy-maja-powody-do-swietowania/",
+      "publishedAt": "2026-12-24T13:00:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Wesołych Świąt Bożego Narodzenia 2026",
+      "url": "https://www.gry-online.pl/newsroom/wesolych-swiat-bozego-narodzenia-2026/z532817",
+      "publishedAt": "2026-12-24T12:56:42+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Epic Games rozdaje kolejną darmową grę! Na odebranie prezentu zostało niewiele czasu",
+      "url": "https://www.ppe.pl/news/437553/epic-games-rozdaje-kolejna-darmowa-gre-na-odebranie-prezentu-zostalo-niewiele-czasu.html",
+      "publishedAt": "2026-12-24T12:45:00+00:00"
+    },
+    {
+      "source": "eurogamer",
+      "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+      "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+      "publishedAt": "2026-12-24T12:41:10+00:00"
+    },
+    {
+      "source": "eurogamer",
+      "title": "Gen-AI malware attacks claim two more victims as 2026 draws to a close, including popular ROM website and indie game's Steam Workshop page",
+      "url": "https://www.eurogamer.net/ai-malware-attacks-vimms-lair-brotato-steam-workshop-mods",
+      "publishedAt": "2026-12-24T12:40:10+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Już jutro najważniejsza premiera HBO Max. Sprawdź, o której godzinie obejrzysz serial Harry Potter",
+      "url": "https://www.gry-online.pl/newsroom/juz-jutro-najwazniejsza-premiera-hbo-max-sprawdz-o-ktorej-godzini/z1327b3",
+      "publishedAt": "2026-12-24T12:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "GTA 6 skradło serca fanom... Minecrafta. Niecodzienna statystyka stawia hit Rockstar Games bardzo wysoko",
+      "url": "https://www.ppe.pl/news/437538/gta-6-skradlo-serca-fanom-minecrafta-niecodzienna-statystyka-stawia-hit-rockstar-games-bardzo-wysoko.html",
+      "publishedAt": "2026-12-24T12:14:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Arcydzieło science fiction od Apple TV ze świetnymi wieściami o 2. sezonie. Twórcy potwierdzają i dzielą się pierwszym zdjęciem",
+      "url": "https://www.gram.pl/news/arcydzielo-science-fiction-od-apple-tv-ze-swietnymi-wiesciami-o-2-sezonie-tworcy-potwierdzaja-i-dziela-sie-pierwszym-zdjeciem",
+      "publishedAt": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Wybieramy Najlepszą Polską Grę 2026 w Plebiscycie IGN Polska",
+      "url": "https://pl.ign.com/plebiscyt-ign-polska-2026/79236/wybieramy-najlepsza-polska-gre-2026-w-plebiscycie-ign-polska",
+      "publishedAt": "2026-12-24T11:44:59+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Zimowa wyprzedaż Steam 2026 już trwa. Hity nawet o 90 procent taniej",
+      "url": "https://pl.ign.com/promocje/79194/zimowa-wyprzedaz-steam-2026-juz-trwa-hity-nawet-o-90-procent-taniej",
+      "publishedAt": "2026-12-24T11:05:28+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Klasyk z pierwszego PlayStation trafił na Steam bez zgody Sony. Twórcy wykorzystali AI i banują krytyków",
+      "url": "https://www.gram.pl/news/klasyk-z-pierwszego-playstation-trafil-na-steam-bez-zgody-sony-tworcy-wykorzystali-ai-i-banuja-krytykow",
+      "publishedAt": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Grafika to najmniejszy problem Heroes 3 Remake. Czas wyznać gorzką prawdę o oryginale",
+      "url": "https://cdaction.pl/teksty/grafika-to-najmniejszy-problem-heroes-3-remake-czas-wyznac-gorzka-prawde-o-oryginale/",
+      "publishedAt": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Internet reaguje na zwiastun filmu The Legend of Zelda - wszyscy zadają sobie to samo pytanie o Linka",
+      "url": "https://pl.ign.com/the-legend-of-zelda-3/79229/internet-reaguje-na-zwiastun-filmu-the-legend-of-zelda-wszyscy-zadaja-sobie-to-samo-pytanie-o-linka",
+      "publishedAt": "2026-12-24T10:49:43+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "The Legend of Zelda – Trailer Screenshots",
+      "url": "https://pl.ign.com/the-legend-of-zelda-3/79228/the-legend-of-zelda-trailer-screenshots",
+      "publishedAt": "2026-12-24T10:46:08+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Zwiastun filmu The Legend of Zelda: wszystkie postacie, wrogowie i lokacje z gier, które wypatrzyliśmy",
+      "url": "https://pl.ign.com/the-legend-of-zelda-3/79227/zwiastun-filmu-the-legend-of-zelda-wszystkie-postacie-wrogowie-i-lokacje-z-gier-ktore-wypatrzylismy",
+      "publishedAt": "2026-12-24T10:46:08+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Tuż po GTA 6 - Fable wybrało idealny moment na powrót",
+      "url": "https://pl.ign.com/fable/79230/tuz-po-gta-6-fable-wybralo-idealny-moment-na-powrot",
+      "publishedAt": "2026-12-24T10:42:36+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "CD Projekt Red wykorzysta multiwersum, by uwzględnić zakończenia Wiedźmina 3",
+      "url": "https://pl.ign.com/the-witcher-iv/79232/cd-projekt-red-wykorzysta-multiwersum-by-uwzglednic-zakonczenia-wiedzmina-3",
+      "publishedAt": "2026-12-24T10:42:05+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Valve is terrorising its own MOBA with game-breaking items",
+      "url": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
+      "publishedAt": "2026-12-24T10:39:11+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Acer Connect Ovia T360 czy T520 - co je różni i który zestaw mesh Wi-Fi 7 wybrać do domu?",
+      "url": "https://pl.ign.com/acer/79233/acer-connect-ovia-t360-czy-t520-co-je-rozni-i-ktory-zestaw-mesh-wi-fi-7-wybrac-do-domu",
+      "publishedAt": "2026-12-24T10:34:55+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Wiedźmin 4 nie zignoruje zakończeń Dzikiego Gonu. CD Projekt Red ma pomysł na rozwiązanie problemu",
+      "url": "https://cdaction.pl/newsy/wiedzmin-4-nie-zignoruje-zakonczen-dzikiego-gonu-cd-projekt-red-ma-pomysl-na-rozwiazanie-problemu/",
+      "publishedAt": "2026-12-24T10:18:40+00:00"
+    },
+    {
       "source": "eurogamer",
       "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
       "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
       "publishedAt": "2026-12-24T10:00:50+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "DEBEŚCIAKI 2026: Najlepszy polski film",
-      "url": "https://www.ppe.pl/news/437491/debesciaki-2026-najlepszy-polski-film.html",
-      "publishedAt": "2026-12-24T10:00:00+00:00"
     },
     {
       "source": "gram",
@@ -37,48 +349,6 @@
       "publishedAt": "2026-12-24T09:51:38+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Lucia z GTA 6 w teledysku robi furorę! Zobaczcie to sami",
-      "url": "https://www.ppe.pl/news/437524/lucia-z-gta-6-w-teledysku-robi-furore-zobaczcie-to-sami.html",
-      "publishedAt": "2026-12-24T09:40:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Ależ to szybko spadło z ceny! Zestaw LEGO z Lionelem Messi za 199 zł zamiast 779 zł",
-      "url": "https://www.ppe.pl/promocje/tech/technologie-1/437544/alez-to-szybko-spadlo-z-ceny-zestaw-lego-z-lionelem-messi-za-199-zl-zamiast-779-zl.html",
-      "publishedAt": "2026-12-24T09:26:19+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Sony nie reagowało i wygrało z graczami. Kilkaset tysięcy podpisów na marne",
-      "url": "https://www.ppe.pl/news/437523/sony-nie-reagowalo-i-wygralo-z-graczami-kilkaset-tysiecy-podpisow-na-marne.html",
-      "publishedAt": "2026-12-24T09:13:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Świąteczna okazja na Gothic Remake! Gra na PS5 w pudełku za 129 zł",
-      "url": "https://www.ppe.pl/promocje/gry/promocje/437543/swiateczna-okazja-na-gothic-remake-gra-na-ps5-w-pudelku-za-129-zl.html",
-      "publishedAt": "2026-12-24T09:03:58+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Wydajny komputer Beastcom z RTX 5060 Ti, 32 GB RAM, 1 TB SSD, R7 5700X i Win 11 z rabatem 2400 zł",
-      "url": "https://www.ppe.pl/promocje/tech/technologie-1/437542/wydajny-komputer-beastcom-z-rtx-5060-ti-32-gb-ram-1-tb-ssd-r7-5700x-i-win-11-z-rabatem-2400-zl.html",
-      "publishedAt": "2026-12-24T09:02:35+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Przepiękny pad Xbox w motywie Forza Horizon 6 teraz za 279 zł zamiast 399 zł",
-      "url": "https://www.ppe.pl/promocje/tech/pady-kontrolery/437541/przepiekny-pad-xbox-w-motywie-forza-horizon-6-teraz-za-279-zl-zamiast-399-zl.html",
-      "publishedAt": "2026-12-24T09:00:26+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "PS2 pod choinką. Czy święta dla gracza faktycznie były kiedyś lepsze?",
-      "url": "https://www.ppe.pl/publicystyka/437469/ps2-pod-choinka-czy-swieta-dla-gracza-faktycznie-byly-kiedys-lepsze.html",
-      "publishedAt": "2026-12-24T09:00:00+00:00"
-    },
-    {
       "source": "gram",
       "title": "Sonic Racing czy Mario Kart? Jeż robi co może, ale hydraulik ma pewną przewagę",
       "url": "https://www.gram.pl/artykul/sonic-racing-czy-mario-kart-jez-zdaje-sie-przegrywac-chociaz-daje-z-siebie-200-procent",
@@ -91,34 +361,10 @@
       "publishedAt": "2026-12-24T09:00:00+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Karta pamięci SanDisk Extreme Pro 128 GB z microSDXC do Switcha, Steam Decka, tabletów i telefonów tanio!",
-      "url": "https://www.ppe.pl/promocje/tech/technologie-1/437540/karta-pamieci-sandisk-extreme-pro-128-gb-z-microsdxc-do-switcha-steam-decka-tabletow-i-telefonow-tanio.html",
-      "publishedAt": "2026-12-24T08:58:15+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Najlepsza okazja na pada do PS5 - DualSense (kobaltowy) + LEGO Horizon Adventures za 289 zł",
-      "url": "https://www.ppe.pl/promocje/tech/pady-kontrolery/437539/najlepsza-okazja-na-pada-do-ps5-dualsense-kobaltowy-lego-horizon-adventures-za-289-zl.html",
-      "publishedAt": "2026-12-24T08:55:42+00:00"
-    },
-    {
       "source": "ignpl",
       "title": "Avengers: Secret Wars nadciąga zgodnie z planem. Reżyserzy potwierdzają termin premiery filmu",
       "url": "https://pl.ign.com/marvel/79226/avengers-secret-wars-nadciaga-zgodnie-z-planem-rezyserzy-potwierdzaja-termin-premiery-filmu",
       "publishedAt": "2026-12-24T08:44:29+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Euro Truck Simulator 2 na PS5 i Xbox Series X z aktualizacją. Twórcy odpowiadają",
-      "url": "https://www.ppe.pl/news/437522/euro-truck-simulator-2-na-ps5-i-xbox-series-x-z-aktualizacja-tworcy-odpowiadaja.html",
-      "publishedAt": "2026-12-24T08:37:51+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Nowa gra twórców GOTY 2022 to \"pełnoprawne doświadczenie single-player\". Gracze uspokojeni",
-      "url": "https://www.ppe.pl/news/437517/nowa-gra-tworcow-goty-2022-to-pelnoprawne-doswiadczenie-single-player-gracze-uspokojeni.html",
-      "publishedAt": "2026-12-24T08:21:00+00:00"
     },
     {
       "source": "gryonline",
@@ -127,40 +373,10 @@
       "publishedAt": "2026-12-24T08:00:51+00:00"
     },
     {
-      "source": "ppe",
-      "title": "DEBEŚCIAKI 2026: Najlepsza oprawa graficzna/wizja artystyczna",
-      "url": "https://www.ppe.pl/news/437346/debesciaki-2026-najlepsza-oprawa-graficzna-wizja-artystyczna.html",
-      "publishedAt": "2026-12-24T08:00:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Zapomniana perełka ze świata Wiedźmina może powrócić. CD Projekt RED szykuje darmową niespodziankę?",
-      "url": "https://www.gram.pl/news/zapomniana-perelka-ze-swiata-wiedzmina-moze-powrocic-cd-projekt-red-szykuje-darmowa-niespodzianke",
-      "publishedAt": "2026-12-24T08:00:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "GTA 6 rozwala bank nawet miesiąc po premierze. A to dopiero początek...",
-      "url": "https://www.ppe.pl/news/437516/gta-6-rozwala-bank-nawet-miesiac-po-premierze-a-to-dopiero-poczatek.html",
-      "publishedAt": "2026-12-24T07:44:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Ponad 800 tys. pobrań w 15 godzin projektu Vodka. Nieoficjalne porty GTA 6 na PC przetrwały masową czystkę Rockstara",
       "url": "https://www.gry-online.pl/newsroom/masowa-czystka-rockstara-nie-zatrzymala-fanowskich-portow-gta-6-n/z032812",
       "publishedAt": "2026-12-24T07:31:30+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Sylwester to smutny moment dla posiadaczy PS4 i PS5. Wiele gier zostanie usuniętych z PS Store",
-      "url": "https://www.ppe.pl/news/437515/sylwester-to-smutny-moment-dla-posiadaczy-ps4-i-ps5-wiele-gier-zostanie-usunietych-z-ps-store.html",
-      "publishedAt": "2026-12-24T07:18:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Reżyserzy Avengers: Doomsday już nawet nie kryją się, że ich film jest dla dzieci. Bracia Russo bronią produkcji przed negatywnymi ocenami",
-      "url": "https://www.gram.pl/news/rezyserzy-avengers-doomsday-juz-nawet-nie-kryja-sie-ze-ich-film-jest-dla-dzieci-bracia-russo-bronia-produkcji-przed-negatywnymi-ocenami",
-      "publishedAt": "2026-12-24T07:00:00+00:00"
     },
     {
       "source": "gryonline",
@@ -187,10 +403,10 @@
       "publishedAt": "2026-12-23T23:59:30+00:00"
     },
     {
-      "source": "gram",
-      "title": "Piosenka z GTA 6 doczekała się teledysku. Aktorka grająca Lucię odtworzyła sceny z gry",
-      "url": "https://www.gram.pl/news/piosenka-z-gta-6-doczekala-sie-teledysku-aktorka-grajaca-lucie-odtworzyla-sceny-z-gry",
-      "publishedAt": "2026-12-23T21:10:00+00:00"
+      "source": "ignpl",
+      "title": "Enlisted - Oficjalny zwiastun „Welcome to the Frontline”",
+      "url": "https://pl.ign.com/enlisted/79237/enlisted-oficjalny-zwiastun-welcome-to-the-frontline",
+      "publishedAt": "2026-12-23T23:05:21+00:00"
     },
     {
       "source": "eurogamer",
@@ -199,34 +415,10 @@
       "publishedAt": "2026-12-23T20:58:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "Crimson Desert doczeka się ekranizacji? Pearl Abyss otrzymuje liczne propozycje",
-      "url": "https://www.gram.pl/news/crimson-desert-doczeka-sie-ekranizacji-pearl-abyss-otrzymuje-liczne-propozycje",
-      "publishedAt": "2026-12-23T20:30:00+00:00"
-    },
-    {
       "source": "pcgamer",
       "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
       "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
       "publishedAt": "2026-12-23T19:48:39+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Brutalny, makabryczny i trudny do rozgryzienia. Recenzje rzucają nieco światła na nadchodzący, mroczny horror",
-      "url": "https://www.gram.pl/news/brutalny-makabryczny-i-trudny-do-rozgryzienia-recenzje-rzucaja-nieco-swiatla-na-nadchodzacy-mroczny-horror",
-      "publishedAt": "2026-12-23T19:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Nowe Baldur’s Gate powstaje we współpracy z Larian Studios? Oczekiwany serial od HBO może zyskać ogromne wsparcie",
-      "url": "https://www.gram.pl/news/nowe-baldurs-gate-powstaje-we-wspolpracy-z-larian-studios-oczekiwany-serial-od-hbo-moze-zyskac-ogromne-wsparcie",
-      "publishedAt": "2026-12-23T19:00:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Dalsze perypetie Cliffa Bootha – recenzja filmu. Dwie drogi do wielkości",
-      "url": "https://www.gram.pl/artykul/dalsze-perypetie-cliffa-bootha-recenzja-filmu-dwie-drogi-do-wielkosci",
-      "publishedAt": "2026-12-23T19:00:00+00:00"
     },
     {
       "source": "gryonline",
@@ -241,18 +433,6 @@
       "publishedAt": "2026-12-23T18:53:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "Gwiazda Jackass i Tony Hawk’s Pro Skater znów ma problemy z prawem. Bam Margera zatrzymany przez policję",
-      "url": "https://www.gram.pl/news/gwiazda-jackass-i-tony-hawks-pro-skater-znow-ma-problemy-z-prawem-bam-margera-zatrzymany-przez-policje",
-      "publishedAt": "2026-12-23T18:45:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Gwiazdy Avengers: Doomsday grają na sentymencie fanów science fiction i odtwarzają słynną scenę z Predatora",
-      "url": "https://www.gram.pl/news/gwiazdy-avengers-doomsday-graja-na-sentymencie-fanow-science-fiction-i-odtwarzaja-slynna-scene-z-predatora",
-      "publishedAt": "2026-12-23T18:30:00+00:00"
-    },
-    {
       "source": "pcgamer",
       "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
       "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
@@ -265,22 +445,16 @@
       "publishedAt": "2026-12-23T18:24:09+00:00"
     },
     {
-      "source": "gram",
-      "title": "Po sukcesie Crimson Desert Koreańczycy wracają do korzeni. Szykują zupełnie nową grę",
-      "url": "https://www.gram.pl/news/po-sukcesie-crimson-desert-koreanczycy-wracaja-do-korzeni-szykuja-zupelnie-nowa-gre",
-      "publishedAt": "2026-12-23T18:15:00+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
       "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
       "publishedAt": "2026-12-23T18:09:30+00:00"
     },
     {
-      "source": "gram",
-      "title": "72 lata temu kultowa powieść science fiction otrzymała genialną ekranizację. Disney stworzył prawdziwy hit, który zdobył dwa Oscary",
-      "url": "https://www.gram.pl/news/72-lata-temu-kultowa-powiesc-science-fiction-otrzymala-genialna-ekranizacje-disney-stworzyl-prawdziwy-hit-ktory-zdobyl-dwa-oscary",
-      "publishedAt": "2026-12-23T18:00:00+00:00"
+      "source": "ignpl",
+      "title": "Anything But Ghosts - Oficjalny zwiastun",
+      "url": "https://pl.ign.com/anything-but-ghosts/79234/anything-but-ghosts-oficjalny-zwiastun",
+      "publishedAt": "2026-12-23T18:08:54+00:00"
     },
     {
       "source": "pcgamer",
@@ -295,10 +469,10 @@
       "publishedAt": "2026-12-23T17:33:03+00:00"
     },
     {
-      "source": "gram",
-      "title": "65 aktualizacji w dziewięć miesięcy. Twórcy Crimson Desert zdradzają sekret swojego tempa",
-      "url": "https://www.gram.pl/news/65-aktualizacji-w-dziewiec-miesiecy-tworcy-crimson-desert-zdradzaja-sekret-swojego-tempa",
-      "publishedAt": "2026-12-23T17:30:00+00:00"
+      "source": "ignpl",
+      "title": "Where Winds Meet: Beyond - Zwiastun zapowiadający z Michelle Yeoh",
+      "url": "https://pl.ign.com/where-winds-meet/79235/where-winds-meet-beyond-zwiastun-zapowiadajacy-z-michelle-yeoh",
+      "publishedAt": "2026-12-23T17:26:30+00:00"
     },
     {
       "source": "pcgamer",
@@ -349,45 +523,9 @@
       "publishedAt": "2026-12-23T15:57:53+00:00"
     },
     {
-      "source": "ignpl",
-      "title": "Fortnite x Murder Drones - Oficjalny zwiastun",
-      "url": "https://pl.ign.com/fortnite/79222/fortnite-x-murder-drones-oficjalny-zwiastun",
-      "publishedAt": "2026-12-23T15:38:05+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Wróciłem do Killzone'a po 22 latach i moja nostalgia szybko ustąpiła rozczarowaniu. Sony powinno wskrzesić tę serię, ale nie w takiej formie",
-      "url": "https://www.gry-online.pl/opinie/wrocilem-do-killzonea-po-22-latach-i-moja-nostalgia-szybko-ustapi/z549fb",
-      "publishedAt": "2026-12-23T15:33:00+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Prezes Robloxa zapewniał, że platforma jest bezpieczna dla dzieci. Teraz pozywa go amerykański urząd i twierdzi, że to nieprawda",
-      "url": "https://www.gry-online.pl/newsroom/prezes-robloxa-zapewnial-ze-platforma-jest-bezpieczna-dla-dzieci/z632809",
-      "publishedAt": "2026-12-23T15:32:02+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Twórcy świetnego survivalu pokazali nowy świat Windrose. Był „nudny”, więc go dopracowano",
-      "url": "https://www.gry-online.pl/newsroom/tworcy-swietnego-pirackiego-survivalu-pokazali-nowy-biom-ashlands/z532808",
-      "publishedAt": "2026-12-23T15:15:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Metro 2039 - Zwiastun \"Historia Führera\"",
-      "url": "https://pl.ign.com/metro-2039/79224/metro-2039-zwiastun-historia-fuhrera",
-      "publishedAt": "2026-12-23T15:00:00+00:00"
-    },
-    {
       "source": "cdaction",
       "title": "Dying Light: The Beast kompletnie różni się od pierwotnej wizji Techlandu. „Miało tam być dużo wody”",
       "url": "https://cdaction.pl/newsy/dying-light-the-beast-kompletnie-rozni-sie-od-pierwotnej-wizji-techlandu-mialo-tam-byc-duzo-wody/",
-      "publishedAt": "2026-12-23T15:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Steam is a strip mall now",
-      "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
       "publishedAt": "2026-12-23T15:00:00+00:00"
     },
     {
@@ -395,12 +533,6 @@
       "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
       "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
       "publishedAt": "2026-12-23T14:10:20+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Hollow Knight: Silksong - Steelslayer - Oficjalny teaser",
-      "url": "https://pl.ign.com/hollow-knight-silksong/79223/hollow-knight-silksong-steelslayer-oficjalny-teaser",
-      "publishedAt": "2026-12-23T14:08:20+00:00"
     },
     {
       "source": "cdaction",
@@ -445,28 +577,10 @@
       "publishedAt": "2026-12-23T11:36:40+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "Best cheap PC controller deals",
-      "url": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/",
-      "publishedAt": "2026-12-23T11:23:38+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Gaming keyboard deals",
-      "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
-      "publishedAt": "2026-12-23T11:22:47+00:00"
-    },
-    {
       "source": "rps",
       "title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
       "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
       "publishedAt": "2026-12-23T11:17:20+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
-      "url": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
-      "publishedAt": "2026-12-23T11:00:59+00:00"
     },
     {
       "source": "cdaction",
@@ -481,28 +595,10 @@
       "publishedAt": "2026-12-23T11:00:00+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "After Ace Combat 8, all I want is more time in the cockpit",
-      "url": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
-      "publishedAt": "2026-12-23T11:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Gaming mouse deals 2026",
-      "url": "https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice/",
-      "publishedAt": "2026-12-23T10:56:07+00:00"
-    },
-    {
       "source": "cdaction",
       "title": "Xbox chce premiery The Elder Scrolls 6 w 2028 roku, ale znany dziennikarz nie ma złudzeń. Bethesda może nie zdążyć",
       "url": "https://cdaction.pl/newsy/xbox-chce-premiery-the-elder-scrolls-6-w-2028-roku-ale-znany-dziennikarz-nie-ma-zludzen-bethesda-moze-nie-zdazyc/",
       "publishedAt": "2026-12-23T10:15:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Twórcy Nier: Automata wstrzymali prace nad grą zapowiedzianą w 2020 roku",
-      "url": "https://pl.ign.com/playstation/79218/tworcy-nier-automata-wstrzymali-prace-nad-gra-zapowiedziana-w-2020-roku",
-      "publishedAt": "2026-12-23T10:02:23+00:00"
     },
     {
       "source": "eurogamer",
@@ -523,42 +619,6 @@
       "publishedAt": "2026-12-23T09:30:00+00:00"
     },
     {
-      "source": "cdaction",
-      "title": "Hollow Knight: Silksong doczeka się drugiego darmowego dodatku. Team Cherry planuje wypuścić Steelslayera w przyszłym roku",
-      "url": "https://cdaction.pl/newsy/hollow-knight-silksong-doczeka-sie-drugiego-darmowego-dodatku-team-cherry-planuje-wypuscic-steelslayera-w-przyszlym-roku/",
-      "publishedAt": "2026-12-23T09:06:32+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Paapa Essiedu nie zamierza kopiować filmowego Severusa Snape’a. Aktor czerpie inspiracje głównie z książek",
-      "url": "https://cdaction.pl/kultura/paapa-essiedu-nie-zamierza-kopiowac-filmowego-severusa-snapea-aktor-czerpie-inspiracje-glownie-z-ksiazek/",
-      "publishedAt": "2026-12-23T08:12:39+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Clint Eastwood nie żyje. Legendarny aktor i reżyser miał 96 lat",
-      "url": "https://cdaction.pl/kultura/clint-eastwood-nie-zyje-legendarny-aktor-i-rezyser-mial-96-lat/",
-      "publishedAt": "2026-12-23T07:23:25+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Hollow Knight: Silksong otrzyma nowy dodatek. Premiera w przyszłym roku",
-      "url": "https://pl.ign.com/pc/79217/hollow-knight-silksong-otrzyma-nowy-dodatek-premiera-w-przyszlym-roku",
-      "publishedAt": "2026-12-23T07:19:28+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Clint Eastwood nie żyje. Legendarny aktor miał 96 lat",
-      "url": "https://pl.ign.com/filmy/79215/clint-eastwood-nie-zyje-legendarny-aktor-mial-96-lat",
-      "publishedAt": "2026-12-23T07:00:34+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "My favorite game this year is a timely reminder about the importance of human connection",
-      "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
-      "publishedAt": "2026-12-23T03:49:40+00:00"
-    },
-    {
       "source": "rps",
       "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
       "url": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
@@ -569,42 +629,6 @@
       "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
       "url": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
       "publishedAt": "2026-12-22T21:29:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Po każdym odcinku serialu \"Harry Potter\" na widzów będzie czekała niespodzianka",
-      "url": "https://pl.ign.com/harry-potter/79196/po-kazdym-odcinku-serialu-harry-potter-na-widzow-czeka-niespodzianka",
-      "publishedAt": "2026-12-22T19:55:26+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Digimon: World's Best Picks - Oficjalny zwiastun upamiętniający",
-      "url": "https://pl.ign.com/digimon-adventure/79211/digimon-worlds-best-picks-oficjalny-zwiastun-upamietniajacy",
-      "publishedAt": "2026-12-22T19:47:21+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Digimon Crest Azul - Oficjalny teaser",
-      "url": "https://pl.ign.com/digimon-crest-azul/79205/digimon-crest-azul-oficjalny-teaser",
-      "publishedAt": "2026-12-22T19:27:30+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Muramasa: Revenant Blades - Oficjalny zwiastun rozgrywki Kisuke",
-      "url": "https://pl.ign.com/muramasa-revenant-blades/79213/muramasa-revenant-blades-oficjalny-zwiastun-rozgrywki-kisuke",
-      "publishedAt": "2026-12-22T19:23:07+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Muramasa: Revenant Blades - Zwiastun rozgrywki Kisuke (Classic)",
-      "url": "https://pl.ign.com/muramasa-revenant-blades/79207/muramasa-revenant-blades-zwiastun-rozgrywki-kisuke-classic",
-      "publishedAt": "2026-12-22T19:11:28+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "World Trigger 1st Season - Oficjalny teaser",
-      "url": "https://pl.ign.com/world-trigger-2027/79212/world-trigger-1st-season-oficjalny-teaser",
-      "publishedAt": "2026-12-22T18:59:12+00:00"
     },
     {
       "source": "rps",
@@ -619,22 +643,10 @@
       "publishedAt": "2026-12-22T17:14:20+00:00"
     },
     {
-      "source": "cdaction",
-      "title": "Kolejna dobrze oceniana gra za darmo w Epic Games Storze. Tym razem wybierzemy się do lochów",
-      "url": "https://cdaction.pl/newsy/kolejna-dobrze-oceniana-gra-za-darmo-w-epic-games-storze-tym-razem-wybierzemy-sie-do-lochow/",
-      "publishedAt": "2026-12-22T16:28:59+00:00"
-    },
-    {
       "source": "rps",
       "title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
       "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
       "publishedAt": "2026-12-22T15:43:30+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Fanowski remaster Star Wars Jedi Knight: Jedi Academy już dostępny. Animacje i oświetlenie zachwycają dzięki Unreal Engine’owi 5",
-      "url": "https://cdaction.pl/newsy/fanowski-remaster-star-wars-jedi-knight-jedi-academy-juz-dostepny-animacje-i-oswietlenie-zachwycaja-dzieki-unreal-engineowi-5/",
-      "publishedAt": "2026-12-22T15:00:09+00:00"
     },
     {
       "source": "eurogamer",
@@ -661,12 +673,6 @@
       "publishedAt": "2026-12-22T12:25:40+00:00"
     },
     {
-      "source": "eurogamer",
-      "title": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs",
-      "url": "https://www.eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
-      "publishedAt": "2026-12-22T11:58:30+00:00"
-    },
-    {
       "source": "eurogamerpl",
       "title": "Scenariusz remake'u Star Wars KOTOR napisano praktycznie od zera. Jedna zmiana dołożyła twórcom mnóstwo pracy",
       "url": "https://www.eurogamer.pl/scenariusz-remakeu-star-wars-kotor-napisano-praktycznie-od-zera-jedna-zmiana-dolozyla-tworcom-mnostwo-pracy",
@@ -683,12 +689,6 @@
       "title": "Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were \"baseless\"",
       "url": "https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless",
       "publishedAt": "2026-12-22T11:30:00+00:00"
-    },
-    {
-      "source": "eurogamer",
-      "title": "\"You're reading more into this than is there\" - Epic prohibits gen-AI being trained on Fortnite, despite being all-in on the tech itself",
-      "url": "https://www.eurogamer.net/epic-games-update-terms-of-service-no-ai-training",
-      "publishedAt": "2026-12-22T11:07:10+00:00"
     },
     {
       "source": "eurogamerpl",
