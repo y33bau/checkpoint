@@ -1,9 +1,51 @@
 {
   "articles": [
     {
+      "source": "pcgamer",
+      "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
+      "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+      "publishedAt": "2026-12-23T23:59:30+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "PSX Extreme 352 nadciąga! Numer z Kalendarzem Gracza w szczegółach",
+      "url": "https://www.ppe.pl/news/437502/psx-extreme-352-nadciaga-numer-z-kalendarzem-gracza-w-szczegolach.html",
+      "publishedAt": "2026-12-23T21:21:24+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Piosenka z GTA 6 doczekała się teledysku. Aktorka grająca Lucię odtworzyła sceny z gry",
+      "url": "https://www.gram.pl/news/piosenka-z-gta-6-doczekala-sie-teledysku-aktorka-grajaca-lucie-odtworzyla-sceny-z-gry",
+      "publishedAt": "2026-12-23T21:10:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "DEBEŚCIAKI 2026: Najlepsza fabuła/narracja",
+      "url": "https://www.ppe.pl/news/437344/debesciaki-2026-najlepsza-fabula-narracja.html",
+      "publishedAt": "2026-12-23T21:00:00+00:00"
+    },
+    {
+      "source": "eurogamer",
+      "title": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+      "publishedAt": "2026-12-23T20:58:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Mass Effect zostanie URATOWANY? Są twórcy zainteresowani przejęciem serii",
+      "url": "https://www.ppe.pl/news/437497/mass-effect-zostanie-uratowany-sa-tworcy-zainteresowani-przejeciem-serii.html",
+      "publishedAt": "2026-12-23T20:50:35+00:00"
+    },
+    {
       "source": "ppe",
       "title": "200 FPS, a gra nadal reaguje z widocznym opóźnieniem. Skąd bierze się ten problem?",
       "url": "https://www.ppe.pl/publicystyka/437467/200-fps-a-gra-nadal-reaguje-z-widocznym-opoznieniem-skad-bierze-sie-ten-problem.html",
+      "publishedAt": "2026-12-23T20:30:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Crimson Desert doczeka się ekranizacji? Pearl Abyss otrzymuje liczne propozycje",
+      "url": "https://www.gram.pl/news/crimson-desert-doczeka-sie-ekranizacji-pearl-abyss-otrzymuje-liczne-propozycje",
       "publishedAt": "2026-12-23T20:30:00+00:00"
     },
     {
@@ -169,12 +211,6 @@
       "publishedAt": "2026-12-23T17:30:00+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Powstaje nowa gra z uniwersum Crimson Desert? Pearl Abyss może zaskoczyć",
-      "url": "https://www.ppe.pl/news/437499/powstaje-nowa-gra-z-uniwersum-crimson-desert-pearl-abyss-moze-zaskoczyc.html",
-      "publishedAt": "2026-12-23T17:29:51+00:00"
-    },
-    {
       "source": "pcgamer",
       "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
       "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
@@ -185,12 +221,6 @@
       "title": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
       "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
       "publishedAt": "2026-12-23T17:14:57+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Assassin's Creed Black Flag Resynced zmierza na Switcha 2? Nietypowa zapowiedź albo wielka wpadka Ubisoftu",
-      "url": "https://www.ppe.pl/news/437495/assassin-s-creed-black-flag-resynced-zmierza-na-switcha-2-nietypowa-zapowiedz-albo-wielka-wpadka-ubisoftu.html",
-      "publishedAt": "2026-12-23T17:12:01+00:00"
     },
     {
       "source": "gram",
@@ -215,12 +245,6 @@
       "title": "Wiedźmin 4 da nam więcej swobody niż Dziki Gon. Nawet kolejność wykonywania zadań może mieć znaczenie",
       "url": "https://www.gram.pl/news/wiedzmin-4-da-nam-wiecej-swobody-niz-dziki-gon-nawet-kolejnosc-wykonywania-zadan-moze-miec-znaczenie",
       "publishedAt": "2026-12-23T17:00:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Avengers: Doomsday ukrywało niezwykły szczegół. Maska Doktora Dooma zawiera magiczne inskrypcje",
-      "url": "https://www.ppe.pl/news/437484/avengers-doomsday-ukrywalo-niezwykly-szczegol-maska-doktora-dooma-zawiera-magiczne-inskrypcje.html",
-      "publishedAt": "2026-12-23T16:45:00+00:00"
     },
     {
       "source": "gryonline",
@@ -281,18 +305,6 @@
       "title": "Prezes Robloxa zapewniał, że platforma jest bezpieczna dla dzieci. Teraz pozywa go amerykański urząd i twierdzi, że to nieprawda",
       "url": "https://www.gry-online.pl/newsroom/prezes-robloxa-zapewnial-ze-platforma-jest-bezpieczna-dla-dzieci/z632809",
       "publishedAt": "2026-12-23T15:32:02+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Nowe życie dla Mass Effecta? Wydawca remake'u KOTOR-a otwarty na pracę nad kultową serią",
-      "url": "https://www.gram.pl/news/nowe-zycie-dla-mass-effecta-wydawca-remake-u-kotor-a-otwarty-na-prace-nad-kultowa-seria",
-      "publishedAt": "2026-12-23T15:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Flagowe science fiction Netflixa wraca już za miesiąc. Oficjalny zwiastun drugiego sezonu oczekiwanego serialu",
-      "url": "https://www.gram.pl/news/flagowe-science-fiction-netflixa-wraca-juz-za-miesiac-oficjalny-zwiastun-drugiego-sezonu-oczekiwanego-serialu",
-      "publishedAt": "2026-12-23T15:15:00+00:00"
     },
     {
       "source": "gryonline",
@@ -523,12 +535,6 @@
       "publishedAt": "2026-12-23T00:27:32+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "The 6 things we want most from GTA 6 Online",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
-      "publishedAt": "2026-12-23T00:18:56+00:00"
-    },
-    {
       "source": "rps",
       "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
       "url": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
@@ -719,12 +725,6 @@
       "title": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
       "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
       "publishedAt": "2026-12-21T20:04:30+00:00"
-    },
-    {
-      "source": "eurogamer",
-      "title": "Following Destiny 2's final update, the MMO FPS' mobile spin-off is shutting down next year",
-      "url": "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
-      "publishedAt": "2026-12-21T19:00:20+00:00"
     },
     {
       "source": "rps",
