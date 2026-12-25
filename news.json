@@ -1,6 +1,174 @@
 {
   "articles": [
     {
+      "source": "ppe",
+      "title": "HBO Max ma problemy w dniu premiery Harry’ego Pottera. Widzowie narzekają",
+      "url": "https://www.ppe.pl/news/437580/hbo-max-ma-problemy-w-dniu-premiery-harry-ego-pottera-widzowie-narzekaja.html",
+      "publishedAt": "2026-12-25T10:15:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "DEBEŚCIAKI 2026: Najlepsza gra sportowa",
+      "url": "https://www.ppe.pl/news/437351/debesciaki-2026-najlepsza-gra-sportowa.html",
+      "publishedAt": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Nowy film Ryana Reynolds znów opóźniony i to na miesiąc przed premierą. Prace nad nim zakończono jeszcze w 2023 roku",
+      "url": "https://www.gram.pl/news/nowy-film-ryana-reynolds-znow-opozniony-i-to-na-miesiac-przed-premiera-prace-nad-nim-zakonczono-jeszcze-w-2023-roku",
+      "publishedAt": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Zamiast Geralta chcieli „seksowną elfią dziewczynę”. Lata temu twórcy Wiedźmina zderzyli się z przestarzałym podejściem wydawców do gier",
+      "url": "https://www.gry-online.pl/newsroom/zamiast-geralta-chcieli-seksowna-elfia-dziewczyne-lata-temu-tworc/z432726",
+      "publishedAt": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "source": "rps",
+      "title": "The first RPS Christmas Cracker 2026",
+      "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
+      "publishedAt": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Forza Horizon 6 NAJPOPULARNIEJSZĄ grą 2026 roku na PC! Xbox zgarnia koronę, a wyniki szokują",
+      "url": "https://www.ppe.pl/news/437568/forza-horizon-6-najpopularniejsza-gra-2026-roku-na-pc-xbox-zgarnia-korone-a-wyniki-szokuja.html",
+      "publishedAt": "2026-12-25T09:44:00+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Pokémon Winds and Waves może tchnąć zupełnie nowe życie w serię w 2027 roku",
+      "url": "https://pl.ign.com/pokemon-waves/79244/pokemon-winds-and-waves-moze-tchnac-zupelnie-nowe-zycie-w-serie-w-2027-roku",
+      "publishedAt": "2026-12-25T09:43:21+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Twórcy Fable zadbali o graczy, którzy topili Simów w basenie. Gra pozwoli im być siewcami chaosu",
+      "url": "https://cdaction.pl/newsy/tworcy-fable-zadbali-o-graczy-ktorzy-topili-simow-w-basenie-gra-pozwoli-im-byc-siewcami-chaosu/",
+      "publishedAt": "2026-12-25T09:35:33+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Jeden z najpopularniejszych seriali Netflixa dobiegł końca. Można już obejrzeć wszystkie odcinki finałowego sezonu",
+      "url": "https://www.gry-online.pl/newsroom/jeden-z-najpopularniejszych-seriali-netflixa-dobiegl-konca-mozna/ze325a3",
+      "publishedAt": "2026-12-25T09:32:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Sony będzie wykorzystać Twoje dane do trenowania AI. Gracze PlayStation dostają mocno spóźnione maile o zmianach",
+      "url": "https://www.gram.pl/news/sony-bedzie-wykorzystac-twoje-dane-do-trenowania-ai-gracze-playstation-dostaja-mocno-spoznione-maile-o-zmianach",
+      "publishedAt": "2026-12-25T09:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Square Enix oddaje testy gier w ręce AI. Testerzy stracą pracę?",
+      "url": "https://www.ppe.pl/news/437575/square-enix-oddaje-testy-gier-w-rece-ai-testerzy-straca-prace.html",
+      "publishedAt": "2026-12-25T09:16:23+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Riders Republic - recenzja wersji na Nintendo Switcha 2. Ubisoft kończy rok z przytupem",
+      "url": "https://www.ppe.pl/recenzje/437189/riders-republic-recenzja-wersji-na-nintendo-switcha-2-ubisoft-konczy-rok-z-przytupem.html",
+      "publishedAt": "2026-12-25T09:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "19 lat temu doszło do drugiego starcia dwóch kultowych bohaterów serii science fiction. Kosmiczny pojedynek doczekał się finału",
+      "url": "https://www.gram.pl/news/19-lat-temu-doszlo-do-drugiego-starcia-dwoch-kultowych-bohaterow-serii-science-fiction-kosmiczny-pojedynek-doczekal-sie-finalu",
+      "publishedAt": "2026-12-25T09:00:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "„Wielu twórców indie czeka bolesna pobudka”. Deweloper, którego gry przyciągnęły ponad 5 mln graczy, ostro o AI",
+      "url": "https://www.gry-online.pl/newsroom/wielu-tworcow-indie-czeka-bolesna-pobudka-deweloper-ktorego-gry-p/z132813",
+      "publishedAt": "2026-12-25T09:00:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "W 1993 roku we Francji zakopano metalową sowę i opublikowano 11 zagadek. Tysiące osób szukało jej przez ponad 30 lat, aż w 2024 roku ogłoszono rozwiązanie",
+      "url": "https://www.gry-online.pl/newsroom/w-1993-roku-we-francji-zakopano-metalowa-sowe-i-opublikowano-11-z/z63257e",
+      "publishedAt": "2026-12-25T09:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "PS5 i Xbox Series X radziły sobie gorzej niż w 2025 roku. Czy konsole odchodzą do lamusa?",
+      "url": "https://www.ppe.pl/news/437567/ps5-i-xbox-series-x-radzily-sobie-gorzej-niz-w-2025-roku-czy-konsole-odchodza-do-lamusa.html",
+      "publishedAt": "2026-12-25T08:44:00+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Harry Potter znowu tu jest. Magiczny serial HBO właśnie zadebiutował",
+      "url": "https://pl.ign.com/harry-potter/79243/harry-potter-znowu-tu-jest-magiczny-serial-hbo-wlasnie-zadebiutowal",
+      "publishedAt": "2026-12-25T08:36:47+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "GTA 6 działa coraz lepiej na PC. Nieoficjalny port dostał ponad 40 ulepszeń i jeszcze piękniejszą grafikę z ray tracingiem",
+      "url": "https://www.gram.pl/news/gta-6-dziala-coraz-lepiej-na-pc-nieoficjalny-port-dostal-ponad-40-ulepszen-i-jeszcze-piekniejsza-grafike-z-ray-tracingiem",
+      "publishedAt": "2026-12-25T08:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Epic Games rozdaje prawdziwy hit! Świąteczny prezent dla graczy warty 150 zł",
+      "url": "https://www.ppe.pl/news/437573/epic-games-rozdaje-prawdziwy-hit-swiateczny-prezent-dla-graczy-warty-150-zl.html",
+      "publishedAt": "2026-12-25T08:22:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "DEBEŚCIAKI 2026: Najlepsza przygodówka/walking-sim",
+      "url": "https://www.ppe.pl/news/437349/debesciaki-2026-najlepsza-przygodowka-walking-sim.html",
+      "publishedAt": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Uruchomili Crimson Desert na smartfonie. Nawet sami twórcy nie kryli zachwytu",
+      "url": "https://www.gram.pl/news/uruchomili-crimson-desert-na-smartfonie-nawet-sami-tworcy-nie-kryli-zachwytu",
+      "publishedAt": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "CyberŚwięta na GRYOnline.pl wystartowały! 12 dni konkursów, sprzęt, gadżety i gry do wygrania",
+      "url": "https://www.gry-online.pl/newsroom/cyberswieta-na-gryonlinepl-wystartowaly-12-dni-konkursow-sprzet-g/z5327e4",
+      "publishedAt": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Komputery z systemem Windows diametralnie przyśpieszą. Wielki prezent Microsoftu na święta",
+      "url": "https://www.ppe.pl/news/437566/komputery-z-systemem-windows-diametralnie-przyspiesza-wielki-prezent-microsoftu-na-swieta.html",
+      "publishedAt": "2026-12-25T07:44:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Kolejny Silent Hill z ekspresowym pokazem? Konami pokazuje urywek nowego remake'u!",
+      "url": "https://www.ppe.pl/news/437565/kolejny-silent-hill-z-ekspresowym-pokazem-konami-pokazuje-urywek-nowego-remake-u.html",
+      "publishedAt": "2026-12-25T07:20:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Euro Truck Simulator 2 i American Truck Simulator wreszcie trafią na konsole? Twórcy wskazali konkretny termin premiery",
+      "url": "https://www.gram.pl/news/euro-truck-simulator-2-i-american-truck-simulator-wreszcie-trafia-na-konsole-tworcy-wskazali-konkretny-termin-premiery",
+      "publishedAt": "2026-12-25T07:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Największy remake w historii gier nie dla amatorów? Znamy powód skasowania Star Wars KotOR Remake",
+      "url": "https://www.ppe.pl/news/437564/najwiekszy-remake-w-historii-gier-nie-dla-amatorow-znamy-powod-skasowania-star-wars-kotor-remake.html",
+      "publishedAt": "2026-12-25T06:44:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Śliczna niespodzianka od Xbox! Gracze są wniebowzięci nowością",
+      "url": "https://www.ppe.pl/news/437563/sliczna-niespodzianka-od-xbox-gracze-sa-wniebowzieci-nowoscia.html",
+      "publishedAt": "2026-12-25T06:16:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Za 3 tygodnie na Netflix obejrzysz „pełen napięcia” thriller z Robertem Pattinsonem. To jedna z najważniejszych premier tej zimy",
+      "url": "https://www.gry-online.pl/newsroom/25-grudnia-500-za-3-tygodnie-na-netflix-obejrzysz-nowy-thriller-z/z73257f",
+      "publishedAt": "2026-12-25T04:50:00+00:00"
+    },
+    {
       "source": "ignpl",
       "title": "Jaka jest najlepsza gra indie 2026 roku? Zagłosuj w Plebiscycie IGN Polska na Mina the Hollower, Mewgenics, MOUSE: P.I. For Hire, Timberborn i 5 innych hitów",
       "url": "https://pl.ign.com/plebiscyt-ign-polska-2026/79239/jaka-jest-najlepsza-gra-indie-2026-roku-zaglosuj-w-plebiscycie-ign-polska-na-mina-the-hollower-mewge",
@@ -55,18 +223,6 @@
       "publishedAt": "2026-12-24T19:33:04+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Kultowy remake podbił rynek! Żadna odsłona nie sprzedawała się tak szybko",
-      "url": "https://www.ppe.pl/news/437561/kultowy-remake-podbil-rynek-zadna-odslona-nie-sprzedawala-sie-tak-szybko.html",
-      "publishedAt": "2026-12-24T19:30:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "DEBEŚCIAKI 2026: Najlepsza polska gra",
-      "url": "https://www.ppe.pl/news/437348/debesciaki-2026-najlepsza-polska-gra.html",
-      "publishedAt": "2026-12-24T19:00:00+00:00"
-    },
-    {
       "source": "gram",
       "title": "Sony ujawnia skalę sukcesu swojego konkurenta. Nintendo ma powody do świętowania",
       "url": "https://www.gram.pl/news/sony-ujawnia-skale-sukcesu-swojego-konkurenta-nintendo-ma-powody-do-swietowania",
@@ -79,22 +235,10 @@
       "publishedAt": "2026-12-24T18:30:00+00:00"
     },
     {
-      "source": "ppe",
-      "title": "HBO Max szykuje mocne zakończenie From! Główny aktor zdradził, że finał będzie bardzo krwawy",
-      "url": "https://www.ppe.pl/news/437560/hbo-max-szykuje-mocne-zakonczenie-from-glowny-aktor-zdradzil-ze-final-bedzie-bardzo-krwawy.html",
-      "publishedAt": "2026-12-24T18:25:00+00:00"
-    },
-    {
       "source": "pcgamer",
       "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
       "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
       "publishedAt": "2026-12-24T18:03:33+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Avengers: Doomsday (2026) – recenzja ze spoilerami, opinia o filmie [Disney]. Zagłada, ale kina",
-      "url": "https://www.ppe.pl/publicystyka/437464/avengers-doomsday-2026-recenzja-ze-spoilerami-opinia-o-filmie-disney-zaglada-ale-kina.html",
-      "publishedAt": "2026-12-24T18:00:00+00:00"
     },
     {
       "source": "gram",
@@ -109,12 +253,6 @@
       "publishedAt": "2026-12-24T18:00:00+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Najważniejsza premiera świąt nadchodzi! Kiedy pierwsze i nowe odcinki Harry'ego Pottera?",
-      "url": "https://www.ppe.pl/news/437558/najwazniejsza-premiera-swiat-nadchodzi-kiedy-pierwsze-i-nowe-odcinki-harry-ego-pottera.html",
-      "publishedAt": "2026-12-24T17:50:00+00:00"
-    },
-    {
       "source": "pcgamer",
       "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
       "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
@@ -125,18 +263,6 @@
       "title": "Na 27 lat przed The Last of Us to science fiction straszyło widzów. Stacja skasowała go po zaledwie 19 odcinkach",
       "url": "https://www.gram.pl/news/na-27-lat-przed-the-last-of-us-to-science-fiction-straszylo-widzow-stacja-skasowala-go-po-zaledwie-19-odcinkach",
       "publishedAt": "2026-12-24T17:30:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "PS6 Canis zapowiada się potężnie! Nowy układ ma być ponad dwa razy szybszy od PS5",
-      "url": "https://www.ppe.pl/news/437559/ps6-canis-zapowiada-sie-poteznie-nowy-uklad-ma-byc-ponad-dwa-razy-szybszy-od-ps5.html",
-      "publishedAt": "2026-12-24T17:25:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "No Man’s Sky wraca do wydarzeń sprzed dekady. Można zdobyć przedmioty, których nie chcecie przegapić",
-      "url": "https://www.ppe.pl/news/437556/no-man-s-sky-wraca-do-wydarzen-sprzed-dekady-mozna-zdobyc-przedmioty-ktorych-nie-chcecie-przegapic.html",
-      "publishedAt": "2026-12-24T17:00:00+00:00"
     },
     {
       "source": "gram",
@@ -157,12 +283,6 @@
       "publishedAt": "2026-12-24T16:34:05+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Steam rozdaje gry na święta! Aż 5 pozycji do zgarnięcia za 0 zł",
-      "url": "https://www.ppe.pl/news/437557/steam-rozdaje-gry-na-swieta-az-5-pozycji-do-zgarniecia-za-0-zl.html",
-      "publishedAt": "2026-12-24T16:30:00+00:00"
-    },
-    {
       "source": "gram",
       "title": "Wigilijny prezent od Epic Games Store. Jeden z najbardziej docenionych RPG-ów za darmo pod choinkę",
       "url": "https://www.gram.pl/news/wigilijny-prezent-od-epic-games-store-jeden-z-najbardziej-docenionych-rpg-ow-za-darmo-pod-choinke",
@@ -173,12 +293,6 @@
       "title": "9. gra za darmo na Święta 2026 w Epic Games Store",
       "url": "https://www.gry-online.pl/newsroom/9-gra-za-darmo-na-swieta-2026-w-epic-games-store/z632818",
       "publishedAt": "2026-12-24T16:01:52+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Najlepszy port GTA 6 na PC nie daje za wygraną. Twórca już wypuścił nową wersję",
-      "url": "https://www.ppe.pl/news/437555/najlepszy-port-gta-6-na-pc-nie-daje-za-wygrana-tworca-juz-wypuscil-nowa-wersje.html",
-      "publishedAt": "2026-12-24T16:00:00+00:00"
     },
     {
       "source": "gram",
@@ -199,46 +313,10 @@
       "publishedAt": "2026-12-24T15:30:00+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Sony ma problem! Kolejny hit z PlayStation trafia na PC w nowej odsłonie",
-      "url": "https://www.ppe.pl/news/437554/sony-ma-problem-kolejny-hit-z-playstation-trafia-na-pc-w-nowej-odslonie.html",
-      "publishedAt": "2026-12-24T15:03:59+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Kontrowersyjny film science fiction od twórcy Nosferatu. Ta produkcja już dzieli publiczność",
-      "url": "https://www.gram.pl/news/kontrowersyjny-film-science-fiction-od-tworcy-nosferatu-ta-produkcja-juz-dzieli-publicznosc",
-      "publishedAt": "2026-12-24T15:00:00+00:00"
-    },
-    {
       "source": "cdaction",
       "title": "Dlaczego wrogowie w System Shocku 2 mieli dziwne animacje strzelania? To wszystko wina Thiefa",
       "url": "https://cdaction.pl/newsy/dlaczego-wrogowie-w-system-shocku-2-mieli-dziwne-animacje-strzelania-to-wszystko-wina-thiefa/",
       "publishedAt": "2026-12-24T14:45:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Activision chwali się sukcesem Call of Duty. To najlepiej oceniana odsłona od ponad dekady",
-      "url": "https://www.ppe.pl/news/437551/activision-chwali-sie-sukcesem-call-of-duty-to-najlepiej-oceniana-odslona-od-ponad-dekady.html",
-      "publishedAt": "2026-12-24T14:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Potwierdzono przyczynę śmierci Clinta Eastwooda. Rodzina ujawniła szczegóły",
-      "url": "https://www.gram.pl/news/potwierdzono-przyczyne-smierci-clinta-eastwooda-rodzina-ujawnila-szczegoly",
-      "publishedAt": "2026-12-24T14:20:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "DEBEŚCIAKI 2026: Najlepsza muzyka/ścieżka dźwiękowa",
-      "url": "https://www.ppe.pl/news/437347/debesciaki-2026-najlepsza-muzyka-sciezka-dzwiekowa.html",
-      "publishedAt": "2026-12-24T14:00:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Red Dead Redemption 3 to następna gra Rockstara? Były deweloper uważa, że studio wykorzysta AI",
-      "url": "https://www.gram.pl/news/red-dead-redemption-3-to-nastepna-gra-rockstara-byly-deweloper-uwaza-ze-studio-wykorzysta-ai",
-      "publishedAt": "2026-12-24T14:00:00+00:00"
     },
     {
       "source": "pcgamer",
@@ -251,12 +329,6 @@
       "title": "Jaka jest najbardziej wyczekiwana gra? Zagłosuj w Plebiscycie IGN Polska na Wiedźmina 4, Heroes 3 Remake, Metro 2039, Cyberpunka 2 lub 10 innych hitów",
       "url": "https://pl.ign.com/plebiscyt-ign-polska-2026/79238/jaka-jest-najbardziej-wyczekiwana-gra-zaglosuj-w-plebiscycie-ign-polska-na-wiedzmina-4-heroes-3-rema",
       "publishedAt": "2026-12-24T13:46:27+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Avengers: Doomsday otrzyma wersję reżyserską? Twórcy stawiają sprawę jasno, ale czy można im ufać?",
-      "url": "https://www.gram.pl/news/avengers-doomsday-otrzyma-wersje-rezyserska-tworcy-stawiaja-sprawe-jasno-ale-czy-mozna-im-ufac",
-      "publishedAt": "2026-12-24T13:00:00+00:00"
     },
     {
       "source": "cdaction",
@@ -289,12 +361,6 @@
       "publishedAt": "2026-12-24T12:30:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "Arcydzieło science fiction od Apple TV ze świetnymi wieściami o 2. sezonie. Twórcy potwierdzają i dzielą się pierwszym zdjęciem",
-      "url": "https://www.gram.pl/news/arcydzielo-science-fiction-od-apple-tv-ze-swietnymi-wiesciami-o-2-sezonie-tworcy-potwierdzaja-i-dziela-sie-pierwszym-zdjeciem",
-      "publishedAt": "2026-12-24T12:00:00+00:00"
-    },
-    {
       "source": "ignpl",
       "title": "Wybieramy Najlepszą Polską Grę 2026 w Plebiscycie IGN Polska",
       "url": "https://pl.ign.com/plebiscyt-ign-polska-2026/79236/wybieramy-najlepsza-polska-gre-2026-w-plebiscycie-ign-polska",
@@ -305,12 +371,6 @@
       "title": "Zimowa wyprzedaż Steam 2026 już trwa. Hity nawet o 90 procent taniej",
       "url": "https://pl.ign.com/promocje/79194/zimowa-wyprzedaz-steam-2026-juz-trwa-hity-nawet-o-90-procent-taniej",
       "publishedAt": "2026-12-24T11:05:28+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Klasyk z pierwszego PlayStation trafił na Steam bez zgody Sony. Twórcy wykorzystali AI i banują krytyków",
-      "url": "https://www.gram.pl/news/klasyk-z-pierwszego-playstation-trafil-na-steam-bez-zgody-sony-tworcy-wykorzystali-ai-i-banuja-krytykow",
-      "publishedAt": "2026-12-24T11:00:00+00:00"
     },
     {
       "source": "cdaction",
@@ -451,12 +511,6 @@
       "publishedAt": "2026-12-23T19:48:39+00:00"
     },
     {
-      "source": "gryonline",
-      "title": "Do polskiego symulatora życia zawitała zima, którą włączysz w dowolnym momencie. OHV z dużą aktualizacją",
-      "url": "https://www.gry-online.pl/newsroom/do-polskiego-symulatora-zycia-zawitala-zima-ktora-wlaczysz-w-dowo/z33280f",
-      "publishedAt": "2026-12-23T19:00:00+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "Hollow Knight: Silksong's second free expansion, Steelslayer, is coming next year with \"new lethal boss fights, new tools,\" and much more",
       "url": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
@@ -469,12 +523,6 @@
       "publishedAt": "2026-12-23T18:29:09+00:00"
     },
     {
-      "source": "gryonline",
-      "title": "Aż 94% pozytywnych recenzji w ostatnich 30 dniach. Nivalis Nights idzie śladem Cyberpunka 2077",
-      "url": "https://www.gry-online.pl/newsroom/az-94-pozytywnych-recenzji-w-ostatnich-30-dniach-nivalis-nights-i/z23280e",
-      "publishedAt": "2026-12-23T18:24:09+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "After waiting years for one KOTOR remake, Saber CEO says a Star Wars: Knights of the Old Republic 2 revival is \"much more likely than not\"",
       "url": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely",
@@ -485,42 +533,6 @@
       "title": "Anything But Ghosts - Oficjalny zwiastun",
       "url": "https://pl.ign.com/anything-but-ghosts/79234/anything-but-ghosts-oficjalny-zwiastun",
       "publishedAt": "2026-12-23T18:08:54+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Twórcy KOTOR Remake myślą o wskrzeszeniu Mass Effecta. Nie wykluczają zaangażowania weteranów BioWare",
-      "url": "https://www.gry-online.pl/newsroom/tworcy-kotor-remake-mysla-o-wskrzeszeniu-mass-effecta-nie-wyklucz/z13280d",
-      "publishedAt": "2026-12-23T17:33:03+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Where Winds Meet: Beyond - Zwiastun zapowiadający z Michelle Yeoh",
-      "url": "https://pl.ign.com/where-winds-meet/79235/where-winds-meet-beyond-zwiastun-zapowiadajacy-z-michelle-yeoh",
-      "publishedAt": "2026-12-23T17:26:30+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Wasza ulubiona galaretka powraca z nowymi odcinkami. Znane anime dostanie też kolejny spin-off",
-      "url": "https://pl.ign.com/anime/79221/wasza-ulubiona-galaretka-powraca-z-nowymi-odcinkami-znane-anime-dostanie-tez-kolejny-spin-off",
-      "publishedAt": "2026-12-23T17:06:07+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Twórcy Metro 2039 rozpoczęli odliczanie do zwiastuna fabularnego. Materiał zobaczymy już 7 stycznia",
-      "url": "https://www.gry-online.pl/newsroom/tworcy-metro-2039-rozpoczeli-odliczanie-do-zwiastuna-fabularnego/z03280c",
-      "publishedAt": "2026-12-23T16:35:00+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Crimson Desert może doczekać się MMO. Twórcy mają w zanadrzu aż trzy lub cztery niezapowiedziane gry",
-      "url": "https://www.gry-online.pl/newsroom/crimson-desert-moze-doczekac-sie-mmo-tworcy-maja-w-zanadrzu-az-tr/zf3280b",
-      "publishedAt": "2026-12-23T16:13:00+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "8. gra za darmo na Święta 2026 w Epic Games Store",
-      "url": "https://www.gry-online.pl/newsroom/8-gra-za-darmo-na-swieta-2026-w-epic-games-store/ze3280a",
-      "publishedAt": "2026-12-23T16:00:14+00:00"
     },
     {
       "source": "cdaction",
@@ -611,12 +623,6 @@
       "title": "Star Wars KOTOR Remake won't be a day one Game Pass game - Saber has \"no idea\" why the logo appeared on a leaked Xbox trailer",
       "url": "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-xbox-game-pass-day-one",
       "publishedAt": "2026-12-23T09:37:00+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Nieliniowość fabuły ma być kluczowa w Wiedźminie 4. „Większości zadań nie będziecie musieli robić w określonej kolejności”",
-      "url": "https://cdaction.pl/newsy/nieliniowosc-fabuly-ma-byc-kluczowa-w-wiedzminie-4-wiekszosci-zadan-nie-bedziecie-musieli-robic-w-okreslonej-kolejnosci/",
-      "publishedAt": "2026-12-23T09:30:00+00:00"
     },
     {
       "source": "rps",
@@ -803,12 +809,6 @@
       "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
       "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
       "publishedAt": "2026-12-19T21:33:00+00:00"
-    },
-    {
-      "source": "rps",
-      "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years",
-      "url": "https://www.rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
-      "publishedAt": "2026-12-19T18:54:00+00:00"
     },
     {
       "source": "planetagracza",
