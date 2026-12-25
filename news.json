@@ -1,6 +1,84 @@
 {
   "articles": [
     {
+      "source": "ignpl",
+      "title": "Jaka jest najlepsza gra indie 2026 roku? Zagłosuj w Plebiscycie IGN Polska na Mina the Hollower, Mewgenics, MOUSE: P.I. For Hire, Timberborn i 5 innych hitów",
+      "url": "https://pl.ign.com/plebiscyt-ign-polska-2026/79239/jaka-jest-najlepsza-gra-indie-2026-roku-zaglosuj-w-plebiscycie-ign-polska-na-mina-the-hollower-mewge",
+      "publishedAt": "2026-12-24T22:26:13+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+      "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+      "publishedAt": "2026-12-24T22:17:16+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+      "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+      "publishedAt": "2026-12-24T22:02:10+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+      "publishedAt": "2026-12-24T21:55:31+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "DEBEŚCIAKI 2026: Najlepszy serial animowany",
+      "url": "https://www.ppe.pl/news/437487/debesciaki-2026-najlepszy-serial-animowany.html",
+      "publishedAt": "2026-12-24T21:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Co oglądać w święta - Netflix, HBO MAX, Disney+, SkyShowtime, kina",
+      "url": "https://www.ppe.pl/publicystyka/437217/co-ogladac-w-swieta-netflix-hbo-max-disney-skyshowtime-kina.html",
+      "publishedAt": "2026-12-24T20:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Cormoran Strike (2017) - recenzja 5. sezonu serialu [HBO max]. Wartka śmierć",
+      "url": "https://www.ppe.pl/recenzje/437510/cormoran-strike-2017-recenzja-5-sezonu-serialu-hbo-max-wartka-smierc.html",
+      "publishedAt": "2026-12-24T20:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Crimson Desert na Switchu 2 to ogromne wyzwanie. Twórcy mają do okiełznania aż 142 GB",
+      "url": "https://www.gram.pl/news/crimson-desert-na-switchu-2-to-ogromne-wyzwanie-tworcy-maja-do-okielznania-az-142-gb",
+      "publishedAt": "2026-12-24T20:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Fortnite players get another $48 million in refunds from the US government",
+      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+      "publishedAt": "2026-12-24T19:33:04+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Kultowy remake podbił rynek! Żadna odsłona nie sprzedawała się tak szybko",
+      "url": "https://www.ppe.pl/news/437561/kultowy-remake-podbil-rynek-zadna-odslona-nie-sprzedawala-sie-tak-szybko.html",
+      "publishedAt": "2026-12-24T19:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "DEBEŚCIAKI 2026: Najlepsza polska gra",
+      "url": "https://www.ppe.pl/news/437348/debesciaki-2026-najlepsza-polska-gra.html",
+      "publishedAt": "2026-12-24T19:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Sony ujawnia skalę sukcesu swojego konkurenta. Nintendo ma powody do świętowania",
+      "url": "https://www.gram.pl/news/sony-ujawnia-skale-sukcesu-swojego-konkurenta-nintendo-ma-powody-do-swietowania",
+      "publishedAt": "2026-12-24T19:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Za tydzień z PlayStation Store zniknie łącznie aż 8 gier. Ostatnia okazja na zakup kasowanych z cyfrowej dystrybucji tytułów",
+      "url": "https://www.gram.pl/news/za-tydzien-z-playstation-store-zniknie-lacznie-az-8-gier-ostatnia-okazja-na-zakup-kasowanych-z-cyfrowej-dystrybucji-tytulow",
+      "publishedAt": "2026-12-24T18:30:00+00:00"
+    },
+    {
       "source": "ppe",
       "title": "HBO Max szykuje mocne zakończenie From! Główny aktor zdradził, że finał będzie bardzo krwawy",
       "url": "https://www.ppe.pl/news/437560/hbo-max-szykuje-mocne-zakonczenie-from-glowny-aktor-zdradzil-ze-final-bedzie-bardzo-krwawy.html",
@@ -175,24 +253,6 @@
       "publishedAt": "2026-12-24T13:46:27+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Jurassic Park: Survival ma zachwycić graczy. Szef studia w końcu wyjaśnił, dlaczego gra tak długo powstaje",
-      "url": "https://www.ppe.pl/news/437552/jurassic-park-survival-ma-zachwycic-graczy-szef-studia-w-koncu-wyjasnil-dlaczego-gra-tak-dlugo-powstaje.html",
-      "publishedAt": "2026-12-24T13:45:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "PlayStation chciało świętować, a wyszedł AI slop. Piękna rocznica obiektem żartów",
-      "url": "https://www.ppe.pl/news/437548/playstation-chcialo-swietowac-a-wyszedl-ai-slop-piekna-rocznica-obiektem-zartow.html",
-      "publishedAt": "2026-12-24T13:29:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Xbox w 2027 roku. To „być albo nie być”?",
-      "url": "https://www.ppe.pl/publicystyka/437181/xbox-w-2027-roku-to-byc-albo-nie-byc.html",
-      "publishedAt": "2026-12-24T13:00:00+00:00"
-    },
-    {
       "source": "gram",
       "title": "Avengers: Doomsday otrzyma wersję reżyserską? Twórcy stawiają sprawę jasno, ale czy można im ufać?",
       "url": "https://www.gram.pl/news/avengers-doomsday-otrzyma-wersje-rezyserska-tworcy-stawiaja-sprawe-jasno-ale-czy-mozna-im-ufac",
@@ -211,12 +271,6 @@
       "publishedAt": "2026-12-24T12:56:42+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Epic Games rozdaje kolejną darmową grę! Na odebranie prezentu zostało niewiele czasu",
-      "url": "https://www.ppe.pl/news/437553/epic-games-rozdaje-kolejna-darmowa-gre-na-odebranie-prezentu-zostalo-niewiele-czasu.html",
-      "publishedAt": "2026-12-24T12:45:00+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
       "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
@@ -233,12 +287,6 @@
       "title": "Już jutro najważniejsza premiera HBO Max. Sprawdź, o której godzinie obejrzysz serial Harry Potter",
       "url": "https://www.gry-online.pl/newsroom/juz-jutro-najwazniejsza-premiera-hbo-max-sprawdz-o-ktorej-godzini/z1327b3",
       "publishedAt": "2026-12-24T12:30:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "GTA 6 skradło serca fanom... Minecrafta. Niecodzienna statystyka stawia hit Rockstar Games bardzo wysoko",
-      "url": "https://www.ppe.pl/news/437538/gta-6-skradlo-serca-fanom-minecrafta-niecodzienna-statystyka-stawia-hit-rockstar-games-bardzo-wysoko.html",
-      "publishedAt": "2026-12-24T12:14:00+00:00"
     },
     {
       "source": "gram",
@@ -325,12 +373,6 @@
       "publishedAt": "2026-12-24T10:00:50+00:00"
     },
     {
-      "source": "gram",
-      "title": "W finałowym sezonie genialnego science fiction zginie wielu bohaterów. Fani mogą oczekiwać wielu smutnych pożegnań",
-      "url": "https://www.gram.pl/news/w-finalowym-sezonie-genialnego-science-fiction-zginie-wielu-bohaterow-fani-moga-oczekiwac-wielu-smutnych-pozegnan",
-      "publishedAt": "2026-12-24T10:00:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Magiczna bariera Gothica narodziła się z potrzeby ograniczenia mapy. Mały zespół nie mógł zbudować ogromnej krainy",
       "url": "https://www.gry-online.pl/newsroom/magiczna-bariera-gothica-narodzila-sie-z-potrzeby-ograniczenia-ma/z7326ff",
@@ -347,18 +389,6 @@
       "title": "Path of Exile 2 z pierwszym dużym patchem po premierze 1.0. Łatka 1.0.1 mocno zmienia pułapki i kusze",
       "url": "https://www.gry-online.pl/newsroom/path-of-exile-2-z-pierwszym-duzym-patchem-po-premierze-10-latka-1/z432816",
       "publishedAt": "2026-12-24T09:51:38+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Sonic Racing czy Mario Kart? Jeż robi co może, ale hydraulik ma pewną przewagę",
-      "url": "https://www.gram.pl/artykul/sonic-racing-czy-mario-kart-jez-zdaje-sie-przegrywac-chociaz-daje-z-siebie-200-procent",
-      "publishedAt": "2026-12-24T09:00:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Spider-Man wraca w Avengers: Secret Wars. Którą wersję Pajączka zobaczymy?",
-      "url": "https://www.gram.pl/news/spider-man-wraca-w-avengers-secret-wars-ktora-wersje-pajaczka-zobaczymy",
-      "publishedAt": "2026-12-24T09:00:00+00:00"
     },
     {
       "source": "ignpl",
@@ -457,12 +487,6 @@
       "publishedAt": "2026-12-23T18:08:54+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
-      "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
-      "publishedAt": "2026-12-23T17:42:30+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Twórcy KOTOR Remake myślą o wskrzeszeniu Mass Effecta. Nie wykluczają zaangażowania weteranów BioWare",
       "url": "https://www.gry-online.pl/newsroom/tworcy-kotor-remake-mysla-o-wskrzeszeniu-mass-effecta-nie-wyklucz/z13280d",
@@ -473,18 +497,6 @@
       "title": "Where Winds Meet: Beyond - Zwiastun zapowiadający z Michelle Yeoh",
       "url": "https://pl.ign.com/where-winds-meet/79235/where-winds-meet-beyond-zwiastun-zapowiadajacy-z-michelle-yeoh",
       "publishedAt": "2026-12-23T17:26:30+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
-      "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
-      "publishedAt": "2026-12-23T17:23:59+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
-      "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
-      "publishedAt": "2026-12-23T17:14:57+00:00"
     },
     {
       "source": "ignpl",
@@ -505,22 +517,10 @@
       "publishedAt": "2026-12-23T16:13:00+00:00"
     },
     {
-      "source": "ignpl",
-      "title": "Gaming bez granic – jak grać poza domem w 2027 roku? Konsole przenośne, cloud gaming i internet mobilny",
-      "url": "https://pl.ign.com/technologia/79220/gaming-bez-granic-jak-grac-poza-domem-w-2027-roku-konsole-przenosne-cloud-gaming-i-internet-mobilny",
-      "publishedAt": "2026-12-23T16:00:43+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "8. gra za darmo na Święta 2026 w Epic Games Store",
       "url": "https://www.gry-online.pl/newsroom/8-gra-za-darmo-na-swieta-2026-w-epic-games-store/ze3280a",
       "publishedAt": "2026-12-23T16:00:14+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
-      "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
-      "publishedAt": "2026-12-23T15:57:53+00:00"
     },
     {
       "source": "cdaction",
