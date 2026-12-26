@@ -1,9 +1,69 @@
 {
   "articles": [
     {
+      "source": "ignpl",
+      "title": "Premiera serialu \"Harry Potter\" zdominowała HBO. Lepiej wypadł tylko finał \"Gry o tron\"",
+      "url": "https://pl.ign.com/harry-potter/79259/serial-harry-potter-zalicza-najlepsza-premiere-hbo-od-finalu-gry-o-tron",
+      "publishedAt": "2026-12-26T20:03:37+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Posiadaczy Nintendo Switch 2 ominęła najlepsza gra 2025 roku. Nadal jest jednak nadzieja",
+      "url": "https://www.gram.pl/news/posiadaczy-nintendo-switch-2-ominela-najlepsza-gra-2025-roku-nadal-jest-jednak-nadzieja",
+      "publishedAt": "2026-12-26T20:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Bloodborne w oprawie rodem z PS2? Ten soulslike porzuca jedną z podstawowych mechanik gatunku",
+      "url": "https://www.gram.pl/news/bloodborne-w-oprawie-rodem-z-ps2-ten-soulslike-porzuca-jedna-z-podstawowych-mechanik-gatunku",
+      "publishedAt": "2026-12-26T19:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "J.K. Rowling oceniła Harry'ego Pottera od HBO! Pisarka nie szczędziła słów",
+      "url": "https://www.ppe.pl/news/437706/j-k-rowling-ocenila-harry-ego-pottera-od-hbo-pisarka-nie-szczedzila-slow.html",
+      "publishedAt": "2026-12-26T19:14:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Valve postanowiło zaszaleć na święta. Gra wywrócona do góry nogami",
+      "url": "https://www.gram.pl/news/valve-postanowilo-zaszalec-na-swieta-gra-wywrocona-do-gory-nogami",
+      "publishedAt": "2026-12-26T19:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Tragedia w świecie Counter-Strike'a. Były zawodnik ENCE zginął w Tajlandii",
+      "url": "https://www.gram.pl/news/tragedia-w-swiecie-counter-strike-a-byly-zawodnik-ence-zginal-w-tajlandii",
+      "publishedAt": "2026-12-26T18:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "GTA 6 to \"Grand Death Auto\". Gracze zarzucają pobłażliwe podejście do \"gry dekady\"",
+      "url": "https://www.ppe.pl/news/437705/gta-6-to-grand-death-auto-gracze-zarzucaja-poblazliwe-podejscie-do-gry-dekady.html",
+      "publishedAt": "2026-12-26T18:13:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "DEBEŚCIAKI 2026: Najlepsza gra strategiczna/symulator",
+      "url": "https://www.ppe.pl/news/437387/debesciaki-2026-najlepsza-gra-strategiczna-symulator.html",
+      "publishedAt": "2026-12-26T18:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "S.T.A.L.K.E.R. 2 może zabrać nas do początków kultowej trylogii. Na taki powrót fani czekali latami",
+      "url": "https://www.gram.pl/news/s-t-a-l-k-e-r-2-moze-zabrac-nas-do-poczatkow-kultowej-trylogii-na-taki-powrot-fani-czekali-latami",
+      "publishedAt": "2026-12-26T18:00:00+00:00"
+    },
+    {
       "source": "ppe",
       "title": "Mafia 2 działa teraz w przeglądarce! Efekt może zaskoczyć graczy - 1080p i 60 FPS",
       "url": "https://www.ppe.pl/news/437703/mafia-2-dziala-teraz-w-przegladarce-efekt-moze-zaskoczyc-graczy-1080p-i-60-fps.html",
+      "publishedAt": "2026-12-26T17:30:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Ubisoft uśmiercił swojego rywala dla Call of Duty. Fani właśnie przywrócili go do życia",
+      "url": "https://www.gram.pl/news/ubisoft-usmiercil-swojego-rywala-dla-call-of-duty-fani-wlasnie-przywrocili-go-do-zycia",
       "publishedAt": "2026-12-26T17:30:00+00:00"
     },
     {
@@ -115,12 +175,6 @@
       "publishedAt": "2026-12-26T14:00:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "Minął już ponad miesiąc od premiery GTA 6. Ile osób zdążyło już przejść grę?",
-      "url": "https://www.gram.pl/news/minal-juz-ponad-miesiac-od-premiery-gta-6-ile-osob-zdazylo-juz-przejsc-gre",
-      "publishedAt": "2026-12-26T14:00:00+00:00"
-    },
-    {
       "source": "ignpl",
       "title": "Nowy album Asteriksa ukaże się w październiku 2027 roku! Pierwsza plansza kryje zagadkę.",
       "url": "https://pl.ign.com/asteriks-i-obeliks/79253/nowy-album-asteriksa-ukaze-sie-w-pazdzierniku-2027-roku-pierwsza-plansza-kryje-zagadke",
@@ -130,12 +184,6 @@
       "source": "ppe",
       "title": "Ktoś zamienił Xbox Series S w handhelda! Gracz zbudował przenośną konsolę do GTA 6",
       "url": "https://www.ppe.pl/news/437699/ktos-zamienil-xbox-series-s-w-handhelda-gracz-zbudowal-przenosna-konsole-do-gta-6.html",
-      "publishedAt": "2026-12-26T13:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Wyczekiwana kontynuacja kultowego akcyjniaka z lat 90. zalicza kolejne opóźnienie. Co dzieje się za kulisami filmu?",
-      "url": "https://www.gram.pl/news/wyczekiwana-kontynuacja-kultowego-filmu-sensacyjnego-zalicza-kolejne-opoznienie-czy-to-poczatek-wiekszych-problemow",
       "publishedAt": "2026-12-26T13:30:00+00:00"
     },
     {
@@ -151,12 +199,6 @@
       "publishedAt": "2026-12-26T13:00:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "Inteligentne okulary Mety zakazane w jednym z krajów UE. Gigantowi grożą milionowe kary",
-      "url": "https://www.gram.pl/news/inteligentne-okulary-mety-zakazane-w-jednym-z-krajow-ue-gigantowi-groza-milionowe-kary",
-      "publishedAt": "2026-12-26T13:00:00+00:00"
-    },
-    {
       "source": "ppe",
       "title": "GTA: San Andreas bez instalowania gry? Teraz można wskoczyć do multiplayera prosto z przeglądarki",
       "url": "https://www.ppe.pl/news/437704/gta-san-andreas-bez-instalowania-gry-teraz-mozna-wskoczyc-do-multiplayera-prosto-z-przegladarki.html",
@@ -169,46 +211,10 @@
       "publishedAt": "2026-12-26T12:30:00+00:00"
     },
     {
-      "source": "gram",
-      "title": "Nowy konsolowy exclusive Xboxa rozczarowuje? Warhounds zaliczyło trudny debiut na Xboxie",
-      "url": "https://www.gram.pl/news/nowy-konsolowy-exclusive-xboxa-rozczarowuje-warhounds-zaliczylo-trudny-debiut-na-xboxie",
-      "publishedAt": "2026-12-26T12:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Kolejna książka legendarnego twórcy fantasy zostanie przeniesiona na wielki ekran",
-      "url": "https://www.gram.pl/news/kolejna-ksiazka-legendarnego-tworcy-fantasy-zostanie-przeniesiona-na-wielki-ekran",
-      "publishedAt": "2026-12-26T12:20:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Zostań twórcą AI slopu i nie daj się eksmitować za brak czynszu. VibeDev Simulator parodiuje branżę gier",
       "url": "https://www.gry-online.pl/newsroom/zostan-tworca-ai-slopu-i-nie-daj-sie-eksmitowac-za-brak-czynszu-v/z03281b",
       "publishedAt": "2026-12-26T12:00:55+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Quiz o najlepszych grach 2026 roku - ile o nich wiesz?",
-      "url": "https://www.ppe.pl/quizy/437546/quiz-o-najlepszych-grach-2026-roku-ile-o-nich-wiesz.html",
-      "publishedAt": "2026-12-26T12:00:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Coś zaczyna się dziać wokół GTA 6. Take-Two wykonało ruch, na który czekali fani FiveM",
-      "url": "https://www.gram.pl/news/cos-zaczyna-sie-dziac-wokol-gta-6-take-two-wykonalo-ruch-na-ktory-czekali-fani-fivem",
-      "publishedAt": "2026-12-26T12:00:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Wiedźmin 4 nie przekreśli waszych decyzji z trójki! CD Projekt RED znalazł rozwiązanie",
-      "url": "https://www.ppe.pl/news/437662/wiedzmin-4-nie-przekresli-waszych-decyzji-z-trojki-cd-projekt-red-znalazl-rozwiazanie.html",
-      "publishedAt": "2026-12-26T11:30:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "DEBEŚCIAKI 2026: Najlepsza gra na VR",
-      "url": "https://www.ppe.pl/news/437385/debesciaki-2026-najlepsza-gra-na-vr.html",
-      "publishedAt": "2026-12-26T11:00:00+00:00"
     },
     {
       "source": "cdaction",
@@ -491,12 +497,6 @@
       "title": "Dlaczego wrogowie w System Shocku 2 mieli dziwne animacje strzelania? To wszystko wina Thiefa",
       "url": "https://cdaction.pl/newsy/dlaczego-wrogowie-w-system-shocku-2-mieli-dziwne-animacje-strzelania-to-wszystko-wina-thiefa/",
       "publishedAt": "2026-12-24T14:45:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Jaka jest najbardziej wyczekiwana gra? Zagłosuj w Plebiscycie IGN Polska na Wiedźmina 4, Heroes 3 Remake, Metro 2039, Cyberpunka 2 lub 10 innych hitów",
-      "url": "https://pl.ign.com/plebiscyt-ign-polska-2026/79238/jaka-jest-najbardziej-wyczekiwana-gra-zaglosuj-w-plebiscycie-ign-polska-na-wiedzmina-4-heroes-3-rema",
-      "publishedAt": "2026-12-24T13:46:27+00:00"
     },
     {
       "source": "cdaction",
