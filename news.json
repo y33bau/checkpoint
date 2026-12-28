@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "source": "ignpl",
+      "title": "Co wydarzy się dalej w serialu \"Harry Potter\"? HBO zapowiada 3. odcinek i nie tylko",
+      "url": "https://pl.ign.com/harry-potter/79262/co-wydarzy-sie-dalej-w-serialu-harry-potter-hbo-zapowiada-3-odcinek-i-nie-tylko",
+      "publishedAt": "2026-12-27T22:20:11+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Granie w gry to strata czasu. Aktor głównej postaci z GTA 6 wywołał szum",
+      "url": "https://www.ppe.pl/news/437802/granie-w-gry-to-strata-czasu-aktor-glownej-postaci-z-gta-6-wywolal-szum.html",
+      "publishedAt": "2026-12-27T20:56:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Tragiczne święta dla fanów tej gry. Nie żyje jeden z graczy",
+      "url": "https://www.ppe.pl/news/437801/tragiczne-swieta-dla-fanow-tej-gry-nie-zyje-jeden-z-graczy.html",
+      "publishedAt": "2026-12-27T20:28:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Producent serii Tekken zapowiada zmiany i nowe projekty Bandai Namco",
+      "url": "https://www.ppe.pl/news/437799/producent-serii-tekken-zapowiada-zmiany-i-nowe-projekty-bandai-namco.html",
+      "publishedAt": "2026-12-27T20:15:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Toshihiro Nagoshi po raz pierwszy pokazał się publicznie po rozwiązaniu Nagoshi Studio",
+      "url": "https://www.ppe.pl/news/437798/toshihiro-nagoshi-po-raz-pierwszy-pokazal-sie-publicznie-po-rozwiazaniu-nagoshi-studio.html",
+      "publishedAt": "2026-12-27T19:44:00+00:00"
+    },
+    {
       "source": "ppe",
       "title": "Najlepsza misja w GTA 6 wybrana. Oto zadania, które rozwalają głowę",
       "url": "https://www.ppe.pl/news/437800/najlepsza-misja-w-gta-6-wybrana-oto-ktore-zadania-rozwalaja-glowe.html",
@@ -121,40 +151,16 @@
       "publishedAt": "2026-12-27T15:00:00+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Nieoficjalny projekt multiplayer do GTA 6 zaskoczy. Twórcy chwalą się efektami prac!",
-      "url": "https://www.ppe.pl/news/437787/nieoficjalny-projekt-multiplayer-do-gta-6-zaskoczy-tworcy-chwala-sie-efektami-prac.html",
-      "publishedAt": "2026-12-27T14:45:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "Dieta pudełkowa - Sony kończy z płytami, ale mi już od dawna brakuje czegoś więcej",
       "url": "https://www.gry-online.pl/opinie/dieta-pudelkowa-sony-konczy-z-plytami-ale-mi-juz-od-dawna-brakuje/z649fc",
       "publishedAt": "2026-12-27T14:44:00+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Twórcy Uncharted szykują coś nietypowego. To nie będzie kolejny zwykły shooter",
-      "url": "https://www.ppe.pl/news/437724/tworcy-uncharted-szykuja-cos-nietypowego-to-nie-bedzie-kolejny-zwykly-shooter.html",
-      "publishedAt": "2026-12-27T14:30:00+00:00"
-    },
-    {
       "source": "gram",
       "title": "Kultowa i kontrowersyjna gra nie umiera. Po 23 latach dostanie nowe życie, a na Steamie kosztuje grosze",
       "url": "https://www.gram.pl/news/kultowa-i-kontrowersyjna-gra-nie-umiera-po-23-latach-dostanie-nowe-zycie-a-na-steamie-kosztuje-grosze",
       "publishedAt": "2026-12-27T14:30:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Jason z GTA 6 to nudziarz? Gracze bronią \"najnormalniejszego\" bohatera serii",
-      "url": "https://www.ppe.pl/news/437786/jason-z-gta-6-to-nudziarz-gracze-bronia-najnormalniejszego-bohatera-serii.html",
-      "publishedAt": "2026-12-27T14:16:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Wszystko zaczęło się dwadzieścia lat temu",
-      "url": "https://www.ppe.pl/publicystyka/437784/wszystko-zaczelo-sie-dwadziescia-lat-temu.html",
-      "publishedAt": "2026-12-27T14:00:00+00:00"
     },
     {
       "source": "gram",
@@ -449,12 +455,6 @@
       "title": "Twórcy Fable zadbali o graczy, którzy topili Simów w basenie. Gra pozwoli im być siewcami chaosu",
       "url": "https://cdaction.pl/newsy/tworcy-fable-zadbali-o-graczy-ktorzy-topili-simow-w-basenie-gra-pozwoli-im-byc-siewcami-chaosu/",
       "publishedAt": "2026-12-25T09:35:33+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Harry Potter znowu tu jest. Magiczny serial HBO właśnie zadebiutował",
-      "url": "https://pl.ign.com/harry-potter/79243/harry-potter-znowu-tu-jest-magiczny-serial-hbo-wlasnie-zadebiutowal",
-      "publishedAt": "2026-12-25T08:36:47+00:00"
     },
     {
       "source": "pcgamer",
