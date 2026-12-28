@@ -1,58 +1,286 @@
 {
   "articles": [
     {
+      "source": "cdaction",
+      "title": "Padł największy piracki port GTA 6 na PC. Działania Rockstara dały szybki efekt",
+      "url": "https://cdaction.pl/newsy/padl-najwiekszy-piracki-port-gta-6-na-pc-dzialania-rockstara-daly-szybki-efekt/",
+      "publishedAt": "2026-12-28T11:15:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Pendrive 64 GB do 50 zł. SanDisk Ultra Slider USB-C czy ADATA UV240?",
+      "url": "https://www.gry-online.pl/newsroom/pendrive-64-gb-do-50-zl-sandisk-ultra-slider-usb-c-czy-adata-uv24/z732828",
+      "publishedAt": "2026-12-28T11:08:52+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Kolejna wpadka PlayStation w mediach społecznościowych! Sony zachęca do wyrzucania pudełek po PS5, a gracze wytykają im regulamin zwrotów i koniec fizycznych płyt",
+      "url": "https://pl.ign.com/playstation-5-5/79264/kolejna-wpadka-playstation-w-mediach-spolecznosciowych-sony-zacheca-do-wyrzucania-pudelek-po-ps5-a-g",
+      "publishedAt": "2026-12-28T11:01:30+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Na Skrzydłach: wersja kieszonkowa - recenzja. Skondensowana zabawa",
+      "url": "https://www.gram.pl/artykul/na-skrzydlach-wersja-kieszonkowa-recenzja-skondensowana-zabawa",
+      "publishedAt": "2026-12-28T11:00:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Nie będzie drugiej Opowieści wigilijnej. Zmiana planów",
+      "url": "https://www.gram.pl/news/nie-bedzie-drugiej-opowiesci-wigilijnej-zmiana-planow",
+      "publishedAt": "2026-12-28T11:00:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "10 modów do Gothica, na które najbardziej czekam i dlaczego",
+      "url": "https://cdaction.pl/newsy/10-modow-do-gothica-na-ktore-najbardziej-czekam-i-dlaczego/",
+      "publishedAt": "2026-12-28T11:00:00+00:00"
+    },
+    {
+      "source": "eurogamer",
+      "title": "Kingdom Hearts 4 will finish development and launch in 2027, says co-director",
+      "url": "https://www.eurogamer.net/kingdom-hearts-4-2027-gold-master-yasue",
+      "publishedAt": "2026-12-28T10:59:30+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Wuj Vernon z serialu Harry Potter sam wykonał szalony popis kaskaderski! Daniel Rigby i Bel Powley opowiadają o ludzkim obliczu Dursleyów w produkcji HBO",
+      "url": "https://pl.ign.com/harry-potter-1/79265/wuj-vernon-z-serialu-harry-potter-sam-wykonal-szalony-popis-kaskaderski-daniel-rigby-i-bel-powley-op",
+      "publishedAt": "2026-12-28T10:57:03+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Kolejna krytyka GTA 6. To dlatego wielu graczy nie dałoby tej grze 10/10?",
+      "url": "https://www.ppe.pl/news/437832/kolejna-krytyka-gta-6-to-dlatego-wielu-graczy-nie-daloby-tej-grze-10-10.html",
+      "publishedAt": "2026-12-28T10:57:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Final Fantasy VII Revelation rozwiąże zagadkę z zakończenia oryginalnego hitu Square Enix",
+      "url": "https://www.gry-online.pl/newsroom/final-fantasy-vii-revelation-rozwiaze-zagadke-z-zakonczenia-orygi/z832829",
+      "publishedAt": "2026-12-28T10:50:32+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Call of Duty traci koronę? Modern Warfare 4 mimo świetnych recenzji poza podium sprzedaży – analitycy i twórcy wyjaśniają, co dzieje się z gigantem",
+      "url": "https://pl.ign.com/call-of-duty-modern-warfare-4/79266/call-of-duty-traci-korone-modern-warfare-4-mimo-swietnych-recenzji-poza-podium-sprzedazy-analitycy-i",
+      "publishedAt": "2026-12-28T10:49:45+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "PlayStation z kolejnym dramatycznym ruchem. Fani PS5 są zachęcani do \"tracenia gwarancji\"",
+      "url": "https://www.ppe.pl/news/437831/playstation-z-kolejnym-dramatycznym-ruchem-fani-ps5-sa-zachecani-do-tracenia-gwarancji.html",
+      "publishedAt": "2026-12-28T10:37:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Twórca najbardziej szokującego filmu w historii kina został brutalnie zamordowany. Po 51 latach śledztwo zostaje wznowione",
+      "url": "https://www.gram.pl/news/tworca-najbardziej-szokujacego-filmu-w-historii-kina-zostal-brutalnie-zamordowany-po-51-latach-sledztwo-zostaje-wznowione",
+      "publishedAt": "2026-12-28T10:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Kingdom Come Deliverance 3 bez twórcy marki to NAJLEPSZA decyzja? Gracze krytykują twórcę",
+      "url": "https://www.ppe.pl/news/437830/kingdom-come-deliverance-3-bez-tworcy-marki-to-najlepsza-decyzja-gracze-krytykuja-tworce.html",
+      "publishedAt": "2026-12-28T10:19:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Mieszkańcy Warszawy nie chcą ulicy Geralta z Rivii i szykują petycję. „Kto tym ludziom zapłaci za poświęcony czas?”",
+      "url": "https://cdaction.pl/newsy/mieszkancy-warszawy-nie-chca-ulicy-geralta-z-rivii-i-szykuja-petycje-kto-tym-ludziom-zaplaci-za-poswiecony-czas/",
+      "publishedAt": "2026-12-28T10:15:00+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Ever Fables to nowe mroczne fantasy, które zmierza na PC i konsole",
+      "url": "https://pl.ign.com/pc/79263/ever-fables-to-nowe-mroczne-fantasy-ktore-zmierza-na-pc-i-konsole",
+      "publishedAt": "2026-12-28T10:14:44+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Spiesz się póki jest! Death Stranding 2 w pudełku na PS5 za 119 zł zamiast 319 zł",
+      "url": "https://www.ppe.pl/promocje/gry/promocje/437841/spiesz-sie-poki-jest-death-stranding-2-w-pudelku-na-ps5-za-119-zl-zamiast-319-zl.html",
+      "publishedAt": "2026-12-28T10:00:11+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Intergalactic może ukazać się pod koniec 2027 roku. Naughty Dog dopracowuje już grę",
+      "url": "https://www.gram.pl/news/intergalactic-moze-ukazac-sie-pod-koniec-2027-roku-naughty-dog-dopracowuje-juz-gre",
+      "publishedAt": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Świat Dragon Age narodził się dzięki mapom rysowanym na serwetkach. Twórca uniwersum wspominał, że lore przeszło wiele zmian",
+      "url": "https://www.gry-online.pl/newsroom/swiat-dragon-age-narodzil-sie-dzieki-mapom-rysowanym-na-serwetkac/z4327b6",
+      "publishedAt": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "source": "rps",
+      "title": "The fourth RPS Christmas Cracker 2026",
+      "url": "https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026",
+      "publishedAt": "2026-12-28T10:00:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Avengers Doomsday z OGROMNYM spadkiem w okresie świątecznym. Konkurencja nie śpi!",
+      "url": "https://www.ppe.pl/news/437829/avengers-doomsday-z-ogromnym-spadkiem-w-okresie-swiatecznym-konkurencja-nie-spi.html",
+      "publishedAt": "2026-12-28T09:59:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Noworoczna wyprzedaż na gry na PS5 i NS2. Złap ostatnie okazje w 2026 roku",
+      "url": "https://www.ppe.pl/promocje/gry/promocje/437840/noworoczna-wyprzedaz-na-gry-na-ps5-i-ns2-zlap-ostatnie-okazje-w-2026-roku.html",
+      "publishedAt": "2026-12-28T09:56:19+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "„Kompletna katastrofa”. Tak Boiling Steam podsumowuje rok Steam Decka, którego sprzedaż spadła według szacunków o 76%",
+      "url": "https://www.gry-online.pl/newsroom/kompletna-katastrofa-tak-boiling-steam-podsumowuje-rok-steam-deck/z632827",
+      "publishedAt": "2026-12-28T09:47:11+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Nowości na Steam. To ostatnie premiery 2026 roku",
+      "url": "https://www.gry-online.pl/newsroom/nowosci-na-steam-to-ostatnie-premiery-2026-roku/z532826",
+      "publishedAt": "2026-12-28T09:43:44+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Wypróbuj, czy ta gra Sony naprawdę jest tak zła. Lost Soul Aside na PS5 w pudełku za 39,99 zł",
+      "url": "https://www.ppe.pl/promocje/gry/promocje/426477/wyprobuj-czy-ta-gra-sony-naprawde-jest-tak-zla-lost-soul-aside-na-ps5-w-pudelku-za-47-99-zl.html",
+      "publishedAt": "2026-12-28T09:40:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Totalnie topowy smartwatch-zegarek Huawei Watch GT 6 Pro od 932 zł. Bateria na 21 dni",
+      "url": "https://www.ppe.pl/promocje/tech/technologie-1/437839/totalnie-topowy-smartwatch-zegarek-huawei-watch-gt-6-pro-od-932-zl-bateria-na-21-dni.html",
+      "publishedAt": "2026-12-28T09:38:39+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Takiej przyszłości boją się gracze. PlayStation Portal nie działa",
+      "url": "https://www.ppe.pl/news/437828/takiej-przyszlosci-boja-sie-gracze-playstation-portal-nie-dziala.html",
+      "publishedAt": "2026-12-28T09:38:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Dwie ładowarki w cenie jednej - INIU 30W z kablami 1,5 metra za 62 zł (31 zł za sztukę)",
+      "url": "https://www.ppe.pl/promocje/tech/technologie-1/437838/dwie-ladowarki-w-cenie-jednej-iniu-30w-z-kablami-1-5-metra-za-62-zl-31-zl-za-sztuke.html",
+      "publishedAt": "2026-12-28T09:35:53+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Najtańszy soundbar w historii? Metronic z 180W, pilotem, montażem na ścianie za 170 zł",
+      "url": "https://www.ppe.pl/promocje/tech/technologie-1/437836/najtanszy-soundbar-w-historii-metronic-z-180w-pilotem-montazem-na-scianie-za-170-zl.html",
+      "publishedAt": "2026-12-28T09:31:49+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Ratownicy medyczni żądają od Rockstara objęcia ochroną szpitali w GTA 6. „Chodzi tu o odpowiedzialność firm i szacunek do pracowników systemu ochrony zdrowia”",
+      "url": "https://cdaction.pl/newsy/ratownicy-medyczni-zadaja-od-rockstara-objecia-ochrona-szpitali-w-gta-6-chodzi-tu-o-odpowiedzialnosc-firm-i-szacunek-do-pracownikow-systemu-ochrony-zdrowia/",
+      "publishedAt": "2026-12-28T09:30:59+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Polski hit akcji wraca na Netflix. Mamy zwiastun 2. sezonu popularnego serialu",
+      "url": "https://www.gram.pl/news/polski-hit-akcji-wraca-na-netflix-mamy-zwiastun-2-sezonu-popularnego-serialu",
+      "publishedAt": "2026-12-28T09:30:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Najlepszy moment na zakup biurka z elektryczną regulacją - szerokie modele od 349 zł zamiast 799 zł",
+      "url": "https://www.ppe.pl/promocje/tech/technologie-1/437835/najlepszy-moment-na-zakup-biurka-z-elektryczna-regulacja-szerokie-modele-od-349-zl-zamiast-799-zl.html",
+      "publishedAt": "2026-12-28T09:29:42+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Nowa gra Naughty Dog może ukazać się w ciągu roku. Nowe plotki o Intergalactic: The Heretic Prophet",
+      "url": "https://www.gry-online.pl/newsroom/nowa-gra-naughty-dog-moze-ukazac-sie-w-ciagu-roku-nowe-plotki-o-i/z432825",
+      "publishedAt": "2026-12-28T09:20:01+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Final Fantasy VII Rebirth na RTX 5090 i nowymi technologiami Nvidia zawstydza nawet GTA 6",
+      "url": "https://www.ppe.pl/news/437827/final-fantasy-vii-rebirth-na-rtx-5090-i-nowymi-technologiami-nvidia-zawstydza-nawet-gta-6.html",
+      "publishedAt": "2026-12-28T09:15:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Jeden z najlepszych filmów wszech czasów: zdobył 2 Oscary, zapoczątkował karierę ikony Hollywood i był kontynuowany 19 lat później",
+      "url": "https://www.gry-online.pl/newsroom/jeden-z-najlepszych-filmow-wszech-czasow-zdobyl-2-oscary-zapoczat/z0327b2",
+      "publishedAt": "2026-12-28T09:15:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Szybko poszło. Nowa gra na NS2 - Strażnicy Galaktyki - już za 138 zł zamiast 169 zł",
+      "url": "https://www.ppe.pl/promocje/gry/promocje/437837/szybko-poszlo-nowa-gra-na-ns2-straznicy-galaktyki-juz-za-138-zl-zamiast-169-zl.html",
+      "publishedAt": "2026-12-28T09:14:00+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "Gracze WoW: Forever wracają do znanego miejsca po złoto. Inne metody straciły na opłacalności",
+      "url": "https://www.gram.pl/news/gracze-wow-forever-wracaja-do-znanego-miejsca-po-zloto-inne-metody-stracily-na-oplacalnosci",
+      "publishedAt": "2026-12-28T09:00:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Pokolenie Z zamiast nowych smartfonów wybiera telefony rodem z lat 2000; powody są dwa",
+      "url": "https://www.gry-online.pl/newsroom/pokolenie-z-zamiast-nowych-smartfonow-wybieraja-telefony-rodem-z/ze32702",
+      "publishedAt": "2026-12-28T09:00:00+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Sony może trenować AI na danych graczy PlayStation. Nowe zasady działają od września, ale maile ruszyły dopiero w Wigilię",
+      "url": "https://www.gry-online.pl/newsroom/sony-moze-trenowac-ai-na-danych-graczy-playstation-nowe-zasady-dz/z232823",
+      "publishedAt": "2026-12-28T08:44:09+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Rockstar Games ma paranoję na każdym punkcie. Aktor z GTA 6 zdradza tajemnicę studia",
+      "url": "https://www.ppe.pl/news/437826/rockstar-games-ma-paranoje-na-kazdym-punkcie-aktor-z-gta-6-zdradza-tajemnice-studia.html",
+      "publishedAt": "2026-12-28T08:43:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Serialowy „Harry Potter” udźwignął presję? Młoda obsada błyszczy, ale całość porównywana jest do drogiego cosplayu",
+      "url": "https://cdaction.pl/kultura/serialowy-harry-potter-udzwignal-presje-mloda-obsada-blyszczy-ale-calosc-porownywana-jest-do-drogiego-cosplayu/",
+      "publishedAt": "2026-12-28T08:40:34+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "35 tysięcy gier i słabnące zainteresowanie graczy. Oto efekt „rewolucji AI” w 2026 roku",
+      "url": "https://www.gry-online.pl/newsroom/35-tysiecy-gier-i-slabnace-zainteresowanie-graczy-oto-efekt-rewol/z132822",
+      "publishedAt": "2026-12-28T08:16:06+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Ponad 6 miliardów złotych. Avengers: Doomsday nieprzerwanie doominuje światowe kina",
+      "url": "https://pl.ign.com/marvel/79261/ponad-6-miliardow-zlotych-avengers-doomsday-nieprzerwanie-doominuje-swiatowe-kina",
+      "publishedAt": "2026-12-28T08:08:21+00:00"
+    },
+    {
+      "source": "gram",
+      "title": "GTA 6 to strata czasu? Tak uważa jeden z aktorów znajdujących się w grze",
+      "url": "https://www.gram.pl/news/gta-6-to-strata-czasu-tak-uwaza-jeden-z-aktorow-znajdujacych-sie-w-grze",
+      "publishedAt": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "source": "cdaction",
+      "title": "Nowe przecieki w sprawie premiery Intergalactic: The Heretic Prophet. Nowa gra twórców The Last of Us może być bliżej, niż myśleliśmy",
+      "url": "https://cdaction.pl/newsy/nowe-przecieki-w-sprawie-premiery-intergalactic-the-heretic-prophet-nowa-gra-tworcow-the-last-of-us-moze-byc-blizej-niz-myslelismy/",
+      "publishedAt": "2026-12-28T07:37:55+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "16 dni dzieli nas od premiery jednego z najbardziej obiecujących seriali kryminalnych 2027 roku. Thriller Prime Video z Charliem Hunnamem i Emilią Clarke będzie hitem",
+      "url": "https://www.gry-online.pl/newsroom/16-dni-dzieli-nas-od-premiery-jednego-z-najbardziej-obiecujacych/z0326c2",
+      "publishedAt": "2026-12-28T04:50:00+00:00"
+    },
+    {
       "source": "ignpl",
       "title": "Co wydarzy się dalej w serialu \"Harry Potter\"? HBO zapowiada 3. odcinek i nie tylko",
       "url": "https://pl.ign.com/harry-potter/79262/co-wydarzy-sie-dalej-w-serialu-harry-potter-hbo-zapowiada-3-odcinek-i-nie-tylko",
       "publishedAt": "2026-12-27T22:20:11+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Granie w gry to strata czasu. Aktor głównej postaci z GTA 6 wywołał szum",
-      "url": "https://www.ppe.pl/news/437802/granie-w-gry-to-strata-czasu-aktor-glownej-postaci-z-gta-6-wywolal-szum.html",
-      "publishedAt": "2026-12-27T20:56:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Tragiczne święta dla fanów tej gry. Nie żyje jeden z graczy",
-      "url": "https://www.ppe.pl/news/437801/tragiczne-swieta-dla-fanow-tej-gry-nie-zyje-jeden-z-graczy.html",
-      "publishedAt": "2026-12-27T20:28:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Producent serii Tekken zapowiada zmiany i nowe projekty Bandai Namco",
-      "url": "https://www.ppe.pl/news/437799/producent-serii-tekken-zapowiada-zmiany-i-nowe-projekty-bandai-namco.html",
-      "publishedAt": "2026-12-27T20:15:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Toshihiro Nagoshi po raz pierwszy pokazał się publicznie po rozwiązaniu Nagoshi Studio",
-      "url": "https://www.ppe.pl/news/437798/toshihiro-nagoshi-po-raz-pierwszy-pokazal-sie-publicznie-po-rozwiazaniu-nagoshi-studio.html",
-      "publishedAt": "2026-12-27T19:44:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Najlepsza misja w GTA 6 wybrana. Oto zadania, które rozwalają głowę",
-      "url": "https://www.ppe.pl/news/437800/najlepsza-misja-w-gta-6-wybrana-oto-ktore-zadania-rozwalaja-glowe.html",
-      "publishedAt": "2026-12-27T19:13:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Zemsta (2026) - recenzja filmu [Netflix]. Świetny duet w za ciasnym kostiumie",
-      "url": "https://www.ppe.pl/recenzje/437778/zemsta-2026-recenzja-filmu-netflix-swietny-duet-w-za-ciasnym-kostiumie.html",
-      "publishedAt": "2026-12-27T19:00:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "PlayStation z PRZEMOCARNĄ końcówką 2027 roku. Potwierdzono najważniejszą premierę Sony tej generacji?",
-      "url": "https://www.ppe.pl/news/437796/playstation-z-przemocarna-koncowka-2027-roku-potwierdzono-najwazniejsza-premiere-sony-tej-generacji.html",
-      "publishedAt": "2026-12-27T18:43:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Escape from Tarkov zmienia zasady przetrwania! Nowy sezon już wystartował",
-      "url": "https://www.ppe.pl/news/437725/escape-from-tarkov-zmienia-zasady-przetrwania-nowy-sezon-juz-wystartowal.html",
-      "publishedAt": "2026-12-27T18:30:00+00:00"
     },
     {
       "source": "gram",
@@ -61,40 +289,10 @@
       "publishedAt": "2026-12-27T18:00:00+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Marvel's Black Cat nowym exem Sony na PS6? Aktorka mówi o potencjalnej grze",
-      "url": "https://www.ppe.pl/news/437795/marvel-s-black-cat-nowym-exem-sony-na-ps6-aktorka-mowi-o-potencjalnej-grze.html",
-      "publishedAt": "2026-12-27T17:42:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Final Fantasy 7 Revelation wyjaśni zagadkę sprzed niemal 30 lat. Square Enix nie zostawi jej bez odpowiedzi",
-      "url": "https://www.ppe.pl/news/437722/final-fantasy-7-revelation-wyjasni-zagadke-sprzed-niemal-30-lat-square-enix-nie-zostawi-jej-bez-odpowiedzi.html",
-      "publishedAt": "2026-12-27T17:30:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Xenoblade Chronicles 3 - recenzja gry w wersji na Nintendo Switcha 2. Czy warto wrócić?",
-      "url": "https://www.ppe.pl/recenzje/437396/xenoblade-chronicles-3-recenzja-gry-w-wersji-na-nintendo-switcha-2-czy-warto-wrocic.html",
-      "publishedAt": "2026-12-27T17:00:00+00:00"
-    },
-    {
       "source": "gram",
       "title": "Jurassic Park: Survival musi „powalić ludzi na kolana”. To dlatego gra powstaje tak długo",
       "url": "https://www.gram.pl/news/jurassic-park-survival-musi-powalic-ludzi-na-kolana-to-dlatego-gra-powstaje-tak-dlugo",
       "publishedAt": "2026-12-27T17:00:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Świąteczny box office: Jumanji z mocnym otwarciem, ale Avengers: Doomsday wciąż na szczycie",
-      "url": "https://www.ppe.pl/news/437789/swiateczny-box-office-jumanji-z-mocnym-otwarciem-ale-avengers-doomsday-wciaz-na-szczycie.html",
-      "publishedAt": "2026-12-27T16:44:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Sony traci kolejną grę! HIT od Naughty Dog trafił na PC w doskonałej jakości",
-      "url": "https://www.ppe.pl/news/437730/sony-traci-kolejna-gre-hit-od-naughty-dog-trafil-na-pc-w-doskonalej-jakosci.html",
-      "publishedAt": "2026-12-27T16:30:00+00:00"
     },
     {
       "source": "gram",
@@ -127,18 +325,6 @@
       "publishedAt": "2026-12-27T16:00:00+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Niebieskooki samuraj powróci już niedługo. Znamy datę premiery 2. sezonu",
-      "url": "https://www.ppe.pl/news/437788/niebieskooki-samuraj-powroci-juz-niedlugo-znamy-date-premiery-2-sezonu.html",
-      "publishedAt": "2026-12-27T15:46:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Nintendo radzi sobie lepiej od Sony i Microsoftu. Zarabia jak Disney, a Switch 2 przejmuje gry AAA",
-      "url": "https://www.ppe.pl/news/437723/nintendo-radzi-sobie-lepiej-od-sony-i-microsoftu-zarabia-jak-disney-a-switch-2-przejmuje-gry-aaa.html",
-      "publishedAt": "2026-12-27T15:30:00+00:00"
-    },
-    {
       "source": "gram",
       "title": "Dlaczego gry Capcomu są tak dobre? Producent wskazał zaskakujący sekret sukcesu",
       "url": "https://www.gram.pl/news/dlaczego-gry-capcomu-sa-tak-dobre-producent-wskazal-zaskakujacy-sekret-sukcesu",
@@ -161,48 +347,6 @@
       "title": "Kultowa i kontrowersyjna gra nie umiera. Po 23 latach dostanie nowe życie, a na Steamie kosztuje grosze",
       "url": "https://www.gram.pl/news/kultowa-i-kontrowersyjna-gra-nie-umiera-po-23-latach-dostanie-nowe-zycie-a-na-steamie-kosztuje-grosze",
       "publishedAt": "2026-12-27T14:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Zakończenie Final Fantasy VII Revelation wyjaśni „jedną tajemnicę” z oryginału",
-      "url": "https://www.gram.pl/news/zakonczenie-final-fantasy-vii-revelation-wyjasni-jedna-tajemnice-z-oryginalu",
-      "publishedAt": "2026-12-27T14:00:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "70 lat temu dano nam najlepszy film z uniwersum Godzilli, bez Godzilli. To monstrum dokonało jednak innego przełomu w kultowej serii science fiction",
-      "url": "https://www.gram.pl/news/70-lat-temu-powstal-najlepszy-film-z-uniwersum-godzilli-w-ktorym-nie-pojawia-sie-godzilla-to-monstrum-dokonalo-przelomu-w-kultowej-serii-science-fiction",
-      "publishedAt": "2026-12-27T13:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Harry Potter już od pierwszych odcinków podrzuca widzom wskazówkę do rozwiązania najważniejszej tajemnicy",
-      "url": "https://www.gram.pl/news/harry-potter-juz-od-pierwszych-odcinkow-podrzuca-widzom-wskazowke-do-rozwiazania-najwazniejszej-tajemnicy",
-      "publishedAt": "2026-12-27T13:00:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "Po Spider-Manie i Wolverinie pora na kolejną postać Marvela? Aktorka ma swojego kandydata",
-      "url": "https://www.gram.pl/news/po-spider-manie-i-wolverinie-pora-na-kolejna-postac-marvela-aktorka-ma-swojego-kandydata",
-      "publishedAt": "2026-12-27T12:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "W tego Fallouta mieliśmy nigdy nie zagrać. Teraz dostał ogromną aktualizację",
-      "url": "https://www.gram.pl/news/w-tego-fallouta-mielismy-nigdy-nie-zagrac-teraz-dostal-ogromna-aktualizacje",
-      "publishedAt": "2026-12-27T12:00:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "32 lata temu kultowy potwór kina science fiction zmierzył się z najbardziej nietypowym przeciwnikiem. W 2027 dostaniemy jego powrót",
-      "url": "https://www.gram.pl/news/32-lata-temu-kultowy-potwor-kina-science-fiction-zmierzyl-sie-z-najbardziej-nietypowym-przeciwnikiem-w-2027-dostaniemy-jego-powrot",
-      "publishedAt": "2026-12-27T11:30:00+00:00"
-    },
-    {
-      "source": "gram",
-      "title": "PlayStation 6 wcale nie musi kosztować fortuny. Sony może pójść w ślady Nintendo",
-      "url": "https://www.gram.pl/news/playstation-6-wcale-nie-musi-kosztowac-fortuny-sony-moze-pojsc-w-slady-nintendo",
-      "publishedAt": "2026-12-27T11:00:00+00:00"
     },
     {
       "source": "rps",
@@ -229,18 +373,6 @@
       "publishedAt": "2026-12-27T08:22:24+00:00"
     },
     {
-      "source": "gryonline",
-      "title": "Kryminalny hit Netflixa z ponad 38 mln wyświetleń dziś wraca z kontynuacją. 6 nowych odcinków skandynawskiego thrillera jest już dostępnych na maraton",
-      "url": "https://www.gry-online.pl/newsroom/hitowe-morderstwa-w-are-wracaja-dzis-z-2-sezonem-wszystkie-odcink/zc32520",
-      "publishedAt": "2026-12-27T08:00:00+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "21 lat temu pozwoliła mi zatrzeć ślady morderstwa, a potem kazała prowadzić śledztwo. Fahrenheit wciąż ma genialny początek",
-      "url": "https://www.gry-online.pl/newsroom/21-lat-temu-pozwolila-mi-zatrzec-slady-morderstwa-a-potem-kazala/z33281e",
-      "publishedAt": "2026-12-27T07:00:00+00:00"
-    },
-    {
       "source": "ignpl",
       "title": "Premiera serialu \"Harry Potter\" zdominowała HBO. Lepiej wypadł tylko finał \"Gry o tron\"",
       "url": "https://pl.ign.com/harry-potter/79259/serial-harry-potter-zalicza-najlepsza-premiere-hbo-od-finalu-gry-o-tron",
@@ -251,12 +383,6 @@
       "title": "Black Clover otrzyma kolejny sezon. Zbliża się koniec głośnego anime",
       "url": "https://pl.ign.com/anime/79258/black-clover-otrzyma-kolejny-sezon-zbliza-sie-koniec-glosnego-anime",
       "publishedAt": "2026-12-26T16:50:48+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "11. gra za darmo na Święta 2026 w Epic Games Store",
-      "url": "https://www.gry-online.pl/newsroom/11-gra-za-darmo-na-swieta-2026-w-epic-games-store/z23281d",
-      "publishedAt": "2026-12-26T16:00:15+00:00"
     },
     {
       "source": "ignpl",
@@ -271,12 +397,6 @@
       "publishedAt": "2026-12-26T13:34:14+00:00"
     },
     {
-      "source": "gryonline",
-      "title": "Zostań twórcą AI slopu i nie daj się eksmitować za brak czynszu. VibeDev Simulator parodiuje branżę gier",
-      "url": "https://www.gry-online.pl/newsroom/zostan-tworca-ai-slopu-i-nie-daj-sie-eksmitowac-za-brak-czynszu-v/z03281b",
-      "publishedAt": "2026-12-26T12:00:55+00:00"
-    },
-    {
       "source": "cdaction",
       "title": "Zagrałem w multiplayer Systemic War. To obiecujący RTS, ale Jacek Bartosiak powinien znerfić rzeczywistość",
       "url": "https://cdaction.pl/juz-gralismy/zagralem-w-multiplayer-systemic-war-to-obiecujacy-rts-ale-jacek-bartosiak-powinien-znerfic-rzeczywistosc/",
@@ -289,46 +409,16 @@
       "publishedAt": "2026-12-26T10:00:00+00:00"
     },
     {
-      "source": "gryonline",
-      "title": "Podwójne małżeństwo w Fable 4 może Cię zrujnować. Twórcy ujawniają, jak działają zdrady i rozwody",
-      "url": "https://www.gry-online.pl/newsroom/podwojne-malzenstwo-w-fable-4-moze-cie-zrujnowac-tworcy-ujawniaja/zf3281a",
-      "publishedAt": "2026-12-26T09:43:23+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Z Netflixa niedługo zniknie jedno z najlepszych isekai. Zostało kilka dni na obejrzenie 12 odcinków",
-      "url": "https://www.gry-online.pl/newsroom/z-netflixa-niedlugo-zniknie-jedno-z-najlepszych-isekai-zostalo-ki/z732549",
-      "publishedAt": "2026-12-26T09:32:00+00:00"
-    },
-    {
       "source": "ignpl",
       "title": "Ciepło przyjęty romans anime doczeka się 2. sezonu w 2027 roku",
       "url": "https://pl.ign.com/anime/79256/cieplo-przyjety-romans-anime-doczeka-sie-2-sezonu-w-2027-roku",
       "publishedAt": "2026-12-26T09:17:44+00:00"
     },
     {
-      "source": "gryonline",
-      "title": "To, co brzmi jak science fiction z powieści „Diuna”, faktycznie opracowują niemieccy naukowcy: łazik, który „pływa” po piasku",
-      "url": "https://www.gry-online.pl/newsroom/to-co-brzmi-jak-science-fiction-z-powiesci-diuna-faktycznie-oprac/z03263b",
-      "publishedAt": "2026-12-26T09:00:00+00:00"
-    },
-    {
       "source": "ignpl",
       "title": "J.K. Rowling skomentowała casting Snape'a w serialu \"Harry Potter\"",
       "url": "https://pl.ign.com/harry-potter/79255/jk-rowling-skomentowala-casting-snapea-w-serialu-harry-potter",
       "publishedAt": "2026-12-26T08:42:05+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Miał być okropny, a i tak rozszedł się w setkach tysięcy kopii. Fenomen gry Maluch Racer z 2003 roku",
-      "url": "https://www.gry-online.pl/newsroom/mial-byc-okropny-a-i-tak-rozszedl-sie-w-setkach-tysiecy-kopii-fen/zf32811",
-      "publishedAt": "2026-12-26T07:00:00+00:00"
-    },
-    {
-      "source": "gryonline",
-      "title": "Za 6 dni obejrzysz na Netflix największy kinowy hit 2026 roku. To widowisko z 2,3 mld w box office",
-      "url": "https://www.gry-online.pl/newsroom/za-6-dni-obejrzysz-na-netflix-na-netflix-spider-man-calkiem-nowy/z0325e1",
-      "publishedAt": "2026-12-26T04:50:00+00:00"
     },
     {
       "source": "ignpl",
@@ -361,12 +451,6 @@
       "publishedAt": "2026-12-25T16:43:01+00:00"
     },
     {
-      "source": "gryonline",
-      "title": "10. gra za darmo na Święta 2026 w Epic Games Store",
-      "url": "https://www.gry-online.pl/newsroom/10-gra-za-darmo-na-swieta-2026-w-epic-games-store/z732819",
-      "publishedAt": "2026-12-25T16:02:01+00:00"
-    },
-    {
       "source": "pcgamer",
       "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
       "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
@@ -397,34 +481,10 @@
       "publishedAt": "2026-12-25T14:00:00+00:00"
     },
     {
-      "source": "ignpl",
-      "title": "Frieren, Jujutsu Kaisen, Cyberpunk: Edgerunners 2 czy niespodziewany czarny koń? Ruszyło głosowanie na Anime Roku 2026 w Plebiscycie IGN Polska",
-      "url": "https://pl.ign.com/plebiscyt-ign-polska-2026/79248/frieren-jujutsu-kaisen-cyberpunk-edgerunners-2-czy-niespodziewany-czarny-kon-ruszylo-glosowanie-na-a",
-      "publishedAt": "2026-12-25T13:24:45+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Ten survival z otwartym światem ma datę premiery. Czym jest Zeverland?",
-      "url": "https://pl.ign.com/pc/79251/ten-survival-z-otwartym-swiatem-ma-date-premiery-czym-jest-zeverland",
-      "publishedAt": "2026-12-25T13:05:14+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Która gra była najlepiej rozwijana w 2026 roku? Wybierz zwycięzcę w Plebiscycie IGN Polska: Wiedźmin 3, ARC Raiders, No Man's Sky, Marvel Rivals i 3 inne tytuły",
-      "url": "https://pl.ign.com/plebiscyt-ign-polska-2026/79241/ktora-gra-byla-najlepiej-rozwijana-w-2026-roku-wybierz-zwyciezce-w-plebiscycie-ign-polska-wiedzmin-3",
-      "publishedAt": "2026-12-25T13:01:17+00:00"
-    },
-    {
       "source": "pcgamer",
       "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
       "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
       "publishedAt": "2026-12-25T12:00:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Lords of the Fallen II nagrodzi bezkompromisowy atak! Poznaliśmy system agresji.",
-      "url": "https://pl.ign.com/lords-of-the-fallen-2/79242/lords-of-the-fallen-ii-nagrodzi-bezkompromisowy-atak-poznalismy-system-agresji",
-      "publishedAt": "2026-12-25T11:24:55+00:00"
     },
     {
       "source": "cdaction",
@@ -433,22 +493,10 @@
       "publishedAt": "2026-12-25T11:00:00+00:00"
     },
     {
-      "source": "gryonline",
-      "title": "Zamiast Geralta chcieli „seksowną elfią dziewczynę”. Lata temu twórcy Wiedźmina zderzyli się z przestarzałym podejściem wydawców do gier",
-      "url": "https://www.gry-online.pl/newsroom/zamiast-geralta-chcieli-seksowna-elfia-dziewczyne-lata-temu-tworc/z432726",
-      "publishedAt": "2026-12-25T10:00:00+00:00"
-    },
-    {
       "source": "rps",
       "title": "The first RPS Christmas Cracker 2026",
       "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
       "publishedAt": "2026-12-25T10:00:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Pokémon Winds and Waves może tchnąć zupełnie nowe życie w serię w 2027 roku",
-      "url": "https://pl.ign.com/pokemon-waves/79244/pokemon-winds-and-waves-moze-tchnac-zupelnie-nowe-zycie-w-serie-w-2027-roku",
-      "publishedAt": "2026-12-25T09:43:21+00:00"
     },
     {
       "source": "cdaction",
@@ -535,12 +583,6 @@
       "publishedAt": "2026-12-24T11:00:00+00:00"
     },
     {
-      "source": "cdaction",
-      "title": "Wiedźmin 4 nie zignoruje zakończeń Dzikiego Gonu. CD Projekt Red ma pomysł na rozwiązanie problemu",
-      "url": "https://cdaction.pl/newsy/wiedzmin-4-nie-zignoruje-zakonczen-dzikiego-gonu-cd-projekt-red-ma-pomysl-na-rozwiazanie-problemu/",
-      "publishedAt": "2026-12-24T10:18:40+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "Crimson Desert is coming to Switch 2, and studio Pearl Abyss is making a brand new \"Desert MMO\"",
       "url": "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
@@ -571,40 +613,10 @@
       "publishedAt": "2026-12-23T18:09:30+00:00"
     },
     {
-      "source": "cdaction",
-      "title": "Dying Light: The Beast kompletnie różni się od pierwotnej wizji Techlandu. „Miało tam być dużo wody”",
-      "url": "https://cdaction.pl/newsy/dying-light-the-beast-kompletnie-rozni-sie-od-pierwotnej-wizji-techlandu-mialo-tam-byc-duzo-wody/",
-      "publishedAt": "2026-12-23T15:00:00+00:00"
-    },
-    {
       "source": "eurogamer",
       "title": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
       "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
       "publishedAt": "2026-12-23T14:10:20+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Co dalej z oficjalną karcianką Heroes of Might and Magic? Archon Studio informuje o opóźnieniach",
-      "url": "https://cdaction.pl/newsy/co-dalej-z-oficjalna-karcianka-heroes-of-might-and-magic-archon-studio-informuje-o-opoznieniach/",
-      "publishedAt": "2026-12-23T14:00:00+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Już niedługo zagramy w Dark Messiah of Might & Magic: Community Edition. Twórcy fanowskiego odświeżenia ujawnili datę premiery i wymagania sprzętowe",
-      "url": "https://cdaction.pl/newsy/juz-niedlugo-zagramy-w-dark-messiah-of-might-magic-community-edition-tworcy-fanowskiego-odswiezenia-ujawnili-date-premiery-i-wymagania-sprzetowe/",
-      "publishedAt": "2026-12-23T13:15:56+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Nietypowe Wrota Baldura, wielki hack’n’slash i 55 lat symulacji przetrwania. Te gry obchodzą w grudniu 2026 okrągłe urodziny",
-      "url": "https://cdaction.pl/retro/nietypowe-wrota-baldura-wielki-hacknslash-czy-55-lat-symulacji-przetrwania-te-gry-obchodza-w-grudniu-2026-okragle-urodziny/",
-      "publishedAt": "2026-12-23T13:00:00+00:00"
-    },
-    {
-      "source": "cdaction",
-      "title": "Szef Rockstara wyjaśnia konstrukcję finału GTA 6. „Musielibyśmy obsłużyć zbyt wiele różnych stanów gry”",
-      "url": "https://cdaction.pl/newsy/szef-rockstara-wyjasnia-konstrukcje-finalu-gta-6-musielibysmy-obsluzyc-zbyt-wiele-roznych-stanow-gry/",
-      "publishedAt": "2026-12-23T12:30:00+00:00"
     },
     {
       "source": "eurogamer",
@@ -683,12 +695,6 @@
       "title": "Mass Effect Universe nie daje o sobie zapomnieć. Do sieci trafiły fragmenty rozgrywki",
       "url": "https://www.eurogamer.pl/mass-effect-universe-nie-daje-o-sobie-zapomniec-do-sieci-trafiy-fragmenty-rozgrywki",
       "publishedAt": "2026-12-22T13:36:40+00:00"
-    },
-    {
-      "source": "eurogamer",
-      "title": "BioShock creator Ken Levine briefly consulted on the new remake, but says, \"There's always the risk of 'is it going to work?'\"",
-      "url": "https://www.eurogamer.net/ken-levine-bioshock-remake-consulted-2k",
-      "publishedAt": "2026-12-22T12:25:40+00:00"
     },
     {
       "source": "eurogamerpl",
@@ -791,12 +797,6 @@
       "title": "Gracze PC wolą starsze hity. W tym roku na Steamie tylko co dziesiąta godzina przypadła nowym grom",
       "url": "https://www.eurogamer.pl/gracze-pc-wola-starsze-hity-w-tym-roku-na-steamie-tylko-co-dziesiata-godzina-przypadla-nowym-grom",
       "publishedAt": "2026-12-21T11:07:00+00:00"
-    },
-    {
-      "source": "rps",
-      "title": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?",
-      "url": "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
-      "publishedAt": "2026-12-21T10:31:50+00:00"
     },
     {
       "source": "eurogamerpl",
