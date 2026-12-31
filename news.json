@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "source": "gryonline",
+      "title": "Gra za darmo na GOG z okazji Nowego Roku. To poruszająca opowieść fantasy, inspirowana baśniami Andersena i braci Grimm",
+      "url": "https://www.gry-online.pl/newsroom/gra-za-darmo-na-gog-z-okazji-nowego-roku-to-poruszajaca-opowiesc/z73286d",
+      "publishedAt": "2026-12-31T04:30:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+      "publishedAt": "2026-12-31T03:06:04+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+      "publishedAt": "2026-12-30T23:15:21+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Kiedy premiera finału 2. sezonu Dexter: Zmartwychwstanie? Odcinek wyciekł do sieci przed Nowym Rokiem – producent reaguje, a fani muszą uważać na spoilery",
+      "url": "https://pl.ign.com/dexter-resurrection/79307/kiedy-premiera-finalu-2-sezonu-dexter-zmartwychwstanie-odcinek-wyciekl-do-sieci-przed-nowym-rokiem-p",
+      "publishedAt": "2026-12-30T22:57:50+00:00"
+    },
+    {
+      "source": "ignpl",
+      "title": "Channing Tatum żegna się z rolą Gambita?! Marvel szykuje zupełnie nowych aktorów do ról Gambita i Bestii w filmie X-Men z 2028 roku",
+      "url": "https://pl.ign.com/marvels-x-men/79305/channing-tatum-zegna-sie-z-rola-gambita-marvel-szykuje-zupelnie-nowych-aktorow-do-rol-gambita-i-best",
+      "publishedAt": "2026-12-30T22:51:46+00:00"
+    },
+    {
       "source": "ppe",
       "title": "DEBEŚCIAKI 2026: Najlepszy survival horror",
       "url": "https://www.ppe.pl/news/437390/debesciaki-2026-najlepszy-survival-horror.html",
@@ -211,6 +241,18 @@
       "publishedAt": "2026-12-30T16:45:00+00:00"
     },
     {
+      "source": "pcgamer",
+      "title": "My favorite game of 2026 looks like it comes from 1996",
+      "url": "https://www.pcgamer.com/games/my-favorite-game-of-2026-looks-like-it-comes-from-1996/",
+      "publishedAt": "2026-12-30T16:19:33+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "The definition of a PC is changing, and I don't mind",
+      "url": "https://www.pcgamer.com/hardware/the-definition-of-a-pc-is-changing-and-i-dont-mind/",
+      "publishedAt": "2026-12-30T16:19:01+00:00"
+    },
+    {
       "source": "eurogamer",
       "title": "PlayStation's new privacy policy lets Sony use your data to train AI, and there's no dedicated opt-out",
       "url": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
@@ -232,6 +274,12 @@
       "source": "gram",
       "title": "W co zaGRAMy w styczniu 2027 roku - najciekawsze premiery miesiąca",
       "url": "https://www.gram.pl/artykul/w-co-zagramy-w-styczniu-2027-roku-najciekawsze-premiery-miesiaca",
+      "publishedAt": "2026-12-30T16:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "It's not a great sign that the most exciting MMO of 2026 was a restart of a 22 year old game",
+      "url": "https://www.pcgamer.com/games/mmo/its-not-a-great-sign-that-the-most-exciting-mmo-of-2026-was-a-restart-of-a-22-year-old-game/",
       "publishedAt": "2026-12-30T16:00:00+00:00"
     },
     {
@@ -283,6 +331,12 @@
       "publishedAt": "2026-12-30T15:00:00+00:00"
     },
     {
+      "source": "pcgamer",
+      "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026",
+      "url": "https://www.pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026/",
+      "publishedAt": "2026-12-30T15:00:00+00:00"
+    },
+    {
       "source": "cdaction",
       "title": "Co się stało z System Shockiem 3? Warren Spector wreszcie opowiedział o kulisach produkcji",
       "url": "https://cdaction.pl/newsy/co-sie-stalo-z-system-shockiem-3-warren-spector-wreszcie-opowiedzial-o-kulisach-produkcji/",
@@ -295,6 +349,18 @@
       "publishedAt": "2026-12-30T14:02:00+00:00"
     },
     {
+      "source": "pcgamer",
+      "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
+      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+      "publishedAt": "2026-12-30T14:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
+      "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
+      "publishedAt": "2026-12-30T14:00:00+00:00"
+    },
+    {
       "source": "ignpl",
       "title": "Kosmiczni Marines skaczą jak w Dragon Ballu – fala animacji AI z Warhammera 40,000 wściekła fanów! Czy Games Workshop w końcu wkroczy do akcji?",
       "url": "https://pl.ign.com/warhammer-40000-movie/79299/kosmiczni-marines-skacza-jak-w-dragon-ballu-fala-animacji-ai-z-warhammera-40000-wsciekla-fanow-czy-g",
@@ -302,14 +368,14 @@
     },
     {
       "source": "ignpl",
-      "title": "Zwiedzanie świata GTA VI na piechotę",
-      "url": "https://pl.ign.com/grand-theft-auto-vi/79298/exploring-gta-6-on-foot",
+      "title": "Co Rockstar wyciął z GTA 6? Zaginione miasta, odpowiednik NASA i ślady w plikach gry podsycają nadzieje na przyszłe DLC i GTA Online",
+      "url": "https://pl.ign.com/grand-theft-auto-vi/79297/co-rockstar-wycial-z-gta-6-zaginione-miasta-odpowiednik-nasa-i-slady-w-plikach-gry-podsycaja-nadziej",
       "publishedAt": "2026-12-30T13:48:17+00:00"
     },
     {
       "source": "ignpl",
-      "title": "Co Rockstar wyciął z GTA 6? Zaginione miasta, odpowiednik NASA i ślady w plikach gry podsycają nadzieje na przyszłe DLC i GTA Online",
-      "url": "https://pl.ign.com/grand-theft-auto-vi/79297/co-rockstar-wycial-z-gta-6-zaginione-miasta-odpowiednik-nasa-i-slady-w-plikach-gry-podsycaja-nadziej",
+      "title": "Zwiedzanie świata GTA VI na piechotę",
+      "url": "https://pl.ign.com/grand-theft-auto-vi/79298/exploring-gta-6-on-foot",
       "publishedAt": "2026-12-30T13:48:17+00:00"
     },
     {
@@ -337,12 +403,6 @@
       "publishedAt": "2026-12-30T12:45:03+00:00"
     },
     {
-      "source": "gryonline",
-      "title": "Pakistan instaluje na dachach tak wiele paneli fotowoltaicznych, że zapotrzebowanie na prąd z sieci spadło poniżej poziomu z 2021 roku",
-      "url": "https://www.gry-online.pl/newsroom/pakistan-instaluje-na-dachach-tak-wiele-paneli-fotowoltaicznych-z/za32858",
-      "publishedAt": "2026-12-30T12:45:00+00:00"
-    },
-    {
       "source": "ignpl",
       "title": "10 serii anime z sezonu Zima 2027, które warto zobaczyć",
       "url": "https://pl.ign.com/anime/79296/10-serii-anime-z-sezonu-zima-2027-ktore-warto-zobaczyc",
@@ -352,6 +412,12 @@
       "source": "cdaction",
       "title": "Diablo 3 zaprasza na wyjątkowego sylwestra! Do gry powraca wydarzenie Ciemność nad Tristram",
       "url": "https://cdaction.pl/newsy/diablo-3-zaprasza-na-wyjatkowego-sylwestra-do-gry-powraca-wydarzenie-ciemnosc-nad-tristram/",
+      "publishedAt": "2026-12-30T12:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "PC Gamer Hardware Awards: The best webcam of 2026 is... the Yololiv Yolocam S3",
+      "url": "https://www.pcgamer.com/hardware/webcams/pc-gamer-hardware-awards-the-best-webcam-of-2026-is-the-yololiv-yolocam-s3/",
       "publishedAt": "2026-12-30T12:00:00+00:00"
     },
     {
@@ -409,6 +475,12 @@
       "publishedAt": "2026-12-30T07:52:03+00:00"
     },
     {
+      "source": "pcgamer",
+      "title": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
+      "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
+      "publishedAt": "2026-12-29T23:07:14+00:00"
+    },
+    {
       "source": "ignpl",
       "title": "Film The Legend of Zelda z polskim zwiastunem! Hyrule przemówiło w naszym języku",
       "url": "https://pl.ign.com/the-legend-of-zelda-3/79288/the-legend-of-zelda-z-polskim-zwiastunem-hyrule-przemowilo-w-naszym-jezyku",
@@ -419,6 +491,12 @@
       "title": "Marvel buduje „Canon Map”, by okiełznać chaos w MCU! Kevin Feige ujawnia nowe narzędzie dla scenarzystów i zapowiada powrót do jednego uniwersum",
       "url": "https://pl.ign.com/avengers-doomsday/79291/marvel-buduje-canon-map-by-okielznac-chaos-w-mcu-kevin-feige-ujawnia-nowe-narzedzie-dla-scenarzystow",
       "publishedAt": "2026-12-29T20:00:21+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+      "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+      "publishedAt": "2026-12-29T20:00:00+00:00"
     },
     {
       "source": "ignpl",
@@ -439,16 +517,34 @@
       "publishedAt": "2026-12-29T19:48:46+00:00"
     },
     {
+      "source": "pcgamer",
+      "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+      "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+      "publishedAt": "2026-12-29T18:56:30+00:00"
+    },
+    {
       "source": "cdaction",
       "title": "Epic Games Store rozdaje za darmo bezludną wyspę. Możecie wyszkolić na niej małpy, żeby harowały za was",
       "url": "https://cdaction.pl/newsy/epic-games-store-rozdaje-za-darmo-bezludna-wyspe-mozecie-wyszkolic-na-niej-malpy-zeby-harowaly-za-was/",
       "publishedAt": "2026-12-29T18:31:36+00:00"
     },
     {
+      "source": "pcgamer",
+      "title": "GTA 6 just made me love Crimson Desert even more",
+      "url": "https://www.pcgamer.com/games/rpg/gta-6-just-made-me-love-crimson-desert-even-more/",
+      "publishedAt": "2026-12-29T18:00:00+00:00"
+    },
+    {
       "source": "ignpl",
       "title": "Warhammer: 40,000: Dark Heresy zalicza miesiąc opóźnienia. Właściciele Switcha 2 poczekają jeszcze dłużej",
       "url": "https://pl.ign.com/pc/79286/warhammer-40000-dark-heresy-zalicza-miesiac-opoznienia-wlasciciele-switcha-2-poczekaja-jeszcze-dluze",
       "publishedAt": "2026-12-29T17:03:15+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "I've loved a few painfully expensive laptops this year, but the utterly endearing Framework 13 Pro still has hold of my heart",
+      "url": "https://www.pcgamer.com/hardware/gaming-laptops/ive-loved-a-few-painfully-expensive-laptops-this-year-but-the-utterly-endearing-framework-13-pro-still-has-hold-of-my-heart/",
+      "publishedAt": "2026-12-29T16:00:00+00:00"
     },
     {
       "source": "eurogamer",
@@ -469,6 +565,12 @@
       "publishedAt": "2026-12-29T15:14:20+00:00"
     },
     {
+      "source": "pcgamer",
+      "title": "2026 was an all-timer year for classic games, including some that seemed totally dead",
+      "url": "https://www.pcgamer.com/games/2026-was-an-all-timer-year-for-classic-games-including-some-that-seemed-totally-dead/",
+      "publishedAt": "2026-12-29T15:00:00+00:00"
+    },
+    {
       "source": "eurogamer",
       "title": "Konami wants \"second and third waves\" of Silent Hill games, with more Silent Hill 1 remake news to come",
       "url": "https://www.eurogamer.net/silent-hill-second-third-wave-silent-hill-1-remake-okamoto",
@@ -479,18 +581,6 @@
       "title": "GTA 6 nauczy młodych mężczyzn szacunku do kobiet? „Muszą skonfrontować się z czymś wewnątrz samych siebie”",
       "url": "https://cdaction.pl/newsy/gta-6-nauczy-mlodych-mezczyzn-szacunku-do-kobiet-musza-skonfrontowac-sie-z-czyms-wewnatrz-samych-siebie/",
       "publishedAt": "2026-12-29T14:30:00+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Polski hit Netfliksa otrzyma 2. sezon jeszcze tej zimy. Udostępniono zapowiedź nowych odcinków",
-      "url": "https://pl.ign.com/seriale/79285/polski-hit-netfliksa-otrzyma-2-sezon-jeszcze-tej-zimy-udostepniono-zapowiedz-nowych-odcinkow",
-      "publishedAt": "2026-12-29T14:06:49+00:00"
-    },
-    {
-      "source": "ignpl",
-      "title": "Miał być absolutny hit, wyszedł spory niedosyt – co poszło nie tak z Astartes 2? Fani Warhammera 40,000 wytykają twórcom puste obietnice z pierwszego zwiastuna",
-      "url": "https://pl.ign.com/warhammer-40000-500-worlds/79278/mial-byc-absolutny-hit-wyszedl-spory-niedosyt-co-poszlo-nie-tak-z-astartes-2-fani-warhammera-40000-w",
-      "publishedAt": "2026-12-29T13:07:16+00:00"
     },
     {
       "source": "rps",
@@ -535,100 +625,10 @@
       "publishedAt": "2026-12-26T10:00:00+00:00"
     },
     {
-      "source": "pcgamer",
-      "title": "Genuine question: does anyone really care about DLSS 5 now?",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
-      "publishedAt": "2026-12-25T18:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
-      "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
-      "publishedAt": "2026-12-25T18:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
-      "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
-      "publishedAt": "2026-12-25T17:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-      "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
-      "publishedAt": "2026-12-25T16:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
-      "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
-      "publishedAt": "2026-12-25T16:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
-      "url": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/",
-      "publishedAt": "2026-12-25T15:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2",
-      "url": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/",
-      "publishedAt": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
-      "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
-      "publishedAt": "2026-12-25T12:00:00+00:00"
-    },
-    {
       "source": "rps",
       "title": "The first RPS Christmas Cracker 2026",
       "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
       "publishedAt": "2026-12-25T10:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
-      "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
-      "publishedAt": "2026-12-24T22:17:16+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
-      "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
-      "publishedAt": "2026-12-24T22:02:10+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-      "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-      "publishedAt": "2026-12-24T21:55:31+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Fortnite players get another $48 million in refunds from the US government",
-      "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
-      "publishedAt": "2026-12-24T19:33:04+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
-      "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
-      "publishedAt": "2026-12-24T18:03:33+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
-      "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
-      "publishedAt": "2026-12-24T18:00:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
-      "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
-      "publishedAt": "2026-12-24T17:36:37+00:00"
     },
     {
       "source": "eurogamer",
