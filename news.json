@@ -2,6 +2,42 @@
   "articles": [
     {
       "source": "ppe",
+      "title": "Amazon Prime Video rozpoczyna rok z nowością z Jasonem Stathamem! Idealny film akcji i polska komedia dostępne",
+      "url": "https://www.ppe.pl/news/438155/amazon-prime-video-rozpoczyna-rok-z-nowoscia-z-jasonem-stathamem-idealny-film-akcji-i-polska-komedia-dostepne.html",
+      "publishedAt": "2027-01-01T06:35:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Sony pozywa administrację Donalda Trumpa! PlayStation walczy pieniądze, których nie zwróci graczom",
+      "url": "https://www.ppe.pl/news/438156/sony-pozywa-administracje-donalda-trumpa-playstation-walczy-pieniadze-ktorych-nie-zwroci-graczom.html",
+      "publishedAt": "2027-01-01T06:21:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "SkyShowtime od dzisiaj z jednym z największych hitów 2026 roku. 93% krytyków i 94% widzów poleca film",
+      "url": "https://www.ppe.pl/news/438153/skyshowtime-od-dzisiaj-z-jednym-z-najwiekszych-hitow-2026-roku-93-krytykow-i-94-widzow-poleca-film.html",
+      "publishedAt": "2027-01-01T06:00:06+00:00"
+    },
+    {
+      "source": "gryonline",
+      "title": "Dziś najważniejsza premiera Netflixa w tym tygodniu: 6-odcinkowy thriller psychologiczny z gwiazdą nowego Władcy Pierścieni będzie hitem",
+      "url": "https://www.gry-online.pl/newsroom/dzis-najwazniejsza-premiera-netflixa-w-tym-tygodniu-6-odcinkowy-t/z93287e",
+      "publishedAt": "2027-01-01T04:50:00+00:00"
+    },
+    {
+      "source": "ppe",
+      "title": "Szczęśliwego Nowego Roku! Niech 2027 będzie najlepszym levelem Waszego życia!",
+      "url": "https://www.ppe.pl/news/438136/szczesliwego-nowego-roku-niech-2027-bedzie-najlepszym-levelem-waszego-zycia.html",
+      "publishedAt": "2026-12-31T22:00:00+00:00"
+    },
+    {
+      "source": "pcgamer",
+      "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+      "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+      "publishedAt": "2026-12-31T22:00:00+00:00"
+    },
+    {
+      "source": "ppe",
       "title": "Twórca Kingdom Come chce przygotować przy pomocy AI... RPG z otwartym światem",
       "url": "https://www.ppe.pl/news/438139/tworca-kingdom-come-chce-przygotowac-przy-pomocy-ai-rpg-z-otwartym-swiatem.html",
       "publishedAt": "2026-12-31T20:45:00+00:00"
@@ -187,28 +223,10 @@
       "publishedAt": "2026-12-31T16:10:00+00:00"
     },
     {
-      "source": "ppe",
-      "title": "Shadow of the Colossus z nieoficjalnym portem na PC. Gra wygląda fenomenalnie!",
-      "url": "https://www.ppe.pl/news/438134/shadow-of-the-colossus-z-nieoficjalnym-portem-na-pc-gra-wyglada-fenomenalnie.html",
-      "publishedAt": "2026-12-31T16:01:00+00:00"
-    },
-    {
       "source": "gryonline",
       "title": "16. gra za darmo na Święta 2026 w Epic Games Store",
       "url": "https://www.gry-online.pl/newsroom/16-gra-za-darmo-na-swieta-2026-w-epic-games-store/z932884",
       "publishedAt": "2026-12-31T16:00:10+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Te gry z PS1 zasługują na drugie życie. 10 tytułów, które aż proszą się o remake",
-      "url": "https://www.ppe.pl/publicystyka/437893/te-gry-z-ps1-zasluguja-na-drugie-zycie-10-tytulow-ktore-az-prosza-sie-o-remake.html",
-      "publishedAt": "2026-12-31T16:00:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "Dead Island 2 może lada chwila trafić na Nintendo Switch 2. Gra doczekała się ponownej oceny",
-      "url": "https://www.ppe.pl/news/438135/dead-island-2-moze-lada-chwila-trafic-na-nintendo-switch-2-gra-doczekala-sie-ponownej-oceny.html",
-      "publishedAt": "2026-12-31T15:45:00+00:00"
     },
     {
       "source": "eurogamer",
@@ -221,12 +239,6 @@
       "title": "[Klub Samotnego Sylwestrowicza] W co planujecie grać w nocy z 2026 na 2027?",
       "url": "https://cdaction.pl/newsy/klub-samotnego-sylwestrowicza-w-co-planujecie-grac-w-nocy-z-2026-na-2027/",
       "publishedAt": "2026-12-31T15:30:00+00:00"
-    },
-    {
-      "source": "ppe",
-      "title": "GTA 6 na PC stało się przynętą dla oszustów. Lepiej tego nie pobierajcie!",
-      "url": "https://www.ppe.pl/news/438127/gta-6-na-pc-stalo-sie-przyneta-dla-oszustow-lepiej-tego-nie-pobierajcie.html",
-      "publishedAt": "2026-12-31T15:25:23+00:00"
     },
     {
       "source": "gryonline",
@@ -373,12 +385,6 @@
       "publishedAt": "2026-12-31T09:10:00+00:00"
     },
     {
-      "source": "gryonline",
-      "title": "Ma 6 nowych odcinków i znów jest hitem Netflixa: skandynawski kryminał z ponad 38 mln odsłon wrócił do globalnego top 10",
-      "url": "https://www.gry-online.pl/newsroom/ma-6-nowych-odcinkow-i-znow-jest-hitem-netflixa-skandynawski-krym/z532871",
-      "publishedAt": "2026-12-31T09:00:00+00:00"
-    },
-    {
       "source": "ignpl",
       "title": "To znowu ta pora roku, kiedy słyszycie, że Johnny Depp powróci jako Kapitan Jack Sparrow w Piratach z Karaibów",
       "url": "https://pl.ign.com/filmy/79308/to-znowu-ta-pora-roku-kiedy-slyszycie-ze-johnny-depp-powroci-jako-kapitan-jack-sparrow-w-piratach-z",
@@ -470,14 +476,14 @@
     },
     {
       "source": "pcgamer",
-      "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
-      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
+      "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
+      "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
       "publishedAt": "2026-12-30T14:00:00+00:00"
     },
     {
       "source": "pcgamer",
-      "title": "PC Gamer's most-read news stories of 2026: Fallout, layoffs, crime, and more Fallout",
-      "url": "https://www.pcgamer.com/games/pc-gamers-most-read-news-stories-of-2026-fallout-layoffs-crime-and-more-fallout/",
+      "title": "PC Gamer Hardware Awards: The best PC case of 2026 is... the Corsair Air 5400",
+      "url": "https://www.pcgamer.com/hardware/pc-cases/pc-gamer-hardware-awards-the-best-pc-case-of-2026-is-the-corsair-air-5400/",
       "publishedAt": "2026-12-30T14:00:00+00:00"
     },
     {
@@ -593,12 +599,6 @@
       "title": "Film The Legend of Zelda z polskim zwiastunem! Hyrule przemówiło w naszym języku",
       "url": "https://pl.ign.com/the-legend-of-zelda-3/79288/the-legend-of-zelda-z-polskim-zwiastunem-hyrule-przemowilo-w-naszym-jezyku",
       "publishedAt": "2026-12-29T20:08:00+00:00"
-    },
-    {
-      "source": "pcgamer",
-      "title": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
-      "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
-      "publishedAt": "2026-12-29T20:00:00+00:00"
     },
     {
       "source": "eurogamer",
